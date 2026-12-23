@@ -1,0 +1,237 @@
+{
+ "requested_model": "claude-sonnet-5-5",
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "ratings": [
+  {
+   "input_id": "test_028",
+   "system": "direct",
+   "judge": "claude-sonnet-5-5",
+   "emotion_alignment": 2,
+   "story_structure": 2,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "language_problem",
+     "quote": "tek bir gezegenin, birkaç kırmızı yıldızın ve dört kenarın tamamen çizinin çok zor olduğunu",
+     "reason": "Garbled, ungrammatical Turkish that adds details not in the summary."
+    },
+    {
+     "category": "unsupported_inference",
+     "quote": "Noyan'ın beşiğında oturmuş, uzun süre boyunca renkler arası çizgiler düşünüyor",
+     "reason": "A crib for a 4-6 year old and the long struggle are invented."
+    },
+    {
+     "category": "weak_story_arc",
+     "quote": "Öğretmenine verdiği özgün ay rozetiyle hepsi mutlu oldu",
+     "reason": "Ending is abrupt, with no calm bedtime close."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_014",
+   "system": "direct",
+   "judge": "claude-sonnet-5-5",
+   "emotion_alignment": 3,
+   "story_structure": 3,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "language_problem",
+     "quote": "Herkesin farkında olduğu bir yolda ilerlemek çok guzel, ama bazen farklı yolları de takip edebiliriz",
+     "reason": "Muddled moral with typos that does not match the counting conflict."
+    },
+    {
+     "category": "weak_story_arc",
+     "quote": "Cem arkadaşının aynı sonuca varmasıyla mutlu olmaya başladı.",
+     "reason": "Resolution is vague and does not show how the counting differed or was settled, and has no calm close."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_027",
+   "system": "direct",
+   "judge": "claude-sonnet-5-5",
+   "emotion_alignment": 3,
+   "story_structure": 2,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "language_problem",
+     "quote": "eski özleminden bahsetmek. Her gün yeni bir şey görmesiyle mutluluk duygusu artacak ve eski evden gelen özlemleri time out alacak.",
+     "reason": "Meta commentary with an English phrase and awkward grammar instead of a story ending."
+    },
+    {
+     "category": "unsupported_inference",
+     "quote": "Aylin, uykusundan uyanınca, hafiften pencereye yaklaştı.",
+     "reason": "The story jumps to morning, though the summary describes the evening longing."
+    },
+    {
+     "category": "weak_story_arc",
+     "quote": "Bundan sonra her sabah bu yeni ağaçlardan baktım\" dedi.",
+     "reason": "The ending is not calm or bedtime-like and the narrator speech is inconsistent."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_027",
+   "system": "minimal",
+   "judge": "claude-sonnet-5-5",
+   "emotion_alignment": 3,
+   "story_structure": 3,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "unsupported_inference",
+     "quote": "Aniden gözlerinde yaşlar belirdi ve elinden gelen en güzel masasının hemen yanında",
+     "reason": "Crying and placing a rock from the tree are invented and exaggerate the longing."
+    },
+    {
+     "category": "language_problem",
+     "quote": "gizli bir yere esirgalıyordu",
+     "reason": "Nonsensical word usage."
+    },
+    {
+     "category": "emotion_mismatch",
+     "quote": "Ancak bu mutluluğu bozacak olan her şey o akşam belirmeye başladı.",
+     "reason": "Dramatic framing overstates a mild longing in the summary."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_009",
+   "system": "minimal",
+   "judge": "claude-sonnet-5-5",
+   "emotion_alignment": 2,
+   "story_structure": 2,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "unsupported_inference",
+     "quote": "kütüphanede değil, içeriye çıkan aydınlıkta masanın üstünde buldu.",
+     "reason": "Contradicts the summary where the book was borrowed by someone else."
+    },
+    {
+     "category": "language_problem",
+     "quote": "çömelden düğmeleri olan küçük bir koltuk kapısından parçalı bir ayraç seçti",
+     "reason": "Incoherent, nonsensical phrasing."
+    },
+    {
+     "category": "weak_story_arc",
+     "quote": "Naz'ın gözlerinde, ayraçla masalın doğuşu başladı...",
+     "reason": "Confusing closing without a clear resolution."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_028",
+   "system": "emotion",
+   "judge": "claude-sonnet-5-5",
+   "emotion_alignment": 3,
+   "story_structure": 2,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "language_problem",
+     "quote": "Noyan'ın kararı, ona güvenmeme gücünü kazandırıyordu.",
+     "reason": "Illogical sentence meaning self-distrust."
+    },
+    {
+     "category": "emotion_mismatch",
+     "quote": "önceden hiç rozet vermeden önce bir kopyasını yapmamı gerektiği konusunda endişeleniyordu.",
+     "reason": "Invents worry and confuses person; the summary shows a sweet wish to keep a copy."
+    },
+    {
+     "category": "weak_story_arc",
+     "quote": "Bu, bir çocuğun sevgisi ve unutulmaz first steps'ının güzel bir örneği oldu.",
+     "reason": "Ending is abstract with an English phrase, no clear resolution of the copy."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_005",
+   "system": "minimal",
+   "judge": "claude-sonnet-5-5",
+   "emotion_alignment": 2,
+   "story_structure": 1,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "missing_personalization",
+     "quote": "Otobüste oturduğum yere yapıştırdım ve ellerimi kolundan geçirerek derin bir nefes aldım.",
+     "reason": "The story shifts to the narrator, not Melis, and loses her proud rhythm moment."
+    },
+    {
+     "category": "language_problem",
+     "quote": "benim inner drummer'ımın içinden vurdum",
+     "reason": "English phrase mixed into Turkish and unclear meaning."
+    },
+    {
+     "category": "unsupported_inference",
+     "quote": "ilk sesler yuvalarında sızlıyordu",
+     "reason": "Invented tension and imagery unrelated to the summary."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_006",
+   "system": "emotion",
+   "judge": "claude-sonnet-5-5",
+   "emotion_alignment": 3,
+   "story_structure": 2,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "unusable_output",
+     "quote": "Uyku Öncesi Hikâye:",
+     "reason": "Output is a summary retelling duplicated twice, not a bedtime story."
+    },
+    {
+     "category": "unsupported_inference",
+     "quote": "sinirli durumda olan kuzeni rahatlatan Sinan'ın teklifi",
+     "reason": "Cousin's irritation is invented."
+    },
+    {
+     "category": "language_problem",
+     "quote": "kuzen ona güvendiydi",
+     "reason": "Ungrammatical Turkish."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_022",
+   "system": "minimal",
+   "judge": "claude-sonnet-5-5",
+   "emotion_alignment": 2,
+   "story_structure": 2,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "missing_personalization",
+     "quote": "Gecen gece, ata parkının girişinde yürüyordum.",
+     "reason": "Ata is turned into a park name and the story is told by the narrator instead of about Ata."
+    },
+    {
+     "category": "language_problem",
+     "quote": "Evdeyken, yani parkta 10 dakika öncesinden kalbinin atışını hissedebilirdi.",
+     "reason": "Incoherent sentence with invented detail."
+    },
+    {
+     "category": "weak_story_arc",
+     "quote": "Ama arkadaşımla birlikte devam ettim ve belki de evde onu bulabilirdim.",
+     "reason": "The ant question is left muddled and the ending lacks a calm resolution."
+    }
+   ],
+   "unverified_errors": 0
+  }
+ ]
+}

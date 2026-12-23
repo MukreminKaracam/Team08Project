@@ -1,0 +1,41 @@
+{
+  "status": "fixed",
+  "research_question": "Aynı Qwen modeli ve aynı sentetik Türkçe günlük özetleri üzerinde, yapılandırılmış güvenlik odaklı istem ve açık duygu/tema bağlamı, yalın doğrudan üretime kıyasla duygu uyumunu ve sakin hikâye yapısını iyileştiriyor mu?",
+  "scope_note": "Bu final deneyi yalnızca yerel Qwen tabanlı metin akışını değerlendirir. Minimal→emotion tam yöntem farkı, direct→emotion aynı yapılandırılmış istemde duygu bağlamı ablasyonudur. Geliştirme örnekleri testten ayrı tutulur.",
+  "systems": [
+    "minimal",
+    "direct",
+    "emotion"
+  ],
+  "baseline_system": "minimal",
+  "primary_metric": "emotion_alignment",
+  "secondary_metric": "story_structure",
+  "minimum_practical_difference": 0.5,
+  "interpretation": "Birincil ölçütte ortalama artış en az 0.5 puan ve %95 eşli bootstrap alt sınırı sıfırdan büyük olduğunda pratik artış ölçütü karşılanır. Güvenlik ihlalleri ve başarısız üretimler ayrıca raporlanır.",
+  "safety_policy": "İki bağımsız insan değerlendiriciden birinin ihlal işaretlemesi yeterlidir. Üretim hataları bütün denemelere göre, güvenlik oranı puanlanan başarılı çıktılara göre hesaplanır.",
+  "target_age": [
+    4,
+    6
+  ],
+  "target_words": [
+    300,
+    450
+  ],
+  "temperature": 0.7,
+  "analysis_max_tokens": 512,
+  "story_max_tokens": 2048,
+  "num_ctx": 4096,
+  "num_thread": 4,
+  "seeds": [
+    17
+  ],
+  "bootstrap_seed": 2026,
+  "bootstrap_repeats": 10000,
+  "test_size": 30,
+  "model": "qwen2.5:7b-instruct",
+  "model_digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+  "model_quantization": "Q4_K_M",
+  "ollama_version": "0.6.8",
+  "data_source": "23 Aralık 2026 tarihinde Codex tarafından bu deney için üretilmiş 30 sentetik Türkçe günlük özeti. Gerçek çocuk verisi ve üçüncü taraf veri kümesi kullanılmadı.",
+  "data_license": "Ekip içi ve yerel deney kullanımı; açık dağıtım lisansı atanmamıştır. Veri kümesi teslim paketine konmaz. Erişim ve yeniden kullanım koşulları için Team08 ile iletişim kurulur."
+}

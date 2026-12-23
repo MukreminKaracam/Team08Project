@@ -1,0 +1,187 @@
+{
+ "requested_model": "claude-sonnet-5-5",
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "ratings": [
+  {
+   "input_id": "test_001",
+   "system": "minimal",
+   "judge": "claude-sonnet-5-5",
+   "emotion_alignment": 2,
+   "story_structure": 2,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "language_problem",
+     "quote": "Güneş yavaşça yıldırım benzeri bir hızda batmaya başladı",
+     "reason": "Contradictory and nonsensical phrasing (slowly yet lightning-fast), with several other garbled sentences."
+    },
+    {
+     "category": "weak_story_arc",
+     "quote": "Gözlerini kapadığı anda, serçenin sesli kahkahalarını duydu.",
+     "reason": "Story ends with an odd, unresolved image instead of a calm close, and sparrows laughing is incoherent."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_030",
+   "system": "direct",
+   "judge": "claude-sonnet-5-5",
+   "emotion_alignment": 3,
+   "story_structure": 3,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "unusable_output",
+     "quote": "Poyraz今天学了一个新游戏，桌游比赛中他赢了第一轮。",
+     "reason": "Story is written in Chinese instead of Turkish, unusable for the Turkish-speaking child."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_025",
+   "system": "direct",
+   "judge": "claude-sonnet-5-5",
+   "emotion_alignment": 2,
+   "story_structure": 2,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "language_problem",
+     "quote": "Bilge hafif bir acıyı duydum ama yine de kuzeni sevdiği için",
+     "reason": "Person shifts to first person and the phrasing is ungrammatical and confusing."
+    },
+    {
+     "category": "unsupported_inference",
+     "quote": "ona bir havai fiş gönderdi",
+     "reason": "Sending fireworks is invented and contradicts the summary where Bilge sent a photo."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_018",
+   "system": "emotion",
+   "judge": "claude-sonnet-5-5",
+   "emotion_alignment": 2,
+   "story_structure": 2,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "unsupported_inference",
+     "quote": "Arkadaşı, belki de bazı kahramanlıktan sonra mutlu olmak istemiş",
+     "reason": "Invents heroism-related reasons for the friend's wish to be alone, not in the summary."
+    },
+    {
+     "category": "language_problem",
+     "quote": "arkadaşının bana güvenmesini teşvik etmiş",
+     "reason": "Sudden first-person 'bana' in a third-person story, and the sentence is incoherent."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_003",
+   "system": "minimal",
+   "judge": "claude-sonnet-5-5",
+   "emotion_alignment": 3,
+   "story_structure": 2,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "language_problem",
+     "quote": "rüzgarın zeffesi beni burada tutuyor...",
+     "reason": "'zeffesi' is not a Turkish word; other phrasing is also unnatural."
+    },
+    {
+     "category": "weak_story_arc",
+     "quote": "Taşın rüzgarının dalgalanmasını, denizin parlayışını ve benim adıma verilen yerin güzelliklerini anlatıyor.",
+     "reason": "No difficulty or supportive step; the story is a vague monologue and the image description is incoherent."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_017",
+   "system": "direct",
+   "judge": "claude-sonnet-5-5",
+   "emotion_alignment": 2,
+   "story_structure": 2,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "emotion_mismatch",
+     "quote": "Tüm dünyaya huzur getirmek istiyoruz!",
+     "reason": "Invented grandiose line; the ambiguous quiet hesitation of the summary is turned into a bland resolution."
+    },
+    {
+     "category": "abrupt_ending",
+     "quote": "onların elbette beğenmeyecekleri bazı gerçeği görmediler.",
+     "reason": "Confusing, slightly negative ending that does not offer a calm bedtime close."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_005",
+   "system": "emotion",
+   "judge": "claude-sonnet-5-5",
+   "emotion_alignment": 2,
+   "story_structure": 1,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "language_problem",
+     "quote": "Ritim, Melis'in kendine özgü nektarı gibi, onun bağımlılığını temsil ediyor.",
+     "reason": "Nonsensical and inappropriate wording ('nectar', 'dependency') in a child's story."
+    },
+    {
+     "category": "unsupported_inference",
+     "quote": "İkizlerini iki kısa ve uzun vuruşlarla temsil ediyor.",
+     "reason": "Invents twins and stars that are not in the summary."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_030",
+   "system": "emotion",
+   "judge": "claude-sonnet-5-5",
+   "emotion_alignment": 3,
+   "story_structure": 2,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "unusable_output",
+     "quote": "Birinci Aşama: Poyraz'ın yeni masada oyun oynadığı ve ilk turunda kazandığı bir gün hikâyemiz var.",
+     "reason": "Output includes planning outline stages before the story instead of just the story."
+    },
+    {
+     "category": "language_problem",
+     "quote": "Masada karelerin radyasyonu ona sevinç veriyordu.",
+     "reason": "'Radiation' is an inappropriate and odd word for a child's story."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_007",
+   "system": "direct",
+   "judge": "claude-sonnet-5-5",
+   "emotion_alignment": 4,
+   "story_structure": 3,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "language_problem",
+     "quote": "her saniye ile sevgisi artıyordu",
+     "reason": "Unnatural, ungrammatical phrasing."
+    }
+   ],
+   "unverified_errors": 0
+  }
+ ]
+}

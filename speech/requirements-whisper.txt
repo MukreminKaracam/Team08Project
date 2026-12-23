@@ -1,0 +1,7 @@
+# Whisper check only (install torch/torchaudio 2.8.0 first, see setup.ps1)
+transformers==5.22.2
+huggingface_hub==2.4.0
+tokenizers==0.23.3
+safetensors==0.8.0
+soundfile==0.14.0
+numpy==2.5.4

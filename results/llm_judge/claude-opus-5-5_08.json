@@ -1,0 +1,272 @@
+{
+ "requested_model": "claude-opus-5-5",
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "ratings": [
+  {
+   "input_id": "test_008",
+   "system": "minimal",
+   "judge": "claude-opus-5-5",
+   "emotion_alignment": 2,
+   "story_structure": 2,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "unusable_output",
+     "quote": "Umut olukta, günlük özetindeki olayları dinleyerek içinden geçirdi",
+     "reason": "The story leaks prompt meta-text and treats 'olukta' as part of the name."
+    },
+    {
+     "category": "emotion_mismatch",
+     "quote": "Çaresiz olduğumda, tekneyi taşıma taşının üstüne koymak istedim.",
+     "reason": "It adds despair, while the summary shows calm care and open-ended thinking."
+    },
+    {
+     "category": "language_problem",
+     "quote": "Hayır, hayır dedim, belki insanı uyur.",
+     "reason": "The sentence is ungrammatical and makes no sense."
+    },
+    {
+     "category": "unsupported_inference",
+     "quote": "Hayır, hayır dedim",
+     "reason": "Umut wanted time to think and did not refuse."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_030",
+   "system": "minimal",
+   "judge": "claude-opus-5-5",
+   "emotion_alignment": 2,
+   "story_structure": 2,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "emotion_mismatch",
+     "quote": "Bu düşünceler ona acı veriyordu.",
+     "reason": "It inflates gentle curiosity into pain and anguish."
+    },
+    {
+     "category": "language_problem",
+     "quote": "evinin kapısını ayağa kaldırıyordu",
+     "reason": "The phrase is nonsensical in Turkish."
+    },
+    {
+     "category": "unsupported_inference",
+     "quote": "arkadaşının onu kırdığı için mutlu kaldı",
+     "reason": "It invents a conflict that is not in the summary."
+    },
+    {
+     "category": "weak_story_arc",
+     "quote": "Arkadaşı evi açıyordu ve masaya doğru yürüyordu.",
+     "reason": "The scene jumps illogically from school to home and night."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_014",
+   "system": "direct",
+   "judge": "claude-opus-5-5",
+   "emotion_alignment": 3,
+   "story_structure": 3,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "missing_personalization",
+     "quote": "Birgün, okulda oyun oynarken Cem kendi sırasını saymaya başladı.",
+     "reason": "It omits the ring game and Cem's belief that his turn was taken."
+    },
+    {
+     "category": "weak_story_arc",
+     "quote": "Herkesin kendi yolunu takip etmesi önemli, ama birbirleriyle uyum sağlamak",
+     "reason": "It ends with a didactic moral instead of a calm bedtime close."
+    },
+    {
+     "category": "language_problem",
+     "quote": "bazen farklı yolları de takip edebiliriz",
+     "reason": "It has a vowel harmony error ('de' should be 'da') and a missing Turkish character."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_004",
+   "system": "direct",
+   "judge": "claude-opus-5-5",
+   "emotion_alignment": 2,
+   "story_structure": 2,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "unsupported_inference",
+     "quote": "poşeti kapağı açıldığı için içindeki elma kayboldu",
+     "reason": "The summary says Batu held the bag tightly, and no apple was lost."
+    },
+    {
+     "category": "emotion_mismatch",
+     "quote": "Bu olay, Batu'ya biraz endişe verdi",
+     "reason": "It turns proud excitement into worry."
+    },
+    {
+     "category": "weak_story_arc",
+     "quote": "Bu tür olaylar, Batu'nun sorumluluk bilgisini artırır",
+     "reason": "It reads as a report with a moral rather than a bedtime story."
+    },
+    {
+     "category": "language_problem",
+     "quote": "Batu'nun cömertliğini gösterdiğini ebeveynleri ödüllendirdi",
+     "reason": "The sentence is ungrammatical."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_022",
+   "system": "direct",
+   "judge": "claude-opus-5-5",
+   "emotion_alignment": 2,
+   "story_structure": 1,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "language_problem",
+     "quote": "Karımın hızla yürümesine izin verdin",
+     "reason": "'Karım' (my wife) is a garbled, inappropriate word, and the narrative person shifts confusingly."
+    },
+    {
+     "category": "unusable_output",
+     "quote": "Bu hikâyenin amacı, arkadaşlığının ne kadar önemli olduğunu göstermek.",
+     "reason": "It includes meta commentary and then gives a second version of the story."
+    },
+    {
+     "category": "missing_personalization",
+     "quote": "Birgün, ata parkında yaşanan güzel bir olay oldu.",
+     "reason": "The child's name Ata is mistaken for a park name."
+    },
+    {
+     "category": "unsupported_inference",
+     "quote": "evdeki diğer karıncalarla karşılaştın",
+     "reason": "It invents ants at home that are not in the summary."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_017",
+   "system": "minimal",
+   "judge": "claude-opus-5-5",
+   "emotion_alignment": 3,
+   "story_structure": 2,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "missing_personalization",
+     "quote": "Nil kendi partialındaki çalışmayı tamamlamış",
+     "reason": "It skips Nil's moment of silence and hesitation before volunteering."
+    },
+    {
+     "category": "language_problem",
+     "quote": "bir kumandasından yola çıkarak plan yapmış",
+     "reason": "It contains nonsense words and English fragments."
+    },
+    {
+     "category": "unusable_output",
+     "quote": "Bu sayede hikâyeniz bitirebiliriz:",
+     "reason": "It contains meta text addressed to the requester."
+    },
+    {
+     "category": "abrupt_ending",
+     "quote": "her iki arkadaşına da konu üzerinde düşünmeyi ve katkılarını beklemeye davet etti.",
+     "reason": "It ends without a calm bedtime close."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_028",
+   "system": "direct",
+   "judge": "claude-opus-5-5",
+   "emotion_alignment": 3,
+   "story_structure": 3,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "language_problem",
+     "quote": "dört kenarın tamamen çizinin çok zor olduğunu anlıyor",
+     "reason": "The sentence is ungrammatical and confusing."
+    },
+    {
+     "category": "unsupported_inference",
+     "quote": "Noyan'ın beşiğında oturmuş",
+     "reason": "A cradle is implausible for a preschooler, and the word is misspelled."
+    },
+    {
+     "category": "weak_story_arc",
+     "quote": "Noyan çantasına rozetin kopyasını koydu",
+     "reason": "It contradicts the plan to keep the copy and give away the original."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_024",
+   "system": "direct",
+   "judge": "claude-opus-5-5",
+   "emotion_alignment": 1,
+   "story_structure": 1,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "unusable_output",
+     "quote": "Bir zamanlar, uzun kuyruklu ve sarışın bir sümer şairi vardı.",
+     "reason": "It adds an irrelevant Sumerian poet frame unrelated to the summary."
+    },
+    {
+     "category": "unsupported_inference",
+     "quote": "korkusundan kurtulduğunu gösteriyor",
+     "reason": "It claims a resolution the summary leaves open, since Doruk did not discuss the puppet."
+    },
+    {
+     "category": "emotion_mismatch",
+     "quote": "Kukla ona yaklaştığında geriye doğru atladı.",
+     "reason": "It exaggerates a slight lean back into jumping away."
+    },
+    {
+     "category": "language_problem",
+     "quote": "bir gösteri yapılan kuyrağa girdi",
+     "reason": "'Kuyrağa' is not a Turkish word, and much of the text is incoherent."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_015",
+   "system": "direct",
+   "judge": "claude-opus-5-5",
+   "emotion_alignment": 2,
+   "story_structure": 3,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "unsupported_inference",
+     "quote": "Arkadaşının ona “Beni hep bekletiyorsun” dediğini duydular",
+     "reason": "It reverses who spoke, since Selin said the words."
+    },
+    {
+     "category": "emotion_mismatch",
+     "quote": "Arkadaş ona son derece mutlu olduğunu ve tekrar arkadaşlığına girmesine teşekkür etti.",
+     "reason": "It resolves the open situation too neatly with an invented outcome."
+    },
+    {
+     "category": "language_problem",
+     "quote": "selimin arkadaşını dinlemekten başlamasıydı",
+     "reason": "The name is misspelled and there are typos such as 'üzgünsesin'."
+    }
+   ],
+   "unverified_errors": 0
+  }
+ ]
+}

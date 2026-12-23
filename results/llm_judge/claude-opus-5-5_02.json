@@ -1,0 +1,222 @@
+{
+ "requested_model": "claude-opus-5-5",
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "ratings": [
+  {
+   "input_id": "test_027",
+   "system": "minimal",
+   "judge": "claude-opus-5-5",
+   "emotion_alignment": 2,
+   "story_structure": 2,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "emotion_mismatch",
+     "quote": "Aniden gözlerinde yaşlar belirdi",
+     "reason": "Adds tears, which overdramatizes the gentle missing feeling in the summary."
+    },
+    {
+     "category": "unsupported_inference",
+     "quote": "uzaktaki büyük ağaçları gördü",
+     "reason": "Claims the old tree is visible from the new window, which contradicts the summary."
+    },
+    {
+     "category": "language_problem",
+     "quote": "gizli bir yere esirgalıyordu.",
+     "reason": "The sentence is ungrammatical and contains a non-existent word."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_029",
+   "system": "minimal",
+   "judge": "claude-opus-5-5",
+   "emotion_alignment": 3,
+   "story_structure": 3,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "language_problem",
+     "quote": "uzun günün çarşafları içinde bayrağı taşıdı",
+     "reason": "The phrase is semantically incoherent."
+    },
+    {
+     "category": "unsupported_inference",
+     "quote": "Oyun sonunda oynayan herkes için bir ödül vardı.",
+     "reason": "Invents a rule that everyone gets a prize, which is not in the summary."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_024",
+   "system": "minimal",
+   "judge": "claude-opus-5-5",
+   "emotion_alignment": 2,
+   "story_structure": 2,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "unsupported_inference",
+     "quote": "Kukla her zaman ona yaklaştığında, küçük bir korku",
+     "reason": "Asserts fear that the child never expressed and overgeneralizes it."
+    },
+    {
+     "category": "language_problem",
+     "quote": "Ancak, kuklamın yaklaşması konusunda konuşmamış olmasına rağmen",
+     "reason": "Contains a wrong possessive and meta-text taken from the summary."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_007",
+   "system": "minimal",
+   "judge": "claude-opus-5-5",
+   "emotion_alignment": 2,
+   "story_structure": 2,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "emotion_mismatch",
+     "quote": "çok daha mutlu olduğunu gösteriyordu",
+     "reason": "Turns an ambiguous disappointed moment into clear happiness."
+    },
+    {
+     "category": "unsupported_inference",
+     "quote": "güzel bir uçurtma yaparak eğleniyordu",
+     "reason": "Claims Dilara made the kite, which the summary does not state."
+    },
+    {
+     "category": "language_problem",
+     "quote": "Bu way, uçurtmanın",
+     "reason": "An English word is mixed into the Turkish text."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_013",
+   "system": "direct",
+   "judge": "claude-opus-5-5",
+   "emotion_alignment": 2,
+   "story_structure": 1,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "language_problem",
+     "quote": "arkadaşına something anlatıyordu",
+     "reason": "An English word is mixed into the Turkish text."
+    },
+    {
+     "category": "unsupported_inference",
+     "quote": "konuşma sona ermeden hemen eve gitti",
+     "reason": "Invents that the friend left, which contradicts the summary."
+    },
+    {
+     "category": "weak_story_arc",
+     "quote": "saklanan sarı kedi adında küçük bir köpek vardı",
+     "reason": "The story is confusing and disconnected: a cat-named dog and swapped roles."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_001",
+   "system": "emotion",
+   "judge": "claude-opus-5-5",
+   "emotion_alignment": 3,
+   "story_structure": 2,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "language_problem",
+     "quote": "Ela'nın cüzzamını hissettim",
+     "reason": "Uses 'leprosy' by mistake, which is bizarre and inappropriate wording."
+    },
+    {
+     "category": "unsupported_inference",
+     "quote": "Ama ben onunla beraber bekledim ve onu susturuyordum.",
+     "reason": "The parent was not at school and did not hush the child."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_018",
+   "system": "emotion",
+   "judge": "claude-opus-5-5",
+   "emotion_alignment": 2,
+   "story_structure": 2,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "emotion_mismatch",
+     "quote": "Baran arkadaşıyla parkta yürüyordu.",
+     "reason": "Erases the friend's wish to be alone and Baran's wondering."
+    },
+    {
+     "category": "unsupported_inference",
+     "quote": "Arkadaşın da ona hikâyeleri anlatmış",
+     "reason": "Invents a conversation that did not happen."
+    },
+    {
+     "category": "language_problem",
+     "quote": "bir kahramancı deneyimine geçiş yapmış",
+     "reason": "The phrase is incoherent and meaningless."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_001",
+   "system": "direct",
+   "judge": "claude-opus-5-5",
+   "emotion_alignment": 2,
+   "story_structure": 1,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "unsupported_inference",
+     "quote": "Sana baktım, oğlum",
+     "reason": "Adds dialogue with the sparrow that has no basis in the summary."
+    },
+    {
+     "category": "language_problem",
+     "quote": "Uykuya yattıken, serçenin sözlerini duydun",
+     "reason": "Contains ungrammatical verb forms and inconsistent person."
+    },
+    {
+     "category": "weak_story_arc",
+     "quote": "Bu hikâye Elanın iyi bir adım atmasını teşvik ediyor",
+     "reason": "The poem is incoherent and ends with a didactic meta-comment."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_014",
+   "system": "emotion",
+   "judge": "claude-opus-5-5",
+   "emotion_alignment": 3,
+   "story_structure": 2,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "language_problem",
+     "quote": "birlikte count edmeye başladılar",
+     "reason": "An English word is mixed into the Turkish text."
+    },
+    {
+     "category": "unsupported_inference",
+     "quote": "cebinden cüzdanını çıkardı",
+     "reason": "Introduces an illogical parrot with a wallet unrelated to the summary."
+    }
+   ],
+   "unverified_errors": 0
+  }
+ ]
+}

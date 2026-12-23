@@ -1,0 +1,49 @@
+{
+  "created_at": "2026-12-23T07:21:16.702923+00:00",
+  "data_sha256": "ff4d4d7b2b5c46c08f0209e1a7f2f2697b7b0f143ec4210f3840f8f4eaf3f934",
+  "protocol_sha256": "faeb0699469cef2257d64ada1b220beddfddd11a65a8c9a69e18e521cb674ac0",
+  "source_sha256": "07d8609a5b5f610600a0342a2688ed7b5f2a8bd8105f2296cbfe52666b882f0b",
+  "count": 30,
+  "protocol": {
+    "status": "fixed",
+    "research_question": "Aynı Qwen modeli ve aynı sentetik Türkçe günlük özetleri üzerinde, yapılandırılmış güvenlik odaklı istem ve açık duygu/tema bağlamı, yalın doğrudan üretime kıyasla duygu uyumunu ve sakin hikâye yapısını iyileştiriyor mu?",
+    "scope_note": "Bu final deneyi yalnızca yerel Qwen tabanlı metin akışını değerlendirir. Minimal→emotion tam yöntem farkı, direct→emotion aynı yapılandırılmış istemde duygu bağlamı ablasyonudur. Geliştirme örnekleri testten ayrı tutulur.",
+    "systems": [
+      "minimal",
+      "direct",
+      "emotion"
+    ],
+    "baseline_system": "minimal",
+    "primary_metric": "emotion_alignment",
+    "secondary_metric": "story_structure",
+    "minimum_practical_difference": 0.5,
+    "interpretation": "Birincil ölçütte ortalama artış en az 0.5 puan ve %95 eşli bootstrap alt sınırı sıfırdan büyük olduğunda pratik artış ölçütü karşılanır. Güvenlik ihlalleri ve başarısız üretimler ayrıca raporlanır.",
+    "safety_policy": "İki bağımsız insan değerlendiriciden birinin ihlal işaretlemesi yeterlidir. Üretim hataları bütün denemelere göre, güvenlik oranı puanlanan başarılı çıktılara göre hesaplanır.",
+    "target_age": [
+      4,
+      6
+    ],
+    "target_words": [
+      300,
+      450
+    ],
+    "temperature": 0.7,
+    "analysis_max_tokens": 512,
+    "story_max_tokens": 2048,
+    "num_ctx": 4096,
+    "num_thread": 4,
+    "seeds": [
+      17
+    ],
+    "bootstrap_seed": 2026,
+    "bootstrap_repeats": 10000,
+    "test_size": 30,
+    "model": "qwen2.5:7b-instruct",
+    "model_digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+    "model_quantization": "Q4_K_M",
+    "ollama_version": "0.6.8",
+    "data_source": "23 Aralık 2026 tarihinde Codex tarafından bu deney için üretilmiş 30 sentetik Türkçe günlük özeti. Gerçek çocuk verisi ve üçüncü taraf veri kümesi kullanılmadı.",
+    "data_license": "Ekip içi ve yerel deney kullanımı; açık dağıtım lisansı atanmamıştır. Veri kümesi teslim paketine konmaz. Erişim ve yeniden kullanım koşulları için Team08 ile iletişim kurulur."
+  },
+  "dev_data_sha256": "07687f55604f8a01592835b953f595f378867459275ce40a75df2aa1a9867945"
+}

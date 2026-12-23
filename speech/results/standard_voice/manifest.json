@@ -1,0 +1,225 @@
+{
+ "schema_version": 1,
+ "status": "complete",
+ "model": "tts_models/multilingual/multi-dataset/xtts_v2",
+ "language": "tr",
+ "seed": 42,
+ "speed": 0.95,
+ "pause_ms": 300,
+ "text_sha256": "a72d364e295ecae7bcb9de279902bc6902a54ffdaa1cb552dc26d5efc3fb0be4",
+ "text_characters": 1563,
+ "text_words": 219,
+ "segment_count": 23,
+ "segments": [
+  {
+   "id": 0,
+   "text": "Deniz ve Mavi Kalem Deniz'ın anaokulu kapısında durduğu gün, annesinin elini bırakmadı.",
+   "audio_path": "segment_000.wav",
+   "start_s": 0.0,
+   "end_s": 5.888,
+   "synthesis_s": 18.2941183000803
+  },
+  {
+   "id": 1,
+   "text": "Çocuk unutmuş gibi baktı içeriye giren çocuklarla.",
+   "audio_path": "segment_001.wav",
+   "start_s": 6.188,
+   "end_s": 10.081333333333333,
+   "synthesis_s": 1.125273298472166
+  },
+  {
+   "id": 2,
+   "text": "Öğretmeni yanına bir sandalye çektiğinde, hemen konuşmadı.",
+   "audio_path": "segment_002.wav",
+   "start_s": 10.381333333333334,
+   "end_s": 13.677333333333333,
+   "synthesis_s": 0.8884549010545015
+  },
+  {
+   "id": 3,
+   "text": "Birkaç dakika sonra, masadaki mavi kalemle bir çocuğu çizebildiği resme bir çizgi ekledi.",
+   "audio_path": "segment_003.wav",
+   "start_s": 13.977333333333334,
+   "end_s": 19.918666666666667,
+   "synthesis_s": 1.6768353004008532
+  },
+  {
+   "id": 4,
+   "text": "Deniz'ın yüzünde endişeli ama kararlı bir ifade belirmeye başladı.",
+   "audio_path": "segment_004.wav",
+   "start_s": 20.218666666666667,
+   "end_s": 24.304,
+   "synthesis_s": 1.2931348010897636
+  },
+  {
+   "id": 5,
+   "text": "Anne evde geldiğinde, gününün nasıl geçtiğini sordu.",
+   "audio_path": "segment_005.wav",
+   "start_s": 24.604,
+   "end_s": 30.033333333333335,
+   "synthesis_s": 1.6834960002452135
+  },
+  {
+   "id": 6,
+   "text": "Deniz 'Bilmiyorum, yarın yine o kalemle çizebilir miyim?' dedi.",
+   "audio_path": "segment_006.wav",
+   "start_s": 30.333333333333332,
+   "end_s": 35.29333333333334,
+   "synthesis_s": 1.5643658004701138
+  },
+  {
+   "id": 7,
+   "text": "Bu cevap, annesinin en çok sevdikleri yanını ortaya çıkardı.",
+   "audio_path": "segment_007.wav",
+   "start_s": 35.593333333333334,
+   "end_s": 40.32933333333333,
+   "synthesis_s": 1.2859588004648685
+  },
+  {
+   "id": 8,
+   "text": "Denizin bu durumu, yeni bir ortama alışkanlığını öğrenme deneyimi olarak düşündü.",
+   "audio_path": "segment_008.wav",
+   "start_s": 40.629333333333335,
+   "end_s": 45.68533333333333,
+   "synthesis_s": 1.4150331001728773
+  },
+  {
+   "id": 9,
+   "text": "Öğretmenin yanına sandalye koyması ve onun çizmesine izin vermesi, Deniz'ın kendi hızında katılma konusunda yardımcı oldu.",
+   "audio_path": "segment_009.wav",
+   "start_s": 45.98533333333334,
+   "end_s": 54.06,
+   "synthesis_s": 2.438635600730777
+  },
+  {
+   "id": 10,
+   "text": "Anne, Deniz'in durumunu anladı ve destekçi bir bakışla baktı.",
+   "audio_path": "segment_010.wav",
+   "start_s": 54.36,
+   "end_s": 60.248,
+   "synthesis_s": 2.0112874004989862
+  },
+  {
+   "id": 11,
+   "text": "'Deniz, herkesin farklı temposu var,' dedi.",
+   "audio_path": "segment_011.wav",
+   "start_s": 60.548,
+   "end_s": 63.705333333333336,
+   "synthesis_s": 1.0620967987924814
+  },
+  {
+   "id": 12,
+   "text": "'Biliyor musun?",
+   "audio_path": "segment_012.wav",
+   "start_s": 64.00533333333334,
+   "end_s": 64.83733333333333,
+   "synthesis_s": 0.29446160048246384
+  },
+  {
+   "id": 13,
+   "text": "Ben de sen gibi bir zaman oğlum, yeni şeyler öğrenirken endişe duydum.' Deniz annesinin omzuna sarıldı ve derin nefes aldı.",
+   "audio_path": "segment_013.wav",
+   "start_s": 65.13733333333333,
+   "end_s": 74.00133333333333,
+   "synthesis_s": 2.5413433983922005
+  },
+  {
+   "id": 14,
+   "text": "'Tamam, yarın da o kalemle çizebilirim,' diye sözlerini tamamladı.",
+   "audio_path": "segment_014.wav",
+   "start_s": 74.30133333333333,
+   "end_s": 78.74933333333334,
+   "synthesis_s": 1.3316435012966394
+  },
+  {
+   "id": 15,
+   "text": "Anne Denizin yanına oturdu ve birlikte güzel bir mavi kalem buldular.",
+   "audio_path": "segment_015.wav",
+   "start_s": 79.04933333333334,
+   "end_s": 83.316,
+   "synthesis_s": 1.3330270014703274
+  },
+  {
+   "id": 16,
+   "text": "Çocuğun eline verirken, annesinin gözleri ışıl ışıklandı.",
+   "audio_path": "segment_016.wav",
+   "start_s": 83.616,
+   "end_s": 87.78666666666666,
+   "synthesis_s": 1.327640600502491
+  },
+  {
+   "id": 17,
+   "text": "'İyi iş çıkarmışsın,' dedi.",
+   "audio_path": "segment_017.wav",
+   "start_s": 88.08666666666667,
+   "end_s": 90.26266666666666,
+   "synthesis_s": 0.7606554999947548
+  },
+  {
+   "id": 18,
+   "text": "Deniz kalemle bir resim çizdi.",
+   "audio_path": "segment_018.wav",
+   "start_s": 90.56266666666667,
+   "end_s": 94.648,
+   "synthesis_s": 1.1383875999599695
+  },
+  {
+   "id": 19,
+   "text": "Bu kez, resmi çizebilmek için belki biraz daha zaman aldı ama sonuçta mutlu kaldı.",
+   "audio_path": "segment_019.wav",
+   "start_s": 94.948,
+   "end_s": 100.14266666666667,
+   "synthesis_s": 1.4437007997184992
+  },
+  {
+   "id": 20,
+   "text": "Anne Denizin yanına oturdu ve onun çizimi seyretti.",
+   "audio_path": "segment_020.wav",
+   "start_s": 100.44266666666667,
+   "end_s": 105.36,
+   "synthesis_s": 1.3656213991343975
+  },
+  {
+   "id": 21,
+   "text": "İşte böyle, yeni bir ortama alışkanlık edinme sürecinde deneyimlerin kendi yolculuklarını öğrenmek zorunda bırakabiliriz.",
+   "audio_path": "segment_021.wav",
+   "start_s": 105.66,
+   "end_s": 113.276,
+   "synthesis_s": 2.5741144996136427
+  },
+  {
+   "id": 22,
+   "text": "Ancak herkesin hızı farklıdır ve bu, her zaman rahatlatıcı olabilir.",
+   "audio_path": "segment_022.wav",
+   "start_s": 113.576,
+   "end_s": 118.632,
+   "synthesis_s": 1.5872524995356798
+  }
+ ],
+ "voice_mode": "stock_demo",
+ "speaker_consent_declared": false,
+ "parent_listening_approval": "pending",
+ "whisper_status": "not_run",
+ "python": "3.12.14",
+ "device": "cuda",
+ "hardware": "NVIDIA GeForce RTX 5060",
+ "versions": {
+  "coqui-tts": "0.28.0",
+  "torch": "2.8.0+cu128",
+  "torchaudio": "2.8.0+cu128",
+  "transformers": "5.22.2",
+  "soundfile": "0.14.0",
+  "numpy": "2.5.4"
+ },
+ "model_load_s": 15.80345950089395,
+ "demo_speaker": "Ana Florence",
+ "conditioning_s": 0.00047660060226917267,
+ "sample_rate": 24000,
+ "audio_path": "story.wav",
+ "audio_sha256": "7cb79528293f4d687cfc829ecc2002dc3e99662c0a92fd548fef314bd2d7dead",
+ "audio_duration_s": 118.632,
+ "synthesis_s": 50.43653850257397,
+ "synthesis_rtf": 0.4251512113306188,
+ "total_pipeline_s": 66.49824509955943,
+ "target_3_to_5_min_met": false
+}

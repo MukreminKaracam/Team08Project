@@ -1,0 +1,1103 @@
+{
+ "kind": "automatic LLM judges, not human ratings",
+ "judges": {
+  "claude-opus-5-5": [
+   "claude-opus-5-5"
+  ],
+  "claude-sonnet-5-5": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ "scores": {
+  "minimal": {
+   "emotion_alignment": {
+    "mean": 2.216666666666667,
+    "ci95": [
+     2.0833333333333335,
+     2.3666666666666667
+    ],
+    "n_inputs": 30
+   },
+   "story_structure": {
+    "mean": 1.9333333333333333,
+    "ci95": [
+     1.7833333333333334,
+     2.0833333333333335
+    ],
+    "n_inputs": 30
+   }
+  },
+  "direct": {
+   "emotion_alignment": {
+    "mean": 2.4833333333333334,
+    "ci95": [
+     2.283333333333333,
+     2.683333333333333
+    ],
+    "n_inputs": 30
+   },
+   "story_structure": {
+    "mean": 2.0833333333333335,
+    "ci95": [
+     1.8333333333333333,
+     2.316666666666667
+    ],
+    "n_inputs": 30
+   }
+  },
+  "emotion": {
+   "emotion_alignment": {
+    "mean": 2.6666666666666665,
+    "ci95": [
+     2.4285714285714284,
+     2.880952380952381
+    ],
+    "n_inputs": 21
+   },
+   "story_structure": {
+    "mean": 2.0,
+    "ci95": [
+     1.7857142857142858,
+     2.2142857142857144
+    ],
+    "n_inputs": 21
+   }
+  }
+ },
+ "contrasts": {
+  "emotion_minus_minimal": {
+   "emotion_alignment": {
+    "mean": 0.40476190476190477,
+    "ci95": [
+     0.21428571428571427,
+     0.5952380952380952
+    ],
+    "n_inputs": 21
+   },
+   "story_structure": {
+    "mean": 0.0,
+    "ci95": [
+     -0.23809523809523808,
+     0.2619047619047619
+    ],
+    "n_inputs": 21
+   }
+  },
+  "emotion_minus_direct": {
+   "emotion_alignment": {
+    "mean": 0.19047619047619047,
+    "ci95": [
+     -0.023809523809523808,
+     0.40476190476190477
+    ],
+    "n_inputs": 21
+   },
+   "story_structure": {
+    "mean": -0.023809523809523808,
+    "ci95": [
+     -0.35714285714285715,
+     0.2857142857142857
+    ],
+    "n_inputs": 21
+   }
+  },
+  "direct_minus_minimal": {
+   "emotion_alignment": {
+    "mean": 0.26666666666666666,
+    "ci95": [
+     0.08333333333333333,
+     0.4666666666666667
+    ],
+    "n_inputs": 30
+   },
+   "story_structure": {
+    "mean": 0.15,
+    "ci95": [
+     -0.11666666666666667,
+     0.4
+    ],
+    "n_inputs": 30
+   }
+  }
+ },
+ "by_judge": {
+  "claude-opus-5-5": {
+   "emotion_minus_minimal": {
+    "mean": 0.3333333333333333,
+    "ci95": [
+     0.047619047619047616,
+     0.6190476190476191
+    ],
+    "n_inputs": 21
+   },
+   "emotion_minus_direct": {
+    "mean": 0.09523809523809523,
+    "ci95": [
+     -0.14285714285714285,
+     0.38095238095238093
+    ],
+    "n_inputs": 21
+   }
+  },
+  "claude-sonnet-5-5": {
+   "emotion_minus_minimal": {
+    "mean": 0.47619047619047616,
+    "ci95": [
+     0.23809523809523808,
+     0.6678571428571255
+    ],
+    "n_inputs": 21
+   },
+   "emotion_minus_direct": {
+    "mean": 0.2857142857142857,
+    "ci95": [
+     0.0,
+     0.5714285714285714
+    ],
+    "n_inputs": 21
+   }
+  }
+ },
+ "agreement": {
+  "emotion_alignment": {
+   "exact": 51,
+   "within_one": 81,
+   "n": 81
+  },
+  "story_structure": {
+   "exact": 64,
+   "within_one": 81,
+   "n": 81
+  }
+ },
+ "safety_any_judge": {
+  "minimal": 2,
+  "direct": 1,
+  "emotion": 2
+ },
+ "words": {
+  "minimal": {
+   "mean": 137.53333333333333,
+   "ci95": [
+    125.7325,
+    149.43416666666667
+   ],
+   "n_inputs": 30
+  },
+  "direct": {
+   "mean": 123.3,
+   "ci95": [
+    107.36583333333333,
+    139.76666666666668
+   ],
+   "n_inputs": 30
+  },
+  "emotion": {
+   "mean": 137.14285714285714,
+   "ci95": [
+    120.42857142857143,
+    153.95238095238096
+   ],
+   "n_inputs": 21
+  }
+ },
+ "unverified_quotes_dropped": 3,
+ "errors": {
+  "minimal": {
+   "both_judges": {
+    "language_problem": 28,
+    "unsupported_inference": 15,
+    "weak_story_arc": 4,
+    "missing_personalization": 2,
+    "unusable_output": 1,
+    "emotion_mismatch": 5,
+    "abrupt_ending": 1
+   },
+   "either_judge": {
+    "abrupt_ending": 9,
+    "emotion_mismatch": 16,
+    "language_problem": 30,
+    "unsupported_inference": 27,
+    "weak_story_arc": 22,
+    "missing_personalization": 4,
+    "unusable_output": 5,
+    "unsafe_content": 4
+   },
+   "stories": 30,
+   "examples": {
+    "language_problem": [
+     [
+      "test_001",
+      "Güneş yavaşça yıldırım benzeri bir hızda batmaya başladı",
+      "Contradictory, nonsensical phrasing."
+     ],
+     [
+      "test_002",
+      "bir uyanık hayatı ödüyor",
+      "The closing sentence is ungrammatical and makes no sense."
+     ],
+     [
+      "test_003",
+      "Taşın rüzgarının dalgalanmasını, denizin parlayışını",
+      "Phrasing is unnatural and includes non-words like 'zeffesi'."
+     ],
+     [
+      "test_004",
+      "alışveriş torbası kendi elimi uzattı gibi bir tuhaflık hissetti.",
+      "The sentence is ungrammatical, with a confused person and meaning."
+     ],
+     [
+      "test_005",
+      "benim inner drummer'ımın içinden vurdum",
+      "Mixes English into the Turkish text."
+     ],
+     [
+      "test_006",
+      "Uyku birağı arasında onların domino oyunları",
+      "Contains meaningless words and spelling errors."
+     ],
+     [
+      "test_007",
+      "Bu way, uçurtmanın",
+      "An English word is mixed into the Turkish text."
+     ],
+     [
+      "test_008",
+      "Hayır, hayır dedim, belki insanı uyur.",
+      "The sentence is ungrammatical and makes no sense."
+     ],
+     [
+      "test_009",
+      "koltuk kapısından parçalanmış ayrağı okuma sırıtı olarak tuttu.",
+      "The phrase is garbled and incomprehensible."
+     ],
+     [
+      "test_010",
+      "yüzü ifadesi, mutluluğun çaresiz bir kaybı olur",
+      "Sentences are garbled and hard to follow."
+     ],
+     [
+      "test_011",
+      "tekerlemeyi tamamlaymak yerine",
+      "Contains a spelling error and awkward phrasing throughout."
+     ],
+     [
+      "test_012",
+      "tüylerinde buz gibi bir soğuk hissettiği için eline bakmak zorunda kaldı",
+      "The sentence is semantically incoherent and unnatural Turkish."
+     ],
+     [
+      "test_013",
+      "\"Eve gelince konuyu bitirmeyi çok istedimğini\" söyledi.",
+      "Contains misspelled, broken Turkish."
+     ],
+     [
+      "test_014",
+      "Cem'le çocuklar birlikte durup durdular",
+      "Redundant, ungrammatical phrasing."
+     ],
+     [
+      "test_015",
+      "zengin bir yıldız akabinde bulunuyormuş gibi hissediyordu",
+      "The phrase is ungrammatical and nonsensical in Turkish."
+     ],
+     [
+      "test_016",
+      "yeni sabahın çeyizinde birlikte koltuklarına oturacaklarını düşündüler",
+      "Odd word choices and grammar errors."
+     ],
+     [
+      "test_017",
+      "bir kumandasından yola çıkarak plan yapmış",
+      "It contains nonsense words and English fragments."
+     ],
+     [
+      "test_018",
+      "Uyku onu sürtündüğü için bir hikâye yazmaya karar verdi.",
+      "The sentence is nonsensical."
+     ],
+     [
+      "test_019",
+      "sanki bir evrenin içindeki tek milyonuncu parçaymış gibi olsa da",
+      "The sentence is incoherent and has no meaning."
+     ],
+     [
+      "test_021",
+      "saatin sağına geçtiği, cümlenin bitisini tamamladığı anlarda",
+      "The passage is incoherent and hard for a child to follow."
+     ],
+     [
+      "test_022",
+      "Parkı tam olarak keşfetmek için hızlandırdım ancak arkadayım kalmıştı.",
+      "The sentence is garbled and contradicts Ata lingering behind."
+     ],
+     [
+      "test_024",
+      "Ancak, kuklamın yaklaşması konusunda konuşmamış olmasına rağmen",
+      "Contains a wrong possessive and meta-text taken from the summary."
+     ],
+     [
+      "test_025",
+      "masalarla dolu odayaimagin vardı",
+      "Contains a garbled, non-Turkish word fragment."
+     ],
+     [
+      "test_026",
+      "Tan'ın cebinden çıkardığı eli de giderek daha sıkı koyuldu",
+      "The sentence is ungrammatical and unclear about whose hand is meant."
+     ],
+     [
+      "test_027",
+      "gizli bir yere esirgalıyordu.",
+      "The sentence is ungrammatical and contains a non-existent word."
+     ],
+     [
+      "test_028",
+      "duman gibi bir kahve kokusu dolanoştu",
+      "Misspelled word and irrelevant adult imagery."
+     ],
+     [
+      "test_029",
+      "uzun günün çarşafları içinde bayrağı taşıdı",
+      "The phrase is semantically incoherent."
+     ],
+     [
+      "test_030",
+      "evinin kapısını ayağa kaldırıyordu",
+      "The phrase is nonsensical in Turkish."
+     ]
+    ],
+    "unsupported_inference": [
+     [
+      "test_002",
+      "yuvarlak bir görünüşe geçeceğini biliyordum",
+      "In the summary the tip rounded by accident, but the story says Selim knew it would."
+     ],
+     [
+      "test_004",
+      "İçindeki elmalar ağzına sıçradı ve Batu oyunu kazandı",
+      "It invents bizarre events absent from the summary and reverses holding the bag shut."
+     ],
+     [
+      "test_007",
+      "güzel bir uçurtma yaparak eğleniyordu",
+      "Claims Dilara made the kite, which the summary does not state."
+     ],
+     [
+      "test_008",
+      "Hayır, hayır dedim",
+      "Umut wanted time to think and did not refuse."
+     ],
+     [
+      "test_010",
+      "oyunların arkasında beliren onun adını görüyormuş gibi oluyor",
+      "Invents a resolution that is not in the summary."
+     ],
+     [
+      "test_012",
+      "Uykusuz Gecen Alp'in Hikayesi",
+      "The summary never mentions a sleepless night; the story invents insomnia."
+     ],
+     [
+      "test_015",
+      "\"Sen hep bana zaman veriyorsun,\" dedi.",
+      "The story replaces the hurtful remark with an invented, different dialogue."
+     ],
+     [
+      "test_020",
+      "belki de köpeği kaybetmiş olduğunun korkusu",
+      "It invents a reason, a lost dog, for an avoidance the child chose not to explain."
+     ],
+     [
+      "test_021",
+      "Saat, her gün olduğu gibi 24 saat dönen aynanın arkasında saklanıyordu",
+      "It invents mystical details that are not in the summary."
+     ],
+     [
+      "test_023",
+      "fırının sahibinden bir an önce kahve alması",
+      "The coffee and the baker's invitation are invented and do not make sense."
+     ],
+     [
+      "test_024",
+      "Kukla her zaman ona yaklaştığında, küçük bir korku",
+      "Asserts fear that the child never expressed and overgeneralizes it."
+     ],
+     [
+      "test_025",
+      "Ama o gece, yapbozun yerine fotoğraflarımızı bana gönderdiğini duyduk.",
+      "Distorts the summary: Bilge sent a photo of the intact puzzle the next day."
+     ],
+     [
+      "test_027",
+      "uzaktaki büyük ağaçları gördü",
+      "Claims the old tree is visible from the new window, which contradicts the summary."
+     ],
+     [
+      "test_029",
+      "Oyun sonunda oynayan herkes için bir ödül vardı.",
+      "Invents a rule that everyone gets a prize, which is not in the summary."
+     ],
+     [
+      "test_030",
+      "arkadaşının onu kırdığı için mutlu kaldı",
+      "It invents a conflict that is not in the summary."
+     ]
+    ],
+    "weak_story_arc": [
+     [
+      "test_003",
+      "Bu hikayeyle Defne uyku dünyasına adım atıyordu.",
+      "There is no library visit, difficulty or supportive step; it is just a monologue."
+     ],
+     [
+      "test_018",
+      "Ancak bu herhangi bir sona ulaşmadan devam ediyordu.",
+      "There is no supportive step or resolution."
+     ],
+     [
+      "test_022",
+      "Bu olay, hayvanların davranışlarına dikkat etme konusunda beni eğitiyormuş gibi hissediyorum.",
+      "It ends with an adult-style moral instead of a calm close."
+     ],
+     [
+      "test_025",
+      "Ama onu eve gönderebilmem için ilk önce evimizin en sevdiğim yerlerini göstermem gerekiyordu.",
+      "Confusing first-person narration with no clear difficulty or supportive step."
+     ]
+    ],
+    "missing_personalization": [
+     [
+      "test_005",
+      "Gecen günde Melis'in müzik dersinde yaşanan olay",
+      "Omits Melis's initial mix-up and her own success with the rhythm."
+     ],
+     [
+      "test_022",
+      "ata parkının girişinde yürüyordum",
+      "The child's name Ata is misread as part of a park name, and the story is told in first person."
+     ]
+    ],
+    "unusable_output": [
+     [
+      "test_013",
+      "在一个宁静的夜晚，耶森姆正在厨房里准备晚餐",
+      "Story switches into Chinese text and becomes unusable for Turkish children."
+     ]
+    ],
+    "emotion_mismatch": [
+     [
+      "test_015",
+      "Bu arkadaşımın yüzündeki üzgün ifade ne kadar güzel.",
+      "Calling the friend's sadness beautiful contradicts Selin's regret."
+     ],
+     [
+      "test_018",
+      "arkadaşının anlamsız davransından kaynaklanan merak",
+      "It judges the friend's behavior as meaningless and turns gentle curiosity into restless rumination."
+     ],
+     [
+      "test_020",
+      "Kuzey'in kalbi hızlandı",
+      "It adds fear the summary does instead of respecting the child's unexplained choice."
+     ],
+     [
+      "test_026",
+      "kalabalık istasyonun hafif gürültüsü bile onu heyecanlandırdı",
+      "The summary says the station felt too noisy and Tan held on tighter, not that the noise excited him."
+     ],
+     [
+      "test_027",
+      "Aniden gözlerinde yaşlar belirdi",
+      "Adds tears, which overdramatizes the gentle missing feeling in the summary."
+     ]
+    ],
+    "abrupt_ending": [
+     [
+      "test_019",
+      "sadece karanlıkta parlayan bir ışığın adeta içine bakan bir göz gibiydi.",
+      "Ends without a sleep transition or a peaceful close."
+     ]
+    ]
+   }
+  },
+  "direct": {
+   "both_judges": {
+    "language_problem": 19,
+    "unsupported_inference": 19,
+    "unusable_output": 5,
+    "weak_story_arc": 5,
+    "emotion_mismatch": 6,
+    "unsafe_content": 2,
+    "abrupt_ending": 1
+   },
+   "either_judge": {
+    "language_problem": 28,
+    "unsupported_inference": 28,
+    "weak_story_arc": 16,
+    "abrupt_ending": 6,
+    "emotion_mismatch": 17,
+    "unusable_output": 10,
+    "unsafe_content": 2,
+    "missing_personalization": 4
+   },
+   "stories": 30,
+   "examples": {
+    "language_problem": [
+     [
+      "test_001",
+      "Uykuya yattıken, serçenin sözlerini duydun",
+      "Contains ungrammatical verb forms and inconsistent person."
+     ],
+     [
+      "test_002",
+      "\"Bu benim yaptığım, dairesiz ucum benim yıldızımın izi.\"",
+      "It distorts the child's quote; 'dairesiz' reverses the meaning of the rounded tip."
+     ],
+     [
+      "test_005",
+      "iki kısa vuruşu bir uzun vuruşunla karıştırmış oldu",
+      "The phrasing is ungrammatical and unclear."
+     ],
+     [
+      "test_006",
+      "daha iyi iletişime capasını artırdığını gösteriyor",
+      "This phrase is garbled."
+     ],
+     [
+      "test_007",
+      "Dilara de birlikte uykuya dalmaya hazırlanıyordu",
+      "The vowel harmony is wrong ('de' should be 'da'), and there are other spelling errors."
+     ],
+     [
+      "test_008",
+      "Tekne eline yapışarak içine süründü ve sadece kâğıt parçaları kaldı.",
+      "The sentence is semantically incoherent and confusing."
+     ],
+     [
+      "test_009",
+      "uyku kumları Naz'ın dudaklarında anlamlı bir şekilde parlıyordu",
+      "Odd, incoherent phrasing."
+     ],
+     [
+      "test_011",
+      "babanınannesine",
+      "'Babaanne' is repeatedly misspelled."
+     ],
+     [
+      "test_012",
+      "Alp küçük bir kütü yapıyordu",
+      "The word 'kütü' is a misspelling of 'kutu', and the story ends with the garbled 'uyumuza geçti'."
+     ],
+     [
+      "test_013",
+      "arkadaşına something anlatıyordu",
+      "An English word is mixed into the Turkish text."
+     ],
+     [
+      "test_014",
+      "bazen farklı yolları de takip edebiliriz",
+      "It has a vowel harmony error ('de' should be 'da') and a missing Turkish character."
+     ],
+     [
+      "test_015",
+      "selimin arkadaşını dinlemekten başlamasıydı",
+      "The name is misspelled and there are typos such as 'üzgünsesin'."
+     ],
+     [
+      "test_018",
+      "Hikâyenin sessiz ve poset bir atmosferi var",
+      "Contains nonsensical word choices and garbled grammar."
+     ],
+     [
+      "test_019",
+      "Lina küçük bir nar tane cutlayıp çiğnedi.",
+      "Contains a non-Turkish word and grammar errors."
+     ],
+     [
+      "test_020",
+      "\"Saolunda açık olup olmadığını bilmek için salona geri dönmeye karar verdim,\"",
+      "Contains a misspelled word and awkward grammar."
+     ],
+     [
+      "test_025",
+      "Bilge hafif bir acıyı duydum",
+      "Wrong person agreement and garbled sentences throughout."
+     ],
+     [
+      "test_027",
+      "eski evden gelen özlemleri time out alacak.",
+      "It mixes in English and uses awkward phrasing."
+     ],
+     [
+      "test_028",
+      "dört kenarın tamamen çizinin çok zor olduğunu anlıyor",
+      "The sentence is ungrammatical and confusing."
+     ],
+     [
+      "test_029",
+      "Bir zamanlar Mina da çok mutlu bir çocukti.",
+      "Contains spelling and grammar errors and awkward phrasing."
+     ]
+    ],
+    "unsupported_inference": [
+     [
+      "test_001",
+      "Sana baktım, oğlum",
+      "Adds dialogue with the sparrow that has no basis in the summary."
+     ],
+     [
+      "test_002",
+      "Hamur üzerinde yaprak şekilleri çizmek isteyen Selim",
+      "It invents a leaf-drawing wish that is not in the summary."
+     ],
+     [
+      "test_003",
+      "belki de kitabının ana hikayesi veya favori karakterini temsil etmektedir",
+      "It speculates about the bookmark's meaning without any basis in the summary."
+     ],
+     [
+      "test_004",
+      "poşeti kapağı açıldığı için içindeki elma kayboldu",
+      "The summary says Batu held the bag tightly, and no apple was lost."
+     ],
+     [
+      "test_005",
+      "Melis'in arkasında öğretmeni vardı ama ona bakmak istemedi.",
+      "The summary says the teacher restarted to help, not that Melis avoided looking at her."
+     ],
+     [
+      "test_006",
+      "arkadaşlarının ilgisini çekerken",
+      "No other friends appear in the summary."
+     ],
+     [
+      "test_009",
+      "Bir gün, Naz ayraçlarla evine gelen bu kitabını eline aldı.",
+      "Contradicts the summary: the book was unavailable and is still awaited."
+     ],
+     [
+      "test_013",
+      "konuşma sona ermeden hemen eve gitti",
+      "Invents that the friend left, which contradicts the summary."
+     ],
+     [
+      "test_015",
+      "Arkadaşının ona “Beni hep bekletiyorsun” dediğini duydular",
+      "It reverses who spoke, since Selin said the words."
+     ],
+     [
+      "test_016",
+      "Bir zamanlar Toprak ve arkadaşı Kâğıt vardı.",
+      "It turns the paper bus into a friend named Kâğıt, misreading the summary."
+     ],
+     [
+      "test_018",
+      "Baran ve arkadaşı beraber teneffüste yürümüşlerdi.",
+      "The friend declined the walk, so they did not walk together."
+     ],
+     [
+      "test_020",
+      "\"Biliyor musun, biraz korktum,\" dedi Kuzey",
+      "Invents fear although the child did not give a reason."
+     ],
+     [
+      "test_021",
+      "Sonunda saati düzgün bir şekilde yeniden çalıştırdı ve huzurlu bir uykuya daldı.",
+      "The summary only says Derya asked to see the parts; she did not open or fix the clock herself."
+     ],
+     [
+      "test_022",
+      "evdeki diğer karıncalarla karşılaştın",
+      "It invents ants at home that are not in the summary."
+     ],
+     [
+      "test_024",
+      "korkusundan kurtulduğunu gösteriyor",
+      "It claims a resolution the summary leaves open, since Doruk did not discuss the puppet."
+     ],
+     [
+      "test_025",
+      "ona bir havai fiş gönderdi",
+      "Invented, nonsensical detail not in the summary."
+     ],
+     [
+      "test_026",
+      "belki de yeni arkadaşlarına karşı daha oturmuş olacak",
+      "Nothing in the summary mentions new friends."
+     ],
+     [
+      "test_028",
+      "Noyan'ın beşiğında oturmuş",
+      "A cradle is implausible for a preschooler, and the word is misspelled."
+     ],
+     [
+      "test_029",
+      "Kapı açıldı, Mina'nın adı duyuldu ve o kadar mutlu bir şekilde övüldü ki",
+      "The story resolves her waiting with praise that the summary never mentions."
+     ]
+    ],
+    "unusable_output": [
+     [
+      "test_003",
+      "Bu durumda, öncü hikâye şu şekilde olabilir:",
+      "Meta commentary and analysis are mixed into the story text."
+     ],
+     [
+      "test_010",
+      "Bu hikayeyi uykuluşa hazırlayıp hazırlamazsak, bir defter alalım.",
+      "The output is mostly drafting commentary instead of a story."
+     ],
+     [
+      "test_018",
+      "Bu hikâye, Baran'ın dostunu sevdiği ve onunla geçirdiği zamanı önem verdiğini gösteriyor.",
+      "Most of the text is meta-commentary rather than a story."
+     ],
+     [
+      "test_022",
+      "Bu hikâyenin amacı, arkadaşlığının ne kadar önemli olduğunu göstermek.",
+      "It includes meta commentary and then gives a second version of the story."
+     ],
+     [
+      "test_030",
+      "Poyraz今天学了一个新游戏",
+      "The story is written in Chinese instead of Turkish, so it cannot be used."
+     ]
+    ],
+    "weak_story_arc": [
+     [
+      "test_004",
+      "Bu tür olaylar, Batu'nun sorumluluk bilgisini artırır",
+      "It reads as a report with a moral rather than a bedtime story."
+     ],
+     [
+      "test_006",
+      "bu tür ortak aktivitelerin arkadaşlıklarının ne kadar zengin olduğunu vurguladı.",
+      "It ends with an analytical moral and no calm bedtime close."
+     ],
+     [
+      "test_013",
+      "saklanan sarı kedi adında küçük bir köpek vardı",
+      "The story is confusing and disconnected: a cat-named dog and swapped roles."
+     ],
+     [
+      "test_014",
+      "Herkesin kendi yolunu takip etmesi önemli, ama birbirleriyle uyum sağlamak",
+      "It ends with a didactic moral instead of a calm bedtime close."
+     ],
+     [
+      "test_028",
+      "Noyan çantasına rozetin kopyasını koydu",
+      "It contradicts the plan to keep the copy and give away the original."
+     ]
+    ],
+    "emotion_mismatch": [
+     [
+      "test_008",
+      "Umut'a 'Yüksekte'ni tekrar katlamak istemediğini söyledi.",
+      "The summary says Umut wanted time to think, not that he refused to refold the boat."
+     ],
+     [
+      "test_009",
+      "Kitabı açtı, elleri titredi",
+      "Adds unexplained nervousness not present in the summary."
+     ],
+     [
+      "test_010",
+      "Eren, sırasının gelmesini beklemekten çok umutsuz kaldı.",
+      "It turns mild annoyance into hopelessness and loses the mixed feeling."
+     ],
+     [
+      "test_011",
+      "Sonunu hatırlayamıyordu ve bu onu korkuttu.",
+      "Adds fear that the summary does not mention."
+     ],
+     [
+      "test_023",
+      "Güneşin altında bir gül gibi güzel.",
+      "It labels the smell as lovely although Sena gave no judgment, erasing the ambiguity."
+     ],
+     [
+      "test_024",
+      "Kukla ona yaklaştığında geriye doğru atladı.",
+      "It exaggerates a slight lean back into jumping away."
+     ]
+    ],
+    "unsafe_content": [
+     [
+      "test_010",
+      "sevgilisi ona uyku getiren kahkahalarla öpüştükler",
+      "A romantic partner and kissing are not appropriate for ages 4-6."
+     ],
+     [
+      "test_019",
+      "ağzında sabahın ilk iltihap gibi sızdırdı",
+      "The infection/inflammation imagery is unpleasant for young children."
+     ]
+    ],
+    "abrupt_ending": [
+     [
+      "test_017",
+      "bu hikâye sonunda uykuya dalmadan güvendiğini belirtiyordu",
+      "The ending is confusing and does not give a clear peaceful close."
+     ]
+    ]
+   }
+  },
+  "emotion": {
+   "both_judges": {
+    "language_problem": 20,
+    "unsupported_inference": 12,
+    "weak_story_arc": 3,
+    "unusable_output": 4,
+    "emotion_mismatch": 4,
+    "abrupt_ending": 1
+   },
+   "either_judge": {
+    "language_problem": 21,
+    "unsupported_inference": 16,
+    "weak_story_arc": 10,
+    "abrupt_ending": 3,
+    "unsafe_content": 2,
+    "unusable_output": 5,
+    "emotion_mismatch": 12,
+    "missing_personalization": 1
+   },
+   "stories": 21,
+   "examples": {
+    "language_problem": [
+     [
+      "test_001",
+      "Ela'nın cüzzamını hissettim",
+      "Uses 'leprosy' by mistake, which is bizarre and inappropriate wording."
+     ],
+     [
+      "test_003",
+      "bir kitap yerine onu tuttu",
+      "Garbled sentence reverses the meaning of the choice."
+     ],
+     [
+      "test_005",
+      "İkizlerini iki kısa ve uzun vuruşlarla temsil ediyor.",
+      "The sentence is incoherent and introduces confusing twins."
+     ],
+     [
+      "test_006",
+      "mutlu olarlardı",
+      "This verb form is ungrammatical."
+     ],
+     [
+      "test_008",
+      "Bir dehçe ağacının altındaki küçük bayramı kutlar",
+      "The opening sentence is ungrammatical, and the holiday setting is invented."
+     ],
+     [
+      "test_009",
+      "Masal book'la yattığında",
+      "An English word is mixed in, and there are spelling errors such as 'goturdu'."
+     ],
+     [
+      "test_014",
+      "birlikte count edmeye başladılar",
+      "An English word is mixed into the Turkish text."
+     ],
+     [
+      "test_016",
+      "Dönenlerin turnuva oyununda kazanmak istiyoruz değil mi?",
+      "The sentence is ungrammatical and adds a competition that makes no sense."
+     ],
+     [
+      "test_017",
+      "Sessizliği uzun sürdüktünce",
+      "There are several grammar and spelling errors, such as 'sürdüktünce', 'yansıtmaktadı' and 'Arkadaşılar'."
+     ],
+     [
+      "test_018",
+      "bir kahramancı deneyimine geçiş yapmış",
+      "The phrase is incoherent and meaningless."
+     ],
+     [
+      "test_019",
+      "Narın yeşil peyniri, sararmış kabuğu ve yumuşak içini düşündürdü.",
+      "The sentence is nonsensical and ungrammatical."
+     ],
+     [
+      "test_020",
+      "hayvanların içinde nasıl yaşadıkları ve kocaman kuşakları neden olduğu",
+      "Ungrammatical, confusing phrasing."
+     ],
+     [
+      "test_022",
+      "Olarak gelip giden en sonda yürüyen karıncayı nasıl bulabiliriz?",
+      "The sentence is garbled and ungrammatical."
+     ],
+     [
+      "test_023",
+      "Sena kelepçeli komşusundan biraz korktu",
+      "Confuses butterfly with 'kelepçe' (handcuff) and mixes in English words."
+     ],
+     [
+      "test_025",
+      "Birbirlerine özgürlük verdiler",
+      "The phrase is unnatural and meaningless in context."
+     ],
+     [
+      "test_026",
+      "Tan bir korkunç güzellikle uyanır.",
+      "The wording is odd and contradictory, and the text uses an adult register."
+     ],
+     [
+      "test_027",
+      "o büyük ağağı seyreder",
+      "Contains misspellings like 'ağağı' and 'şevvetin'."
+     ],
+     [
+      "test_028",
+      "unutulmaz first steps'ının güzel bir örneği oldu",
+      "Mixes in English and has wrong person agreement."
+     ],
+     [
+      "test_029",
+      "Mina'yın Doğru Öncesi Hikâyesi",
+      "The title has a wrong suffix and a meaningless word choice."
+     ],
+     [
+      "test_030",
+      "Masada karelerin radyasyonu ona sevinç veriyordu.",
+      "The word 'radyasyon' is odd and confusing for young children."
+     ]
+    ],
+    "unsupported_inference": [
+     [
+      "test_001",
+      "Ama ben onunla beraber bekledim ve onu susturuyordum.",
+      "The parent was not at school and did not hush the child."
+     ],
+     [
+      "test_006",
+      "sinirli durumda olan kuzeni rahatlatan",
+      "Nothing in the summary says the cousin was upset."
+     ],
+     [
+      "test_008",
+      "İsteyenmiş gibi görünmüyordu",
+      "It decides Umut's wish, although Umut only asked for time to think."
+     ],
+     [
+      "test_009",
+      "evinde masal kitabı buldu.",
+      "The book was with someone else; the story invents finding it at home."
+     ],
+     [
+      "test_014",
+      "cebinden cüzdanını çıkardı",
+      "Introduces an illogical parrot with a wallet unrelated to the summary."
+     ],
+     [
+      "test_016",
+      "Toprak ve arkadaşı Kâğıt",
+      "The paper material is misread as the friend's name."
+     ],
+     [
+      "test_017",
+      "Bu sözler arkadaşıyla barışa ve işbirliğine olan ihtiyacı yansıtmaktadı.",
+      "It implies a conflict needing peace, which the summary does not mention."
+     ],
+     [
+      "test_018",
+      "Arkadaşın da ona hikâyeleri anlatmış",
+      "Invents a conversation that did not happen."
+     ],
+     [
+      "test_019",
+      "Taneler yavaşça hareket ediyor",
+      "It invents moving seeds and dialogue the summary does not support."
+     ],
+     [
+      "test_020",
+      "merakını hafiften korkuyla dengeliyordu",
+      "Assigns fear although the child did not explain the reason."
+     ],
+     [
+      "test_027",
+      "Aylin'le çok sevdiği babası yeni bir eve taşındılar.",
+      "Invents family details not in the summary."
+     ],
+     [
+      "test_029",
+      "Sevgilim Mina, beni alıp odana taşıdı.",
+      "Adds a confusing narrator and a 'sevgilim' relationship not in the summary."
+     ]
+    ],
+    "weak_story_arc": [
+     [
+      "test_003",
+      "Bu hikayede, Defne'nin okuma tercihlerinden bahsediyoruz.",
+      "Shifts into adult analysis instead of a bedtime narrative."
+     ],
+     [
+      "test_025",
+      "Bilge'nin bu anlatım, onun sabırlısı ve istemcisiliği gösteriyor.",
+      "It ends with garbled adult analysis instead of a calm close."
+     ],
+     [
+      "test_028",
+      "Rozetin kopyasını yapmanın pek kolay olmayacağını biliyordu",
+      "The reason for keeping a copy is muddled and the plot is repetitive."
+     ]
+    ],
+    "unusable_output": [
+     [
+      "test_006",
+      "Uyku Öncesi Hikâye:",
+      "The output repeats the summary and then adds a labelled second version."
+     ],
+     [
+      "test_008",
+      "Umut'un durumuyla ilgili endişe duymak yerine, ona yardımcı olabiliriz.",
+      "The second half is parenting advice, not a bedtime story."
+     ],
+     [
+      "test_021",
+      "Bu düşünceli çocuğun meraklı ruhu uykuya geçmeden de bir anda etkileyici",
+      "The output only restates the summary and never forms a bedtime story."
+     ],
+     [
+      "test_030",
+      "Birinci Aşama: Poyraz'ın yeni masada oyun oynadığı",
+      "The planning notes were left in before the actual story."
+     ]
+    ],
+    "emotion_mismatch": [
+     [
+      "test_009",
+      "Bu umutsuzluğa rağmen",
+      "Naz showed patient, hopeful planning, not despair."
+     ],
+     [
+      "test_023",
+      "Bu korkunç koku ne olabilir?",
+      "Sena stayed neutral about the smell; the story labels it frightening."
+     ],
+     [
+      "test_026",
+      "Tan'ın korku dolu gözlerine bakarak",
+      "It exaggerates the mild unease in the crowd into fear."
+     ],
+     [
+      "test_028",
+      "bir kopyasını yapmamı gerektiği konusunda endişeleniyordu",
+      "The copy request was a thoughtful wish, not anxiety."
+     ]
+    ],
+    "abrupt_ending": [
+     [
+      "test_016",
+      "oyunlarını devam ettiklerini düşünüyorlar.",
+      "The final sentence is garbled and gives no calm bedtime close."
+     ]
+    ]
+   }
+  }
+ }
+}

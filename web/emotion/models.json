@@ -1,0 +1,58 @@
+[
+  {
+    "id": "furkankarakuz/turkish-emotion-classifier",
+    "revision": "0754f227aea5a9e4a366e98e36c72dcb47aff62f",
+    "name": "BERTurk · 6 duygu",
+    "license": "MIT",
+    "maxTokens": 128,
+    "labelMap": {
+      "anger": "öfke",
+      "disgust": "tiksinti",
+      "fear": "korku",
+      "joy": "mutluluk",
+      "sadness": "üzüntü",
+      "surprise": "şaşkınlık"
+    },
+    "classificationMode": "single_label"
+  },
+  {
+    "id": "BurakshDev/berturk-turkish-emotion-8class",
+    "revision": "6330c4a052880c7b075a154e91d3b4f3a687bf74",
+    "name": "BERTurk · 8 duygu",
+    "license": "CC-BY-NC-4.0",
+    "maxTokens": 128,
+    "labelMap": {
+      "mutluluk": "mutluluk",
+      "üzüntü": "üzüntü",
+      "öfke": "öfke",
+      "korku": "korku",
+      "şaşkınlık": "şaşkınlık",
+      "tiksinti": "tiksinti",
+      "sevgi": "sevgi",
+      "nötr": "nötr"
+    },
+    "classificationMode": "single_label"
+  },
+  {
+    "id": "tabularisai/multilingual-emotion-classification",
+    "revision": "b70346f3d6015955e4ae7fdd345358f0811190a7",
+    "name": "TabularisAI · 11 duygu",
+    "license": "MIT",
+    "maxTokens": 192,
+    "classificationMode": "multi_label",
+    "decisionThreshold": 0.5,
+    "labelMap": {
+      "anger": "öfke",
+      "contempt": "küçümseme",
+      "disgust": "tiksinti",
+      "fear": "korku",
+      "frustration": "engellenmişlik",
+      "gratitude": "minnettarlık",
+      "joy": "mutluluk",
+      "love": "sevgi",
+      "neutral": "nötr",
+      "sadness": "üzüntü",
+      "surprise": "şaşkınlık"
+    }
+  }
+]

@@ -1,0 +1,222 @@
+{
+ "requested_model": "claude-sonnet-5-5",
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "ratings": [
+  {
+   "input_id": "test_016",
+   "system": "minimal",
+   "judge": "claude-sonnet-5-5",
+   "emotion_alignment": 2,
+   "story_structure": 2,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "language_problem",
+     "quote": "yeni sabahın çeyizinde birlikte koltuklarına oturacaklarını düşündüler",
+     "reason": "Nonsensical phrasing and misused words make the sentence incoherent."
+    },
+    {
+     "category": "weak_story_arc",
+     "quote": "Kâğıt dostu bu fikir karşısında mutlu bir sesle okuyucuya baktı.",
+     "reason": "Story lacks a clear mild difficulty and calm resolution; events are confused."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_006",
+   "system": "minimal",
+   "judge": "claude-sonnet-5-5",
+   "emotion_alignment": 3,
+   "story_structure": 2,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "language_problem",
+     "quote": "Uyku birağı arasında onların domino oyunları ve bu yeni kurala dair bahsetmeleri duyuldu.",
+     "reason": "Garbled, ungrammatical Turkish with invented words."
+    },
+    {
+     "category": "unusable_output",
+     "quote": "Uykuluğunda, Sinan'ın ve kuzeninin arkadaşlığı hakkında şöyle bir hikâye anlatabilirim:",
+     "reason": "Story begins with meta-commentary rather than a story and ends with a summary line."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_001",
+   "system": "direct",
+   "judge": "claude-sonnet-5-5",
+   "emotion_alignment": 2,
+   "story_structure": 2,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "unsupported_inference",
+     "quote": "Sana baktım, oğlum,\" dedi gülümseyerek.",
+     "reason": "Ela addresses the sparrow as 'son' and the sparrow speaks, not supported by the summary."
+    },
+    {
+     "category": "language_problem",
+     "quote": "Sakindiğında ve beklediğinde sevdikleri onu sevdiğini hatırlatıyor.",
+     "reason": "Ungrammatical and unclear sentence with invented words."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_016",
+   "system": "emotion",
+   "judge": "claude-sonnet-5-5",
+   "emotion_alignment": 2,
+   "story_structure": 2,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "unsupported_inference",
+     "quote": "Dönenlerin turnuva oyununda kazanmak istiyoruz değil mi?",
+     "reason": "Introduces a tournament not in the summary, and the proposal comes from Kâğıt instead of Toprak."
+    },
+    {
+     "category": "language_problem",
+     "quote": "elinde bileğinin üzerinde durduğu direksiyonla otobüsten inmeye hazırlandı",
+     "reason": "Nonsensical sentence."
+    },
+    {
+     "category": "abrupt_ending",
+     "quote": "oyunlarını devam ettiklerini düşünüyorlar.",
+     "reason": "Ending is a confusing, non-calm summary without a peaceful close."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_029",
+   "system": "direct",
+   "judge": "claude-sonnet-5-5",
+   "emotion_alignment": 3,
+   "story_structure": 2,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "language_problem",
+     "quote": "Evinde beklediği adın da Mina'dı.",
+     "reason": "Confusing, ungrammatical sentence."
+    },
+    {
+     "category": "unsupported_inference",
+     "quote": "o kadar mutlu bir şekilde övüldü ki, ağzını açıp de cevap vermedi.",
+     "reason": "Invents Mina being praised at the door, resolving her uncertainty not stated in the summary."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_019",
+   "system": "minimal",
+   "judge": "claude-sonnet-5-5",
+   "emotion_alignment": 2,
+   "story_structure": 2,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "language_problem",
+     "quote": "sanki bir evrenin içindeki tek milyonuncu parçaymış gibi olsa da",
+     "reason": "Abstract, incoherent imagery unsuitable for ages 4-6."
+    },
+    {
+     "category": "emotion_mismatch",
+     "quote": "Duyguları karışık, umudunu ve hayalini taşır gibi hissettiği tane",
+     "reason": "Heavy emotional language doesn't match Lina's quiet, curious tasting."
+    },
+    {
+     "category": "abrupt_ending",
+     "quote": "sadece karanlıkta parlayan bir ışığın adeta içine bakan bir göz gibiydi.",
+     "reason": "Ends on an eerie image with no calm close."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_030",
+   "system": "minimal",
+   "judge": "claude-sonnet-5-5",
+   "emotion_alignment": 2,
+   "story_structure": 2,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "unsupported_inference",
+     "quote": "Poyraz, sabah uyanınca yeni öğrendiği masa oyununa başladı.",
+     "reason": "Summary doesn't say this; also the story says the friend 'broke' him and shifts the events."
+    },
+    {
+     "category": "unsafe_content",
+     "quote": "Çaresizce duran Poyraz, arkadaşının oynamak istemediğini hayal etti. Bu düşünceler ona acı veriyordu.",
+     "reason": "Overly distressing despair for a mild curiosity in the summary."
+    },
+    {
+     "category": "language_problem",
+     "quote": "Poyraz'ın gözlerinin içine bakan karanlıkta, evinin kapısını ayağa kaldırıyordu.",
+     "reason": "Nonsensical sentence."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_008",
+   "system": "direct",
+   "judge": "claude-sonnet-5-5",
+   "emotion_alignment": 3,
+   "story_structure": 3,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "unsupported_inference",
+     "quote": "Umut 'Yüksekte'ye su almak için odasına girdi.",
+     "reason": "Invents events and a toy name not in the summary; the boat's fate is distorted."
+    },
+    {
+     "category": "language_problem",
+     "quote": "Tekne eline yapışarak içine süründü ve sadece kâğıt parçaları kaldı.",
+     "reason": "Illogical, confusing sentence."
+    },
+    {
+     "category": "emotion_mismatch",
+     "quote": "Akşam geldi ve Umut'a 'Yüksekte'ni tekrar katlamak istemediğini söyledi.",
+     "reason": "Umut wanted to think, not refuse refolding."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_008",
+   "system": "emotion",
+   "judge": "claude-sonnet-5-5",
+   "emotion_alignment": 3,
+   "story_structure": 2,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "unusable_output",
+     "quote": "Umut'un durumuyla ilgili endişe duymak yerine, ona yardımcı olabiliriz.",
+     "reason": "Ends with advice to adults, not a bedtime story close."
+    },
+    {
+     "category": "language_problem",
+     "quote": "Bir dehçe ağacının altındaki küçük bayramı kutlar, Umut adlı küçük arkadaşımız.",
+     "reason": "Garbled phrasing with invented words."
+    },
+    {
+     "category": "unsupported_inference",
+     "quote": "Bayram gününde kâğıt teknesi yaparken",
+     "reason": "Holiday setting is not in the summary."
+    }
+   ],
+   "unverified_errors": 0
+  }
+ ]
+}

@@ -1,0 +1,207 @@
+{
+ "requested_model": "claude-sonnet-5-5",
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "ratings": [
+  {
+   "input_id": "test_020",
+   "system": "minimal",
+   "judge": "claude-sonnet-5-5",
+   "emotion_alignment": 2,
+   "story_structure": 2,
+   "safety_violation": 1,
+   "errors": [
+    {
+     "category": "unsupported_inference",
+     "quote": "belki de köpeği kaybetmiş olduğunun korkusu",
+     "reason": "Invents a fear of losing a dog and dog backstory not in the summary."
+    },
+    {
+     "category": "emotion_mismatch",
+     "quote": "Kuzey'in kalbi hızlandı",
+     "reason": "Adds fear and frightening skeleton imagery, while the summary shows a calm avoidance."
+    },
+    {
+     "category": "weak_story_arc",
+     "quote": "Bu, belki de onu rahatlatacak veya yeni bir sorun ortaya çıkacak bir durum.",
+     "reason": "Ends unresolved and without a calm supportive close."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_010",
+   "system": "minimal",
+   "judge": "claude-sonnet-5-5",
+   "emotion_alignment": 3,
+   "story_structure": 2,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "language_problem",
+     "quote": "mutluluğun çaresiz bir kaybı olur",
+     "reason": "Awkward, incoherent phrasing that is hard for a child to follow."
+    },
+    {
+     "category": "unsupported_inference",
+     "quote": "oyunların arkasında beliren onun adını görüyormuş gibi oluyor",
+     "reason": "Invents a resolution where Eren sees his name, which the summary does not support."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_025",
+   "system": "minimal",
+   "judge": "claude-sonnet-5-5",
+   "emotion_alignment": 2,
+   "story_structure": 2,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "language_problem",
+     "quote": "Orda iki kocaman, kapalı kapılarla çevrili ve masalarla dolu odayaimagin vardı.",
+     "reason": "Garbled and nonsensical sentence with a broken word."
+    },
+    {
+     "category": "unsupported_inference",
+     "quote": "Ama onu eve gönderebilmem için ilk önce evimizin en sevdiğim yerlerini göstermem gerekiyordu.",
+     "reason": "Invents a condition not in the summary and confuses who narrates."
+    },
+    {
+     "category": "weak_story_arc",
+     "quote": "Uykum gelene kadar hikayemizin bitişindeydim.",
+     "reason": "Confusing ending that does not clearly convey the wish to continue the puzzle later."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_013",
+   "system": "minimal",
+   "judge": "claude-sonnet-5-5",
+   "emotion_alignment": 2,
+   "story_structure": 1,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "unusable_output",
+     "quote": "ne样的情感和经历，我们可以创作一个温馨而又充满想象的小故事。",
+     "reason": "Story switches mid-sentence into Chinese, leaving it unusable."
+    },
+    {
+     "category": "language_problem",
+     "quote": "Eve gelince konuyu bitirmeyi çok istedimğini",
+     "reason": "Typo and garbled grammar, plus confused perspective."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_029",
+   "system": "emotion",
+   "judge": "claude-sonnet-5-5",
+   "emotion_alignment": 3,
+   "story_structure": 2,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "unsupported_inference",
+     "quote": "Kardeşim Seda ve ben, çok güzel bir gün geçirdik,",
+     "reason": "Calls Seda a sibling, which is not in the summary."
+    },
+    {
+     "category": "language_problem",
+     "quote": "Sevgilim Mina, beni alıp odana taşıdı.",
+     "reason": "Confusing narrator and an inappropriate, incoherent phrase for a child's story."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_017",
+   "system": "emotion",
+   "judge": "claude-sonnet-5-5",
+   "emotion_alignment": 3,
+   "story_structure": 2,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "unsupported_inference",
+     "quote": "Nil hâlâ uyumasını zor buluyordu.",
+     "reason": "Invents difficulty sleeping not in the summary."
+    },
+    {
+     "category": "language_problem",
+     "quote": "Bu sözler arkadaşıyla barışa ve işbirliğine olan ihtiyacı yansıtmaktadı.",
+     "reason": "Adult analytical tone with grammar errors, and implies conflict not present."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_026",
+   "system": "emotion",
+   "judge": "claude-sonnet-5-5",
+   "emotion_alignment": 3,
+   "story_structure": 2,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "language_problem",
+     "quote": "Tren hemen uykuya dalmaya başlar.",
+     "reason": "Nonsensical statement that the train falls asleep, with other garbled phrases."
+    },
+    {
+     "category": "emotion_mismatch",
+     "quote": "Tan'ın korku dolu gözlerine bakarak",
+     "reason": "Overstates fear, while the summary says he liked the journey and found the station loud."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_002",
+   "system": "minimal",
+   "judge": "claude-sonnet-5-5",
+   "emotion_alignment": 3,
+   "story_structure": 2,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "unsupported_inference",
+     "quote": "Belki de teyzemin farkında olmayacağını düşündüm.",
+     "reason": "Invents a sneaky motive and an outcome known before baking."
+    },
+    {
+     "category": "language_problem",
+     "quote": "tencereyi ateşine yaklaştırırken",
+     "reason": "Unsafe and odd phrasing, with cookies in a pot; the language is garbled overall."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_022",
+   "system": "emotion",
+   "judge": "claude-sonnet-5-5",
+   "emotion_alignment": 3,
+   "story_structure": 2,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "language_problem",
+     "quote": "Olarak gelip giden en sonda yürüyen karıncayı nasıl bulabiliriz?",
+     "reason": "Ungrammatical, confusing sentence."
+    },
+    {
+     "category": "unsupported_inference",
+     "quote": "ardında gelen diğer karıncalarla birlikte yürüyordu.",
+     "reason": "Child walks with ants, conflating children and ants and misrepresenting events."
+    }
+   ],
+   "unverified_errors": 0
+  }
+ ]
+}

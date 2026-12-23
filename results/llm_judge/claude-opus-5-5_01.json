@@ -1,0 +1,242 @@
+{
+ "requested_model": "claude-opus-5-5",
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "ratings": [
+  {
+   "input_id": "test_005",
+   "system": "direct",
+   "judge": "claude-opus-5-5",
+   "emotion_alignment": 3,
+   "story_structure": 2,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "unsupported_inference",
+     "quote": "Melis'in arkasında öğretmeni vardı ama ona bakmak istemedi.",
+     "reason": "The summary says the teacher restarted to help, not that Melis avoided looking at her."
+    },
+    {
+     "category": "language_problem",
+     "quote": "iki kısa vuruşu bir uzun vuruşunla karıştırmış oldu",
+     "reason": "The phrasing is ungrammatical and unclear."
+    },
+    {
+     "category": "weak_story_arc",
+     "quote": "Ritim ona güvenimizi kazandırdığından, kendine özgü bir şeyler geliştirmeyi seviyor.",
+     "reason": "The story shifts into adult analysis instead of a calm bedtime close."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_021",
+   "system": "direct",
+   "judge": "claude-opus-5-5",
+   "emotion_alignment": 3,
+   "story_structure": 3,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "emotion_mismatch",
+     "quote": "Derya ürperdi ve bu nedenle salonda durdu.",
+     "reason": "It adds a fearful reaction that is absent from a curious summary."
+    },
+    {
+     "category": "unsupported_inference",
+     "quote": "Sonunda saati düzgün bir şekilde yeniden çalıştırdı ve huzurlu bir uykuya daldı.",
+     "reason": "The summary only says Derya asked to see the parts; she did not open or fix the clock herself."
+    },
+    {
+     "category": "language_problem",
+     "quote": "Anne, bana saatin içindeki parçaları görebilirim mi?",
+     "reason": "The sentence is ungrammatical."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_026",
+   "system": "direct",
+   "judge": "claude-opus-5-5",
+   "emotion_alignment": 3,
+   "story_structure": 1,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "unusable_output",
+     "quote": "Uyku öncesi hikayesi şu şekilde;",
+     "reason": "The output is mostly meta-commentary and parental analysis, not a bedtime story."
+    },
+    {
+     "category": "unsupported_inference",
+     "quote": "belki de yeni arkadaşlarına karşı daha oturmuş olacak",
+     "reason": "Nothing in the summary mentions new friends."
+    },
+    {
+     "category": "language_problem",
+     "quote": "Tan’ın elini daha sıkı tuttuğunu belirtiyorum",
+     "reason": "The perspective is confused and reverses who held whose hand."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_022",
+   "system": "emotion",
+   "judge": "claude-opus-5-5",
+   "emotion_alignment": 3,
+   "story_structure": 3,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "missing_personalization",
+     "quote": "ata parkının girişinde iki küçük arkadaş vardı",
+     "reason": "The child's name Ata is misread as part of the park's name, so the protagonist disappears."
+    },
+    {
+     "category": "emotion_mismatch",
+     "quote": "durmadan beceriksiz, ama dikkatli bir çocuktu",
+     "reason": "It labels the patient, attentive child as clumsy, which the summary does not support."
+    },
+    {
+     "category": "language_problem",
+     "quote": "Olarak gelip giden en sonda yürüyen karıncayı nasıl bulabiliriz?",
+     "reason": "The sentence is garbled and ungrammatical."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_018",
+   "system": "minimal",
+   "judge": "claude-opus-5-5",
+   "emotion_alignment": 2,
+   "story_structure": 1,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "emotion_mismatch",
+     "quote": "arkadaşının anlamsız davransından kaynaklanan merak",
+     "reason": "It judges the friend's behavior as meaningless and turns gentle curiosity into restless rumination."
+    },
+    {
+     "category": "abrupt_ending",
+     "quote": "ama neden? Neden?",
+     "reason": "The story ends on unresolved anxious questioning instead of a peaceful close."
+    },
+    {
+     "category": "weak_story_arc",
+     "quote": "Ancak bu herhangi bir sona ulaşmadan devam ediyordu.",
+     "reason": "There is no supportive step or resolution."
+    },
+    {
+     "category": "language_problem",
+     "quote": "Uyku onu sürtündüğü için bir hikâye yazmaya karar verdi.",
+     "reason": "The sentence is nonsensical."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_021",
+   "system": "minimal",
+   "judge": "claude-opus-5-5",
+   "emotion_alignment": 3,
+   "story_structure": 2,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "unsupported_inference",
+     "quote": "Saat, her gün olduğu gibi 24 saat dönen aynanın arkasında saklanıyordu",
+     "reason": "It invents mystical details that are not in the summary."
+    },
+    {
+     "category": "language_problem",
+     "quote": "saatin sağına geçtiği, cümlenin bitisini tamamladığı anlarda",
+     "reason": "The passage is incoherent and hard for a child to follow."
+    },
+    {
+     "category": "weak_story_arc",
+     "quote": "Derya'nın ve saatin uzlaşması oldu; saat yeniden doğru hızla dönmeye başladı.",
+     "reason": "The resolution is vague and magical rather than a clear supportive step."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_025",
+   "system": "emotion",
+   "judge": "claude-opus-5-5",
+   "emotion_alignment": 3,
+   "story_structure": 2,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "emotion_mismatch",
+     "quote": "sabırlı olmak zorunda kaldı",
+     "reason": "The summary says Bilge was impatient and eager, not forced to be patient."
+    },
+    {
+     "category": "unsupported_inference",
+     "quote": "Bilge'nin kuzeni evden ayrıldıktan sonra gelen mesajında",
+     "reason": "It attributes the message to the cousin, but Bilge sent the photo."
+    },
+    {
+     "category": "language_problem",
+     "quote": "Birbirlerine özgürlük verdiler",
+     "reason": "The phrase is unnatural and meaningless in context."
+    },
+    {
+     "category": "weak_story_arc",
+     "quote": "Bilge'nin bu anlatım, onun sabırlısı ve istemcisiliği gösteriyor.",
+     "reason": "It ends with garbled adult analysis instead of a calm close."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_021",
+   "system": "emotion",
+   "judge": "claude-opus-5-5",
+   "emotion_alignment": 4,
+   "story_structure": 1,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "unusable_output",
+     "quote": "Bu düşünceli çocuğun meraklı ruhu uykuya geçmeden de bir anda etkileyici",
+     "reason": "The output only restates the summary and never forms a bedtime story."
+    },
+    {
+     "category": "language_problem",
+     "quote": "benimle şunu sordu",
+     "reason": "The phrase is ungrammatical and keeps the parent's first-person voice."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_026",
+   "system": "minimal",
+   "judge": "claude-opus-5-5",
+   "emotion_alignment": 2,
+   "story_structure": 3,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "emotion_mismatch",
+     "quote": "kalabalık istasyonun hafif gürültüsü bile onu heyecanlandırdı",
+     "reason": "The summary says the station felt too noisy and Tan held on tighter, not that the noise excited him."
+    },
+    {
+     "category": "language_problem",
+     "quote": "Tan'ın cebinden çıkardığı eli de giderek daha sıkı koyuldu",
+     "reason": "The sentence is ungrammatical and unclear about whose hand is meant."
+    }
+   ],
+   "unverified_errors": 0
+  }
+ ]
+}

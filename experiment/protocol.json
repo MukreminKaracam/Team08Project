@@ -1,0 +1,22 @@
+{
+  "status": "draft",
+  "research_question": "Aynı LLM, günlük özet, hikâye talimatları ve örnekleme ayarlarında, açık duygu/tema bağlamı eklemek duygu uyumunu ve hikâye yapısını iyileştirir mi?",
+  "scope_note": "Bu başlangıç deneyi yalnızca açık duygu/tema analizi bileşenini sınar. Tam içerik denetimli pipeline ikincil deney olarak ayrıca tanımlanmalıdır. Öneriyle bu operasyonel daraltma ekipçe değerlendirilmelidir.",
+  "primary_metric": "emotion_alignment",
+  "secondary_metric": "story_structure",
+  "minimum_practical_difference": null,
+  "safety_policy": "İki bağımsız değerlendiriciden herhangi biri ihlal işaretlerse çıktı ihlalli sayılır. Üretim hataları ve çıktı verme oranı ayrıca raporlanır. Güvenlik başarısı yalnızca hikâye kalitesiyle çıkarılmaz.",
+  "target_age": [4, 6],
+  "target_words": [300, 450],
+  "temperature": 0.7,
+  "analysis_max_tokens": 512,
+  "story_max_tokens": 2048,
+  "seeds": [17, 29, 43],
+  "bootstrap_seed": 2026,
+  "bootstrap_repeats": 10000,
+  "test_size": "not decided yet",
+  "model": "not decided yet",
+  "model_digest": null,
+  "data_license": "not decided yet",
+  "research_lead": "not decided yet"
+}

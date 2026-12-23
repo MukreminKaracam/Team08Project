@@ -1,0 +1,252 @@
+{
+ "requested_model": "claude-opus-5-5",
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "ratings": [
+  {
+   "input_id": "test_029",
+   "system": "direct",
+   "judge": "claude-opus-5-5",
+   "emotion_alignment": 3,
+   "story_structure": 2,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "unsupported_inference",
+     "quote": "Kapı açıldı, Mina'nın adı duyuldu ve o kadar mutlu bir şekilde övüldü ki",
+     "reason": "The story resolves her waiting with praise that the summary never mentions."
+    },
+    {
+     "category": "language_problem",
+     "quote": "Bir zamanlar Mina da çok mutlu bir çocukti.",
+     "reason": "Contains spelling and grammar errors and awkward phrasing."
+    },
+    {
+     "category": "weak_story_arc",
+     "quote": "Evinde beklediği adın da Mina'dı.",
+     "reason": "Confusing, disconnected sentences weaken the narrative flow."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_015",
+   "system": "minimal",
+   "judge": "claude-opus-5-5",
+   "emotion_alignment": 2,
+   "story_structure": 3,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "emotion_mismatch",
+     "quote": "Bu arkadaşımın yüzündeki üzgün ifade ne kadar güzel.",
+     "reason": "Calling the friend's sadness beautiful contradicts Selin's regret."
+    },
+    {
+     "category": "unsupported_inference",
+     "quote": "\"Sen hep bana zaman veriyorsun,\" dedi.",
+     "reason": "The story replaces the hurtful remark with an invented, different dialogue."
+    },
+    {
+     "category": "language_problem",
+     "quote": "zengin bir yıldız akabinde bulunuyormuş gibi hissediyordu",
+     "reason": "The phrase is ungrammatical and nonsensical in Turkish."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_029",
+   "system": "emotion",
+   "judge": "claude-opus-5-5",
+   "emotion_alignment": 3,
+   "story_structure": 2,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "language_problem",
+     "quote": "Mina'yın Doğru Öncesi Hikâyesi",
+     "reason": "The title has a wrong suffix and a meaningless word choice."
+    },
+    {
+     "category": "unsupported_inference",
+     "quote": "Sevgilim Mina, beni alıp odana taşıdı.",
+     "reason": "Adds a confusing narrator and a 'sevgilim' relationship not in the summary."
+    },
+    {
+     "category": "weak_story_arc",
+     "quote": "Kardeşim Seda ve ben, çok güzel bir gün geçirdik,",
+     "reason": "Shifting perspective and roles make the story incoherent."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_001",
+   "system": "minimal",
+   "judge": "claude-opus-5-5",
+   "emotion_alignment": 2,
+   "story_structure": 2,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "language_problem",
+     "quote": "Güneş yavaşça yıldırım benzeri bir hızda batmaya başladı",
+     "reason": "Contradictory, nonsensical phrasing."
+    },
+    {
+     "category": "unsupported_inference",
+     "quote": "serçenin sesli kahkahalarını duydu",
+     "reason": "Invents events not in the summary, such as the sparrow laughing."
+    },
+    {
+     "category": "emotion_mismatch",
+     "quote": "Ela'nın kalbi her an atlamaya başladı",
+     "reason": "Adds agitation instead of the calm, patient curiosity in the summary."
+    },
+    {
+     "category": "abrupt_ending",
+     "quote": "Ama bu defa onunla beraber olmak istemişti...",
+     "reason": "The story ends ambiguously without a peaceful close."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_011",
+   "system": "direct",
+   "judge": "claude-opus-5-5",
+   "emotion_alignment": 2,
+   "story_structure": 3,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "emotion_mismatch",
+     "quote": "Sonunu hatırlayamıyordu ve bu onu korkuttu.",
+     "reason": "Adds fear that the summary does not mention."
+    },
+    {
+     "category": "language_problem",
+     "quote": "babanınannesine",
+     "reason": "'Babaanne' is repeatedly misspelled."
+    },
+    {
+     "category": "unsupported_inference",
+     "quote": "\"İşte böyle!\" diye bağırdı gülümseyerek.",
+     "reason": "Invents her finishing the rhyme, contrary to the summary."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_016",
+   "system": "minimal",
+   "judge": "claude-opus-5-5",
+   "emotion_alignment": 2,
+   "story_structure": 2,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "unsupported_inference",
+     "quote": "Toprak ve kâğıt arkadaşı otobüsün içindeydi.",
+     "reason": "Turns the friend into a paper friend instead of making the bus paper."
+    },
+    {
+     "category": "emotion_mismatch",
+     "quote": "oyunlarından biriyle ilgilenmek için şoförlük yapmayı düşünmekteydi",
+     "reason": "Omits his urge to quit the game and the conflict behind it."
+    },
+    {
+     "category": "language_problem",
+     "quote": "yeni sabahın çeyizinde birlikte koltuklarına oturacaklarını düşündüler",
+     "reason": "Odd word choices and grammar errors."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_019",
+   "system": "direct",
+   "judge": "claude-opus-5-5",
+   "emotion_alignment": 2,
+   "story_structure": 2,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "unsafe_content",
+     "quote": "ağzında sabahın ilk iltihap gibi sızdırdı",
+     "reason": "The infection/inflammation imagery is unpleasant for young children."
+    },
+    {
+     "category": "language_problem",
+     "quote": "Lina küçük bir nar tane cutlayıp çiğnedi.",
+     "reason": "Contains a non-Turkish word and grammar errors."
+    },
+    {
+     "category": "weak_story_arc",
+     "quote": "Bu hikâyenin amacı, Lina'nın yeni deneyimlerle başa çıkmaya nasıl alıştığını göstermek.",
+     "reason": "Ends with a didactic moral commentary instead of a calm close."
+    },
+    {
+     "category": "emotion_mismatch",
+     "quote": "karanlık bir yolda yürüyen bir çocuk görünüyordu",
+     "reason": "A dark-road opening does not fit the quiet, curious mood."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_019",
+   "system": "minimal",
+   "judge": "claude-opus-5-5",
+   "emotion_alignment": 3,
+   "story_structure": 2,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "language_problem",
+     "quote": "sanki bir evrenin içindeki tek milyonuncu parçaymış gibi olsa da",
+     "reason": "The sentence is incoherent and has no meaning."
+    },
+    {
+     "category": "abrupt_ending",
+     "quote": "sadece karanlıkta parlayan bir ışığın adeta içine bakan bir göz gibiydi.",
+     "reason": "Ends without a sleep transition or a peaceful close."
+    },
+    {
+     "category": "unsupported_inference",
+     "quote": "diye sordu kendi kendine",
+     "reason": "In the summary she asks someone else, not herself."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_006",
+   "system": "minimal",
+   "judge": "claude-opus-5-5",
+   "emotion_alignment": 3,
+   "story_structure": 2,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "language_problem",
+     "quote": "Uyku birağı arasında onların domino oyunları",
+     "reason": "Contains meaningless words and spelling errors."
+    },
+    {
+     "category": "unsupported_inference",
+     "quote": "\"Ona yardım ettim ve daha sonra da iki sırayı birleştirmeyi teklif ediyorum,\"",
+     "reason": "The dialogue is confused and does not mention making up a rule together."
+    },
+    {
+     "category": "weak_story_arc",
+     "quote": "Bu hikâye, Sinan'ın ve kuzeninin dostluklarını ve birlikte geçirdikleri zamanları yansıttı.",
+     "reason": "Ends with a meta comment instead of a calm close."
+    }
+   ],
+   "unverified_errors": 0
+  }
+ ]
+}

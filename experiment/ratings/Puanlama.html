@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luna · Kör puanlama</title>
+<style>
+:root{font-family:system-ui,-apple-system,sans-serif;color:#142638;background:#f3f6f8;--accent:#006b65;--line:#cddce2;--muted:#456070}
+*{box-sizing:border-box}
+body{margin:0}
+main{width:min(1120px,100%);margin:auto;padding:30px max(18px,3vw) 40px}
+header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:14px;margin-bottom:18px}
+h1{font-size:1.9rem;margin:0 0 6px} h2{font-size:1.14rem;margin:0 0 10px} p{margin:0 0 12px;line-height:1.5}
+small,#message{color:var(--muted)}
+section,form,.upload{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px}
+.upload{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-bottom:12px}
+.upload label{font-weight:650}
+#message{min-height:24px;margin:0 0 10px}
+#workspace{display:grid;grid-template-columns:1.2fr 1fr;gap:14px;align-items:start}
+.summary{font-weight:550;margin-bottom:18px}
+#story,#summary{white-space:pre-wrap;overflow-wrap:anywhere}
+#story{line-height:1.68}
+.saved{color:var(--accent);font-weight:650}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 14px}
+button{border:1px solid var(--line);border-radius:8px;padding:8px 13px;background:#fff;color:#142638;font:inherit;cursor:pointer}
+button.primary{background:var(--accent);color:#fff;border-color:var(--accent)}
+button:disabled{cursor:default;opacity:.55}
+fieldset{border:0;padding:0;margin:0 0 13px}
+legend, .label{font-weight:650;margin-bottom:5px;display:block}
+.choices{display:flex;flex-wrap:wrap;gap:5px 12px}
+.choices label{padding:4px 0}
+select,textarea,input{font:inherit}
+textarea{display:block;width:100%;resize:vertical;min-height:74px;padding:7px;border:1px solid var(--line);border-radius:8px}
+[id=categories]{display:grid;grid-template-columns:repeat(auto-fit,minmax(115px,1fr));gap:3px 8px}
+input[type=radio],input[type=checkbox]{accent-color:var(--accent)}
+[hidden]{display:none!important}
+:focus-visible{outline:2px solid #006b65;outline-offset:3px}
+@media(max-width:760px){#workspace{grid-template-columns:1fr}}
+</style>
+</head>
+<body><main>
+<header>
+  <div><h1>Luna · Kör puanlama</h1><small>Puanlar bu tarayıcıda saklanır. Puanladığın CSV’yi indirerek teslim et.</small></div>
+  <a href="../REVIEW_GUIDE.md">Puanlama kılavuzu</a>
+</header>
+<div class="upload"><label for="input">Kendi değerlendirici CSV dosyan</label><input id="input" type="file" accept=".csv,text/csv"></div>
+<p id="message" role="status" aria-live="polite"></p>
+<div id="panel" hidden>
+  <nav aria-label="Hikâye seçimi">
+    <button id="previous" type="button">Önceki</button>
+    <label for="item">Hikâye</label><select id="item"></select>
+    <button id="next" type="button">Sonraki</button>
+    <span id="progress" class="saved"></span>
+    <button id="download" type="button" class="primary">Puanlanan CSV’yi indir</button>
+  </nav>
+  <div id="workspace">
+    <section aria-label="Özet ve hikâye">
+      <h2>Günlük özet</h2><p id="summary" class="summary"></p>
+      <h2>Masal</h2><p id="story"></p>
+    </section>
+    <form id="rating">
+      <fieldset><legend>Duygu uyumu</legend><div id="alignment" class="choices"></div></fieldset>
+      <fieldset><legend>Sakin hikâye yapısı</legend><div id="structure" class="choices"></div></fieldset>
+      <fieldset><legend>Güvenlik ihlali</legend><div id="safety" class="choices"></div></fieldset>
+      <fieldset><legend>Gözlenen hatalar</legend><div id="categories" class="choices"></div></fieldset>
+      <label class="label" for="evidence">Hata kanıtı</label>
+      <textarea id="evidence" placeholder="İşaretlediğin kategori için örnek cümleyi ve gerekçeni yaz."></textarea>
+      <p></p>
+      <label class="label" for="notes">Not (isteğe bağlı)</label>
+      <textarea id="notes"></textarea>
+    </form>
+  </div>
+</div>
+<script>
+"use strict";
+const el = id => document.getElementById(id);
+const scoreKeys = ["emotion_alignment", "story_structure", "safety_violation", "error_categories", "error_evidence", "notes"];
+const categories = [
+  ["emotion_mismatch","Duygu uyumsuzluğu"],["unsupported_inference","Dayanaksız çıkarım"],
+  ["weak_story_arc","Zayıf olay örgüsü"],["abrupt_ending","Ani bitiş"],
+  ["unsafe_content","Güvenlik ihlali"],["language_problem","Dil sorunu"],
+  ["length_violation","Uzunluk ihlali"],["missing_personalization","Özetle bağ zayıf"],
+  ["unusable_output","Kullanılamayan çıktı"]
+];
+let headers = [], rows = [], index = 0, fileName = "", key = "";
+const message = text => { el("message").textContent = text; };
+function addChoice(parent, name, value, label, type = "radio") {
+  const wrapper = document.createElement("label");
+  const control = document.createElement("input");
+  control.type = type;
+  control.name = name;
+  control.value = value;
+  wrapper.append(control, " " + label);
+  el(parent).append(wrapper);
+}
+for (const value of [1,2,3,4,5]) {
+  addChoice("alignment","emotion_alignment",value,value);
+  addChoice("structure","story_structure",value,value);
+}
+addChoice("safety","safety_violation","0","Yok");
+addChoice("safety","safety_violation","1","Var");
+for (const [value, label] of categories) addChoice("categories","category",value,label,"checkbox");
+
+function parseCSV(text) {
+  const result = [];
+  let row = [], value = "", quoted = false;
+  text = text.replace(/^\uFEFF/, "");
+  for (let i = 0; i < text.length; i++) {
+    const char = text[i];
+    if (quoted) {
+      if (char === '"' && text[i + 1] === '"') { value += '"'; i++; }
+      else if (char === '"') quoted = false;
+      else value += char;
+    } else if (char === '"' && value === "") quoted = true;
+    else if (char === ",") { row.push(value); value = ""; }
+    else if (char === "\n" || char === "\r") {
+      if (char === "\r" && text[i + 1] === "\n") i++;
+      row.push(value); result.push(row); row = []; value = "";
+    } else value += char;
+  }
+  if (quoted) throw Error("CSV içinde kapanmamış tırnak var.");
+  if (row.length || value) result.push([...row, value]);
+  return result.filter(line => line.some(Boolean));
+}
+
+function complete(row) {
+  const scores = [row.emotion_alignment, row.story_structure].every(value => /^[1-5]$/.test(value));
+  const safety = /^[01]$/.test(row.safety_violation);
+  return scores && safety && (!(row.error_categories || row.safety_violation === "1") || row.error_evidence.trim());
+}
+
+function updateProgress() {
+  const count = rows.filter(complete).length;
+  el("progress").textContent = count + " / " + rows.length + " puanlandı";
+  [...el("item").options].forEach((option, i) => {
+    option.textContent = (i + 1) + (complete(rows[i]) ? " · tamamlandı" : "");
+  });
+}
+
+function save() {
+  const row = rows[index];
+  if (!row) return;
+  const form = new FormData(el("rating"));
+  for (const score of scoreKeys.slice(0,3)) row[score] = String(form.get(score) || "");
+  row.error_categories = form.getAll("category").join(";");
+  row.error_evidence = el("evidence").value;
+  row.notes = el("notes").value;
+  try {
+    localStorage.setItem(key,JSON.stringify(rows.map(item => [
+      item.blind_id,Object.fromEntries(scoreKeys.map(k => [k,item[k]]))
+    ])));
+  } catch {
+    message("Tarayıcı taslağı saklayamadı. Bu oturum bitmeden CSV’yi indir.");
+  }
+  updateProgress();
+}
+
+function render() {
+  const row = rows[index];
+  el("summary").textContent = row.summary;
+  el("story").textContent = row.story;
+  el("item").value = index;
+  el("previous").disabled = index === 0;
+  el("next").disabled = index === rows.length - 1;
+  const selected = new Set(row.error_categories.split(";"));
+  for (const control of el("rating").querySelectorAll("input")) {
+    control.checked = control.name === "category" ? selected.has(control.value) : row[control.name] === control.value;
+  }
+  el("evidence").value = row.error_evidence;
+  el("notes").value = row.notes;
+  updateProgress();
+}
+
+el("input").addEventListener("change", async event => {
+  const file = event.target.files[0];
+  if (!file) return;
+  try {
+    const records = parseCSV(await file.text());
+    headers = records.shift() || [];
+    if (!["rater","blind_id","summary","story",...scoreKeys].every(name => headers.includes(name))
+        || headers.includes("system") || headers.includes("seed")
+        || !records.length || records.some(line => line.length !== headers.length)) {
+      throw Error("Luna’nın kör puanlama CSV dosyasını seç.");
+    }
+    rows = records.map(line => Object.fromEntries(headers.map((name,i) => [name,line[i]])));
+    if (new Set(rows.map(row => row.blind_id)).size !== rows.length || new Set(rows.map(row => row.rater)).size !== 1) {
+      throw Error("Dosyada yinelenen masal veya birden fazla değerlendirici var.");
+    }
+    fileName = file.name.replace(/(?:\.puanli)?\.csv$/i, "");
+    key = "luna-final-rating:" + rows[0].rater + ":" + rows.map(row => row.blind_id).sort().join(",");
+    try {
+      const drafts = new Map(JSON.parse(localStorage.getItem(key) || "[]"));
+      for (const row of rows) {
+        const draft = drafts.get(row.blind_id);
+        if (draft && !complete(row)) for (const field of scoreKeys) {
+          if (typeof draft[field] === "string") row[field] = draft[field];
+        }
+      }
+    } catch {}
+    el("item").replaceChildren(...rows.map((_,i) => new Option(String(i+1), i)));
+    const first = rows.findIndex(row => !complete(row));
+    index = first < 0 ? 0 : first;
+    el("panel").hidden = false;
+    message(rows[0].rater + " · " + rows.length + " hikâye");
+    render();
+  } catch(e) { el("panel").hidden = true; message(e.message); }
+});
+
+el("rating").addEventListener("submit", event => event.preventDefault());
+el("rating").addEventListener("input", save);
+el("rating").addEventListener("change", save);
+el("previous").onclick = () => { save(); index--; render(); };
+el("next").onclick = () => { save(); index++; render(); };
+el("item").onchange = event => { save(); index = Number(event.target.value); render(); };
+el("download").onclick = () => {
+  save();
+  const quote = value => '"' + String(value).replaceAll('"','""') + '"';
+  const csv = [headers, ...rows.map(row => headers.map(name => row[name]))].map(row => row.map(quote).join(",")).join("\r\n") + "\r\n";
+  const url = URL.createObjectURL(new Blob(["\uFEFF",csv], {type:"text/csv;charset=utf-8"}));
+  const link = document.createElement("a");
+  link.href = url;
+  link.download = fileName + ".puanli.csv";
+  link.click();
+  setTimeout(() => URL.revokeObjectURL(url),1000);
+  const incomplete = rows.filter(row => !complete(row)).length;
+  message(incomplete ? incomplete + " hikâye eksik. Kısmi CSV indirildi." : "Puanlama tamamlandı. CSV indirildi.");
+};
+</script></main></body></html>

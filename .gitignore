@@ -1,0 +1,16 @@
+.venv/
+.venv-*/
+.cache/
+.data/
+node_modules/
+dist/
+__pycache__/
+.env
+*.log
+# Voice recordings and generated speech stay on the local computer
+*.wav
+*.mp3
+*.m4a
+*.ogg
+speech/input/
+speech/output/

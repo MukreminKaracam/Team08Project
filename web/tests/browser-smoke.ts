@@ -1,0 +1,92 @@
+/** Real CLI end-to-end check. This intentionally consumes the signed-in CLI quota. */
+import { chromium } from "@playwright/test";
+import assert from "node:assert/strict";
+import { mkdir, writeFile } from "node:fs/promises";
+
+const baseURL = process.env.LUNA_TEST_URL || "http://localhost:5173";
+const browser = await chromium.launch({ channel: "chrome", headless: true });
+const context = await browser.newContext({ viewport: { width: 1512, height: 982 }, permissions: ["clipboard-read", "clipboard-write"] });
+const page = await context.newPage();
+const errors: string[] = [];
+page.on("pageerror", (e) => errors.push(e.message));
+await mkdir("test-results", { recursive: true });
+const report: object[] = [];
+try {
+  await page.goto(baseURL);
+  await page.getByText("2 CLI bağlı", { exact: true }).waitFor();
+  assert.equal(await page.title(), "Luna · Masal Atölyesi");
+  assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth), false);
+  await page.screenshot({ path: "test-results/studio-desktop.png", fullPage: true });
+  await page.getByRole("button", { name: "Nasıl çalışır?" }).click();
+  await page.getByRole("dialog").waitFor();
+  await page.keyboard.press("Escape");
+
+  for (const provider of ["codex", "claude"] as const) {
+    if (provider === "claude") await page.getByRole("button", { name: "Yeni bir masal", exact: true }).click();
+    await page.getByRole("button", { name: provider === "codex" ? "Okulda ilk gün" : "Yeni bir arkadaş", exact: true }).click();
+    await page.locator("#length").click();
+    await page.getByRole("option", { name: "Kısa · 250–350 kelime", exact: true }).click();
+    await page.locator("#provider").click();
+    await page.getByRole("option", { name: provider === "codex" ? "Codex CLI" : "Claude CLI", exact: true }).click();
+    const response = page.waitForResponse((r) => r.url().endsWith("/api/runs") && r.request().method() === "POST");
+    await page.getByRole("button", { name: "Masalımı oluştur", exact: true }).click();
+    const created = await response;
+    assert.equal(created.status(), 202);
+    const submitted = await created.json();
+    assert.equal(submitted.input.provider, provider);
+    console.log(`${provider}: real CLI pipeline started (${submitted.id})`);
+    await page.locator(".reader-working").waitFor();
+    await page.locator(".emotion-chips, .reader-error").waitFor({ timeout: 360000 });
+    if (await page.locator(".reader-error").isVisible()) throw new Error(await page.locator(".reader-error").innerText());
+    assert.ok(await page.locator(".emotion-chip").count() > 0);
+    await page.screenshot({ path: `test-results/${provider}-analysis.png`, fullPage: true });
+    await page.locator(".story-result, .reader-error").waitFor({ timeout: 260000 });
+    if (await page.locator(".reader-error").isVisible()) throw new Error(await page.locator(".reader-error").innerText());
+    const title = await page.locator(".story-result h2").innerText();
+    assert.ok(title.length > 3);
+    assert.ok(await page.locator(".story-prose p").count() >= 2);
+    await page.screenshot({ path: `test-results/${provider}-story.png`, fullPage: true });
+    await page.getByRole("button", { name: "Masalı kopyala", exact: true }).click();
+    assert.ok((await page.evaluate(() => navigator.clipboard.readText())).includes(title));
+    const downloadPromise = page.waitForEvent("download");
+    await page.getByRole("button", { name: "Masalı indir", exact: true }).click();
+    assert.ok((await downloadPromise).suggestedFilename().endsWith(".txt"));
+    await page.getByRole("tab", { name: "Ayrıntılar" }).click();
+    assert.ok((await page.locator(".details-tab").innerText()).includes(provider === "codex" ? "Codex CLI" : "Claude CLI"));
+    const persisted = await (await page.request.get(`${baseURL}/api/runs/${submitted.id}`)).json();
+    assert.equal(persisted.status, "completed");
+    assert.equal(persisted.stages.filter((s: { status: string }) => s.status === "completed").length, 5);
+    assert.equal(persisted.emotionReview.classifiers.length, 3);
+    assert.equal(persisted.emotionReview.judges.filter((j: { status: string }) => j.status === "completed").length, 2);
+    assert.equal(persisted.input.provider, provider);
+    report.push({ provider, id: submitted.id, title, words: persisted.wordCount, elapsedMs: persisted.elapsedMs, warnings: persisted.warnings });
+    console.log(`${provider}: complete — ${title} (${persisted.wordCount} words)`);
+  }
+  await page.getByRole("button", { name: /Masal kitaplığım/ }).click();
+  assert.ok(await page.locator(".library-card").count() >= 2);
+  await page.getByRole("textbox", { name: "Masallarda ara" }).fill("nonexistent-test-string");
+  await page.locator(".no-results").waitFor();
+  await page.getByRole("button", { name: "Aramayı temizle" }).click();
+  await page.locator(".library-card").first().click();
+  const selectedTitle = await page.locator(".story-result h2").innerText();
+  await page.reload();
+  await page.locator(".story-result h2").waitFor();
+  assert.equal(await page.locator(".story-result h2").innerText(), selectedTitle);
+  await page.setViewportSize({ width: 390, height: 844 });
+  assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth), false);
+  await page.screenshot({ path: "test-results/studio-mobile.png", fullPage: true });
+  await page.setViewportSize({ width: 1512, height: 982 });
+  await page.getByRole("button", { name: "Yeni bir masal", exact: true }).click();
+  await page.getByRole("button", { name: "Küçük bir hayal kırıklığı", exact: true }).click();
+  const response = page.waitForResponse((r) => r.url().endsWith("/api/runs") && r.request().method() === "POST");
+  await page.getByRole("button", { name: "Masalımı oluştur", exact: true }).click();
+  const cancelledId = (await (await response).json()).id;
+  await page.getByRole("button", { name: "İşlemi durdur" }).click();
+  await page.getByRole("heading", { name: "Biraz ara verdik." }).waitFor({ timeout: 15000 });
+  assert.equal((await (await page.request.get(`${baseURL}/api/runs/${cancelledId}`)).json()).status, "cancelled");
+  assert.deepEqual(errors, []);
+  await writeFile("test-results/browser-report.json", JSON.stringify({ passed: true, realCliRuns: report, checks: ["desktop", "mobile", "analysis before story", "both CLI providers", "copy", "download", "details", "library", "search", "reload", "cancellation"], pageErrors: errors }, null, 2));
+  console.log("All browser checks passed.");
+} finally {
+  await browser.close();
+}

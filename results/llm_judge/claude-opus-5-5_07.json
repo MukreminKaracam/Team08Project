@@ -1,0 +1,242 @@
+{
+ "requested_model": "claude-opus-5-5",
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "ratings": [
+  {
+   "input_id": "test_025",
+   "system": "minimal",
+   "judge": "claude-opus-5-5",
+   "emotion_alignment": 2,
+   "story_structure": 2,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "language_problem",
+     "quote": "masalarla dolu odayaimagin vardı",
+     "reason": "Contains a garbled, non-Turkish word fragment."
+    },
+    {
+     "category": "unsupported_inference",
+     "quote": "Ama o gece, yapbozun yerine fotoğraflarımızı bana gönderdiğini duyduk.",
+     "reason": "Distorts the summary: Bilge sent a photo of the intact puzzle the next day."
+    },
+    {
+     "category": "weak_story_arc",
+     "quote": "Ama onu eve gönderebilmem için ilk önce evimizin en sevdiğim yerlerini göstermem gerekiyordu.",
+     "reason": "Confusing first-person narration with no clear difficulty or supportive step."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_020",
+   "system": "emotion",
+   "judge": "claude-opus-5-5",
+   "emotion_alignment": 2,
+   "story_structure": 3,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "unsupported_inference",
+     "quote": "merakını hafiften korkuyla dengeliyordu",
+     "reason": "Assigns fear although the child did not explain the reason."
+    },
+    {
+     "category": "emotion_mismatch",
+     "quote": "hayvan iskeletlerine yaklaşmanın bir adım olduğunu düşünerek kendini teşvik etti",
+     "reason": "Pushes approaching the skeleton instead of respecting the child's choice."
+    },
+    {
+     "category": "language_problem",
+     "quote": "hayvanların içinde nasıl yaşadıkları ve kocaman kuşakları neden olduğu",
+     "reason": "Ungrammatical, confusing phrasing."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_013",
+   "system": "minimal",
+   "judge": "claude-opus-5-5",
+   "emotion_alignment": 1,
+   "story_structure": 1,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "unusable_output",
+     "quote": "在一个宁静的夜晚，耶森姆正在厨房里准备晚餐",
+     "reason": "Story switches into Chinese text and becomes unusable for Turkish children."
+    },
+    {
+     "category": "language_problem",
+     "quote": "\"Eve gelince konuyu bitirmeyi çok istedimğini\" söyledi.",
+     "reason": "Contains misspelled, broken Turkish."
+    },
+    {
+     "category": "weak_story_arc",
+     "quote": "(cümle burada duruyor çünkü asıl cümlesi daha önce unutulmuş olabilir)",
+     "reason": "Meta commentary breaks the narrative and the arc is incoherent."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_005",
+   "system": "minimal",
+   "judge": "claude-opus-5-5",
+   "emotion_alignment": 2,
+   "story_structure": 2,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "language_problem",
+     "quote": "benim inner drummer'ımın içinden vurdum",
+     "reason": "Mixes English into the Turkish text."
+    },
+    {
+     "category": "missing_personalization",
+     "quote": "Gecen günde Melis'in müzik dersinde yaşanan olay",
+     "reason": "Omits Melis's initial mix-up and her own success with the rhythm."
+    },
+    {
+     "category": "weak_story_arc",
+     "quote": "ilk sesler yuvalarında sızlıyordu",
+     "reason": "Abstract, confusing imagery replaces a clear child-centered arc."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_009",
+   "system": "direct",
+   "judge": "claude-opus-5-5",
+   "emotion_alignment": 2,
+   "story_structure": 2,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "unsupported_inference",
+     "quote": "Bir gün, Naz ayraçlarla evine gelen bu kitabını eline aldı.",
+     "reason": "Contradicts the summary: the book was unavailable and is still awaited."
+    },
+    {
+     "category": "emotion_mismatch",
+     "quote": "Kitabı açtı, elleri titredi",
+     "reason": "Adds unexplained nervousness not present in the summary."
+    },
+    {
+     "category": "language_problem",
+     "quote": "uyku kumları Naz'ın dudaklarında anlamlı bir şekilde parlıyordu",
+     "reason": "Odd, incoherent phrasing."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_014",
+   "system": "minimal",
+   "judge": "claude-opus-5-5",
+   "emotion_alignment": 2,
+   "story_structure": 2,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "emotion_mismatch",
+     "quote": "Cem, öğretmenin şaşkınlığını görüyerek de hala şaşırdığını anladı.",
+     "reason": "Loses the key realization that the other child was equally confused."
+    },
+    {
+     "category": "language_problem",
+     "quote": "Cem'le çocuklar birlikte durup durdular",
+     "reason": "Redundant, ungrammatical phrasing."
+    },
+    {
+     "category": "abrupt_ending",
+     "quote": "uykudan uyanmadan önce bir çözüm bulmaya karar verilmişti.",
+     "reason": "Ends unresolved rather than with a peaceful close."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_020",
+   "system": "direct",
+   "judge": "claude-opus-5-5",
+   "emotion_alignment": 2,
+   "story_structure": 3,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "unsupported_inference",
+     "quote": "\"Biliyor musun, biraz korktum,\" dedi Kuzey",
+     "reason": "Invents fear although the child did not give a reason."
+    },
+    {
+     "category": "missing_personalization",
+     "quote": "Kız çocuğu koltuğuna oturdu ve dedektif annesine bakarak baktı.",
+     "reason": "Adds unsupported gender and an odd 'detective mother' detail."
+    },
+    {
+     "category": "language_problem",
+     "quote": "\"Saolunda açık olup olmadığını bilmek için salona geri dönmeye karar verdim,\"",
+     "reason": "Contains a misspelled word and awkward grammar."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_028",
+   "system": "minimal",
+   "judge": "claude-opus-5-5",
+   "emotion_alignment": 2,
+   "story_structure": 2,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "missing_personalization",
+     "quote": "Noyun sabah uyanışından bir süre sonra",
+     "reason": "Child's name is misspelled inconsistently throughout."
+    },
+    {
+     "category": "language_problem",
+     "quote": "duman gibi bir kahve kokusu dolanoştu",
+     "reason": "Misspelled word and irrelevant adult imagery."
+    },
+    {
+     "category": "abrupt_ending",
+     "quote": "Bir gün hatırlayabilirim mi?\" diye sordu kendi kendine ve uzandı.",
+     "reason": "Ends on an unresolved question without a calm close."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_003",
+   "system": "emotion",
+   "judge": "claude-opus-5-5",
+   "emotion_alignment": 3,
+   "story_structure": 2,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "weak_story_arc",
+     "quote": "Bu hikayede, Defne'nin okuma tercihlerinden bahsediyoruz.",
+     "reason": "Shifts into adult analysis instead of a bedtime narrative."
+    },
+    {
+     "category": "language_problem",
+     "quote": "bir kitap yerine onu tuttu",
+     "reason": "Garbled sentence reverses the meaning of the choice."
+    },
+    {
+     "category": "abrupt_ending",
+     "quote": "kendi tercihlerine göre okuduğunu ve bu tercihi sayfalarında sakladı.",
+     "reason": "Ends with commentary and no peaceful bedtime close."
+    }
+   ],
+   "unverified_errors": 0
+  }
+ ]
+}

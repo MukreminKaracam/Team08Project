@@ -1,0 +1,65 @@
+﻿blind_id,rater,input_id,summary,story,emotion_alignment,story_structure,safety_violation,error_categories,error_evidence,notes
+38022d1d797a1e0aa207,rater_1,test_009,Naz kütüphanede geçen hafta baktığı masal kitabını yeniden almak istedi. Kitap o gün başka birindeymiş. Bir ayraç hazırlayıp eve getirdi ve kitabı eline alınca kullanacağını söyledi.,"Uyku öncesi hikâye:
+
+Naz, karanlık gecede uykusunda kayboldu. Yatağında yatıp masasının üzerindeki küçük aydınlatma aletini salladı ve o harika masal kitabını hatırladı. Kitabı aramak için aydınlatmayı hızlandırdı, ancak kütüphanede değil, içeriye çıkan aydınlıkta masanın üstünde buldu.
+
+""Ne muhabbet olur yine bu kitabı okumak,"" dedi Naz, eline alacağı kitabın üzerinden geçti. Kitabı açıp ilk sayfalarını karıştırdı ve fısıltıyla okudu: ""Bir ayraç... ne gibi bir ayraç seçeceğim?...""
+
+Naz ellerini masada sallayıp düşündü. Sonunda, çömelden düğmeleri olan küçük bir koltuk kapısından parçalı bir ayraç seçti ve eve taşıdı. Ayraç, Naz'ın eline alındığında, hemen masal kitabına bakan yüzünü aydınlatmıştı.
+
+""Şimdi size burada olacağım,"" dedi Naz, masal kitabını açıp koltuk kapısından parçalanmış ayrağı okuma sırıtı olarak tuttu. ""Ne tür bir mesaj senin için doğacak?...""
+
+Ve Naz'ın gözlerinde uykunun rengini aldı. Masal kitabındaki sayfalar, masal masralarken nazikçe çevrildi ve Naz hemen uykuya daldı. Ayraç, masal kitabının arasında sergilenmiş durumda kaldı. Naz'ın gözlerinde, ayraçla masalın doğuşu başladı...",,,,,,
+1d0e1e20d71ac1d07649,rater_1,test_008,Umut olukta yüzsün diye yaptığı kâğıt teknenin su alıp yana yattığını gördü. Islanan tekneyi bir taşın üstüne koydu. Akşam tekneyi tekrar katlamak isteyip istemediğini sorduğumda biraz düşünmek istediğini söyledi.,"Bir Sünger Denizi
+
+Güneş batmaya başladı ve Umut olukta, deniz kıyısında küçük bir tekne vardı. Bu teknenin adı 'Yüksekte', çünkü Umut'un en sevdiği oyuncak olduğunu biliyordu. 
+
+Bir gün, Umut 'Yüksekte'ye su almak için odasına girdi. Tekne eline yapışarak içine süründü ve sadece kâğıt parçaları kaldı. Umut çok üzgün oldu; 'Yüksekte'yi evine getirip biraz daha oynayabilecek miydi?
+
+Bir taşın üstüne koymuştu 'Yüksekte', ama içi bozulmuş halde duruyordu. Umut, teknenin iyilenebilmesini isteyerek onun içindeki suyun sızmasına izin verdi.
+
+Akşam geldi ve Umut'a 'Yüksekte'ni tekrar katlamak istemediğini söyledi. Bunu düşünmek için çok uzun zaman geçirdi, ama sonunda kâğıt parçalarını topladı ve teknenin içindeki suyu sızdırmaya başladı.
+
+Tekne biraz daha yumuşayınca, Umut küçük bir adım attı; 'Yüksekte'yi yana yatırıp oynayabilecek miydi? Tekne hala bozuktu ama Umut onu iyileştirmeye devam etti ve tekne de yavaşça iyileşiyordu. 
+
+Sonunda, Umut 'Yüksekte'nin yanına oturup oyunlarla dolu bir gece geçirdi. O da anladı ki her şey iyiye doğru ilerlerken biraz çaba göstermek gerekir.",,,,,,
+615448e092fa6521cd34,rater_1,test_007,Dilara uçurtmasını çayıra götürdü ama rüzgâr kesilince uçurtma yerden kalkmadı. İpini sararken ‘Buraya bunun için gelmiştik’ dedi. Eve dönene kadar uçurtmayı kucağında tuttu.,"Uykunun öncesi hikayesi:
+
+Gecen günde Dilara, güzel bir uçurtma yaparak eğleniyordu. Uçurtmasını çayıra çıkardı ama rüzgârın keyifli sallantısı çekmese de, uçurtmanın havaya çıkmamasına üzüldü. Ama Dilara'nın cesaret dolu kalbinin olduğu gibi, işte ipini sararken kibarca bir ses çıkardı: ""Buraya bunun için gelmiştik."" Dilara'dan gelen bu sözler, uçurtmanın mutlu bir yere ulaşması için rüzgâra ihtiyacının belirttikleri gibi oldu. Uçurtma hala yerde durduğunda eve dönene kadar, Dilara kucağında tuttu ve ucunun üzerinde dolaştırdı. Bu way, uçurtmanın hem bir arkadaşın hem de bir yanakına yaklaşmış olmasından çok daha mutlu olduğunu gösteriyordu.",,,,,,
+7b92798aa75f7f1df312,rater_1,test_007,Dilara uçurtmasını çayıra götürdü ama rüzgâr kesilince uçurtma yerden kalkmadı. İpini sararken ‘Buraya bunun için gelmiştik’ dedi. Eve dönene kadar uçurtmayı kucağında tuttu.,"Birgün, Dilara çok sevdiği bir uçurtmasıyla oyun oynadı. Uçurtmasını çayıra çıkardı ama rüzgârın gücünün azaldığına dikkat etti ve uçurtma yerden kalkmadığını gördü. İpini sararken 'Buraya bunun için gelmiştik' dedi ve uçurtmayı kucağında tuttu. Uçurtma onun sıcak kuşu gibi görünüyordu, Dilara ise onu rahatça eve götürmek için kararlıydı. Her adımda ucurtmanın yanında ilerledi, her saniye ile sevgisi artıyordu. Evlerine dönünce, uçurtma da uyku içindeki bir arkadaş gibi sakinleşmişti ve Dilara de birlikte uykuya dalmaya hazırlanıyordu.",,,,,,
+7e068063fe7bb18136cc,rater_1,test_008,Umut olukta yüzsün diye yaptığı kâğıt teknenin su alıp yana yattığını gördü. Islanan tekneyi bir taşın üstüne koydu. Akşam tekneyi tekrar katlamak isteyip istemediğini sorduğumda biraz düşünmek istediğini söyledi.,"Bir dehçe ağacının altındaki küçük bayramı kutlar, Umut adlı küçük arkadaşımız. Bayram gününde kâğıt teknesi yaparken, Umut olukta yüzsün diye çok dikkatliydi. Ama biraz su alıp yana yattığını fark etti ve üzüldü.
+
+Bir taşın üstüne dikerek tekneyi korudu. Akşam geldiğinde Umut, yeni bir kâğıt teknesi yapmak isteyip istemediğini düşündürüyordu. İsteyenmiş gibi görünmüyordu ve sadece küçük bir süre düşünmek istedi.
+
+Umut'un bu davranışları onun oyunlarına olan tutku ve uygunluk duygularını yansıttığını gösteriyor. Ona göre, tekne su almadan yana kalması için çaba gösterdi. Düşünmek ihtiyacı ise hem kâğıt teknesini yeniden yapmakta hem de kendisine geldiğinde ne yapacağını karar vermekten kaynaklanıyor.
+
+Umut'un durumuyla ilgili endişe duymak yerine, ona yardımcı olabiliriz. Tekneyi yeniden katlamaya teşvik edebilir ve birlikte denemeye çalışabiliriz. Bu süreçte Umut'u sevindirebilir ve oyununu daha da eğlenceli hale getirebiliriz.",,,,,,
+41bc0a8be69ab42302e9,rater_1,test_009,Naz kütüphanede geçen hafta baktığı masal kitabını yeniden almak istedi. Kitap o gün başka birindeymiş. Bir ayraç hazırlayıp eve getirdi ve kitabı eline alınca kullanacağını söyledi.,"Sakin Gecelerin Masalı
+
+Naz, hikâyelerin masum güzelliklerini anlayan küçük bir kızdı. Kütüphanede geçen hafta, sevdiği masal kitabını yeniden okuma isteyen Naz buldu, ama o kitabı başka bir yerde bulmuştu. Pek çok kez yinelemiş olan bu hikâye, Naz'ın kalbini etkiledi.
+
+Bir gün, Naz ayraçlarla evine gelen bu kitabını eline aldı. Anlayışlı bir çocuk olarak, Naz bunu kullanacağını söyledi ve masalı bir kez daha okudu. Kitabı açtı, elleri titredi, ama nazikçe devam etti.
+
+Bu uykusuz gecen Naz'ın kalbi ısındı. Ona göre her kitap, her masal yeni öğrenmeler getirir ve onun dünyasını daha geniş ve güzel bir yer haline getirir. Ayraçları kendi eliyle yaptığında, Naz'ın ruhu huzur buldu.
+
+Naz'ın masalı okuma odası, uykusunu beklerken parlak bir ışık yaratıyordu. Kitabı açtığı zaman, Naz her zamankinden daha mutlu ve rahat hissediyordu. Masal kitabının sayfalarında geçecek geceyi gözlemledi, ve uyku kumları Naz'ın dudaklarında anlamlı bir şekilde parlıyordu.
+
+Bu hikâye, Naz'in dünyayı sevmesini, her yeni deneyimi hayal gücüyle paylaşmasını ve her günün güzelliklerini keşfetmesi gerektiğini hatırlatıyor. Her masal, onun zihni ve kalbi için bir uykusuz gecen geceydi.",,,,,,
+5d1848589a9ec4923d44,rater_1,test_009,Naz kütüphanede geçen hafta baktığı masal kitabını yeniden almak istedi. Kitap o gün başka birindeymiş. Bir ayraç hazırlayıp eve getirdi ve kitabı eline alınca kullanacağını söyledi.,"Naz'ın Masal Kitabı
+
+Güneş batımına kadar Naz kütüphanede dolaşıyordu. Masalları sevdiği için her hafta bir masal kitabını okuduğu yerde bırakıyordu. Bu sefer de, kütüphaneden ayrıldığında aynı yere baktı. Ancak, orada masal kitabı yoktu.
+
+Nasıl olacağını bilmezken, Naz ayraç goturdu ve eve döndü. Ayraç kullanmak zorunda kalmış olsa da, kitabının eline geçeceğini umuyordu. Ve tam olarak bu umudunu yerine getirdi; evinde masal kitabı buldu.
+
+Naz'ın ciddi bakışta gülümseyerek kitabı aldı. Masal book'la yattığında önceki hafta okuduğu hikayeyi hatırladı ve güldü. Onun kulağına masallarının sesleri doldu. Naz, kitabı okumaya devam edeceğini söyledi.
+
+Bu umutsuzluğa rağmen, Naz masal kitabını eline almayı başardığı için rahatladı. Uykuya dalmadan önce kitaba bir bakış attı ve yıldızların parlak ışıklarına uyum sağladı.",,,,,,
+42e57bc3876d8fa387e5,rater_1,test_008,Umut olukta yüzsün diye yaptığı kâğıt teknenin su alıp yana yattığını gördü. Islanan tekneyi bir taşın üstüne koydu. Akşam tekneyi tekrar katlamak isteyip istemediğini sorduğumda biraz düşünmek istediğini söyledi.,"Umut olukta, günlük özetindeki olayları dinleyerek içinden geçirdi ve sonunda uyku öncesi hikayesini yazmaya başladı:
+
+""İşte böyle bir gün oldu benim için... Sanki kalbi bir kâğıt teknesi gibi katılaşmış, elime bulaşan sularla yana yatıyor. Çaresiz olduğumda, tekneyi taşıma taşının üstüne koymak istedim. Su da o kadar derinleşti ki, tekneyi tamamen kapladı.
+
+Akşam geldi ve yeniden tekneyi katlamak ister miyim sorduğumda, bir an düşündüm... Hayır, hayır dedim, belki insanı uyur. Tekne sanki benim düşüncelerimi yansıtan o kadar canlı ki, biraz merak ettim.
+
+Her ne olursa olsun, yıldızlar yanan şıkça gözlerle bana bakarken uyuyacağım. Çünkü her şeyin sonunda, tekneyi da kâğıt haline getirebilirim ve baştan başlayabilirim.""
+
+Ve böylece Umut olukta uzun bir uykuya daldı, düşüncelerinin içinde...",,,,,,

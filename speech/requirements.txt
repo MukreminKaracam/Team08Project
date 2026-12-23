@@ -1,0 +1,4 @@
+coqui-tts==0.28.0
+torch==2.8.0
+torchaudio==2.8.0
+six==1.17.0

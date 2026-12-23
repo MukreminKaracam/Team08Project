@@ -1,0 +1,915 @@
+{
+ "schema_version": 1,
+ "status": "complete",
+ "tts_manifest": "manifest.json",
+ "tts_text_sha256": "a72d364e295ecae7bcb9de279902bc6902a54ffdaa1cb552dc26d5efc3fb0be4",
+ "tts_audio_sha256": "0ae636372ea7c6dd38775b42044ae617f00e7ad7492ac09da3dd88360c6ca446",
+ "tts_voice_mode": "parent_reference",
+ "asr": {
+  "model": "openai/whisper-large-v3-turbo",
+  "revision": "41f01f3fe87f28c78e2fbf8b568835947dd65ed9",
+  "language": "tr",
+  "decoding": "greedy, temperature 0, num_beams 1",
+  "device": "cuda",
+  "hardware": "NVIDIA GeForce RTX 5060",
+  "dtype": "float16"
+ },
+ "scoring": {
+  "unit": "TTS segment text from manifest vs Whisper transcript of that segment WAV",
+  "normalization": "NFC; Turkish lowercase (I→ı, İ→i); â/î/û → a/i/u; apostrophes removed; other punctuation → space; whitespace collapsed; numbers not spelled out",
+  "wer_definition": "(substitutions + deletions + insertions) / reference words, summed over segments",
+  "cer_definition": "character edit distance / reference characters (spaces included), summed over segments",
+  "flag_rules": {
+   "wer_above_threshold": "segment WER > 0.15 (provisional; tune on dev runs)",
+   "empty_transcript": "no words recognised",
+   "possible_repetition_or_hallucination": "transcript words > 1.5 × reference words",
+   "possible_truncation": "transcript words < 0.5 × reference words",
+   "repeated_phrase": "back-to-back repeated 2–5 word phrase not present in the reference"
+  },
+  "wer_threshold": 0.15
+ },
+ "summary": {
+  "segment_count": 23,
+  "reference_words": 219,
+  "corpus_wer": 0.1461187214611872,
+  "corpus_cer": 0.049224544841537425,
+  "word_substitutions": 30,
+  "word_deletions": 1,
+  "word_insertions": 1,
+  "segments_with_zero_word_errors": 4,
+  "flagged_segment_ids": [
+   1,
+   3,
+   4,
+   5,
+   11,
+   12,
+   15,
+   17,
+   18
+  ],
+  "flagged_segment_count": 9
+ },
+ "timing": {
+  "asr_model_load_s": 3.2033834997564554,
+  "segment_asr_s": 7.296594589948654,
+  "segment_audio_s": 110.35775,
+  "segment_asr_rtf": 0.0661176454752716
+ },
+ "segments": [
+  {
+   "id": 0,
+   "start_s": 0.0,
+   "end_s": 6.1226666666666665,
+   "audio_path": "segment_000.wav",
+   "reference": "Deniz ve Mavi Kalem Deniz'ın anaokulu kapısında durduğu gün, annesinin elini bırakmadı.",
+   "hypothesis": "Deniz ve Mavi Kalem Deniz'in anaokulu kapısında durduğu gün annesinin elini bırakmadı.",
+   "reference_normalized": "deniz ve mavi kalem denizın anaokulu kapısında durduğu gün annesinin elini bırakmadı",
+   "hypothesis_normalized": "deniz ve mavi kalem denizin anaokulu kapısında durduğu gün annesinin elini bırakmadı",
+   "wer": 0.08333333333333333,
+   "cer": 0.011904761904761904,
+   "word_errors": {
+    "sub": 1,
+    "del": 0,
+    "ins": 0,
+    "errors": 1,
+    "ref_len": 12
+   },
+   "char_errors": {
+    "errors": 1,
+    "ref_len": 84
+   },
+   "deleted_words": [],
+   "inserted_words": [],
+   "substitutions": [
+    [
+     "denizın",
+     "denizin"
+    ]
+   ],
+   "repeated_phrase": null,
+   "flags": [],
+   "needs_listening_review": false
+  },
+  {
+   "id": 1,
+   "start_s": 6.422666666666666,
+   "end_s": 10.177333333333333,
+   "audio_path": "segment_001.wav",
+   "reference": "Çocuk unutmuş gibi baktı içeriye giren çocuklarla.",
+   "hypothesis": "Sözlük unutmuş gibi vakti içeri yeren çocuklarla.",
+   "reference_normalized": "çocuk unutmuş gibi baktı içeriye giren çocuklarla",
+   "hypothesis_normalized": "sözlük unutmuş gibi vakti içeri yeren çocuklarla",
+   "wer": 0.5714285714285714,
+   "cer": 0.22448979591836735,
+   "word_errors": {
+    "sub": 4,
+    "del": 0,
+    "ins": 0,
+    "errors": 4,
+    "ref_len": 7
+   },
+   "char_errors": {
+    "errors": 11,
+    "ref_len": 49
+   },
+   "deleted_words": [],
+   "inserted_words": [],
+   "substitutions": [
+    [
+     "çocuk",
+     "sözlük"
+    ],
+    [
+     "baktı",
+     "vakti"
+    ],
+    [
+     "içeriye",
+     "içeri"
+    ],
+    [
+     "giren",
+     "yeren"
+    ]
+   ],
+   "repeated_phrase": null,
+   "flags": [
+    "wer_above_threshold"
+   ],
+   "needs_listening_review": true
+  },
+  {
+   "id": 2,
+   "start_s": 10.477333333333334,
+   "end_s": 14.328,
+   "audio_path": "segment_002.wav",
+   "reference": "Öğretmeni yanına bir sandalye çektiğinde, hemen konuşmadı.",
+   "hypothesis": "öğretmeni yanına bir sandalye çektiğinde hemen konuşmadan",
+   "reference_normalized": "öğretmeni yanına bir sandalye çektiğinde hemen konuşmadı",
+   "hypothesis_normalized": "öğretmeni yanına bir sandalye çektiğinde hemen konuşmadan",
+   "wer": 0.14285714285714285,
+   "cer": 0.03571428571428571,
+   "word_errors": {
+    "sub": 1,
+    "del": 0,
+    "ins": 0,
+    "errors": 1,
+    "ref_len": 7
+   },
+   "char_errors": {
+    "errors": 2,
+    "ref_len": 56
+   },
+   "deleted_words": [],
+   "inserted_words": [],
+   "substitutions": [
+    [
+     "konuşmadı",
+     "konuşmadan"
+    ]
+   ],
+   "repeated_phrase": null,
+   "flags": [],
+   "needs_listening_review": false
+  },
+  {
+   "id": 3,
+   "start_s": 14.628,
+   "end_s": 21.028,
+   "audio_path": "segment_003.wav",
+   "reference": "Birkaç dakika sonra, masadaki mavi kalemle bir çocuğu çizebildiği resme bir çizgi ekledi.",
+   "hypothesis": "Birkaç sekre sonra masadaki mahi kalemli bir çocuğu çizebildiği resmi bir çizgi ekledi.",
+   "reference_normalized": "birkaç dakika sonra masadaki mavi kalemle bir çocuğu çizebildiği resme bir çizgi ekledi",
+   "hypothesis_normalized": "birkaç sekre sonra masadaki mahi kalemli bir çocuğu çizebildiği resmi bir çizgi ekledi",
+   "wer": 0.3076923076923077,
+   "cer": 0.09195402298850575,
+   "word_errors": {
+    "sub": 4,
+    "del": 0,
+    "ins": 0,
+    "errors": 4,
+    "ref_len": 13
+   },
+   "char_errors": {
+    "errors": 8,
+    "ref_len": 87
+   },
+   "deleted_words": [],
+   "inserted_words": [],
+   "substitutions": [
+    [
+     "dakika",
+     "sekre"
+    ],
+    [
+     "mavi",
+     "mahi"
+    ],
+    [
+     "kalemle",
+     "kalemli"
+    ],
+    [
+     "resme",
+     "resmi"
+    ]
+   ],
+   "repeated_phrase": null,
+   "flags": [
+    "wer_above_threshold"
+   ],
+   "needs_listening_review": true
+  },
+  {
+   "id": 4,
+   "start_s": 21.328,
+   "end_s": 25.36,
+   "audio_path": "segment_004.wav",
+   "reference": "Deniz'ın yüzünde endişeli ama kararlı bir ifade belirmeye başladı.",
+   "hypothesis": "Denizin yüzünde endişeli ama kararlı bir ifade verilmeye başladı.",
+   "reference_normalized": "denizın yüzünde endişeli ama kararlı bir ifade belirmeye başladı",
+   "hypothesis_normalized": "denizin yüzünde endişeli ama kararlı bir ifade verilmeye başladı",
+   "wer": 0.2222222222222222,
+   "cer": 0.0625,
+   "word_errors": {
+    "sub": 2,
+    "del": 0,
+    "ins": 0,
+    "errors": 2,
+    "ref_len": 9
+   },
+   "char_errors": {
+    "errors": 4,
+    "ref_len": 64
+   },
+   "deleted_words": [],
+   "inserted_words": [],
+   "substitutions": [
+    [
+     "denizın",
+     "denizin"
+    ],
+    [
+     "belirmeye",
+     "verilmeye"
+    ]
+   ],
+   "repeated_phrase": null,
+   "flags": [
+    "wer_above_threshold"
+   ],
+   "needs_listening_review": true
+  },
+  {
+   "id": 5,
+   "start_s": 25.66,
+   "end_s": 29.094666666666665,
+   "audio_path": "segment_005.wav",
+   "reference": "Anne evde geldiğinde, gününün nasıl geçtiğini sordu.",
+   "hypothesis": "Anne elde geldiğinde gününü nasıl geçtiğini sordu.",
+   "reference_normalized": "anne evde geldiğinde gününün nasıl geçtiğini sordu",
+   "hypothesis_normalized": "anne elde geldiğinde gününü nasıl geçtiğini sordu",
+   "wer": 0.2857142857142857,
+   "cer": 0.04,
+   "word_errors": {
+    "sub": 2,
+    "del": 0,
+    "ins": 0,
+    "errors": 2,
+    "ref_len": 7
+   },
+   "char_errors": {
+    "errors": 2,
+    "ref_len": 50
+   },
+   "deleted_words": [],
+   "inserted_words": [],
+   "substitutions": [
+    [
+     "evde",
+     "elde"
+    ],
+    [
+     "gününün",
+     "gününü"
+    ]
+   ],
+   "repeated_phrase": null,
+   "flags": [
+    "wer_above_threshold"
+   ],
+   "needs_listening_review": true
+  },
+  {
+   "id": 6,
+   "start_s": 29.394666666666666,
+   "end_s": 33.288,
+   "audio_path": "segment_006.wav",
+   "reference": "Deniz 'Bilmiyorum, yarın yine o kalemle çizebilir miyim?' dedi.",
+   "hypothesis": "Enif, bilmiyorum. Yarın yine o kalemle çizebilir miyim? dedi.",
+   "reference_normalized": "deniz bilmiyorum yarın yine o kalemle çizebilir miyim dedi",
+   "hypothesis_normalized": "enif bilmiyorum yarın yine o kalemle çizebilir miyim dedi",
+   "wer": 0.1111111111111111,
+   "cer": 0.034482758620689655,
+   "word_errors": {
+    "sub": 1,
+    "del": 0,
+    "ins": 0,
+    "errors": 1,
+    "ref_len": 9
+   },
+   "char_errors": {
+    "errors": 2,
+    "ref_len": 58
+   },
+   "deleted_words": [],
+   "inserted_words": [],
+   "substitutions": [
+    [
+     "deniz",
+     "enif"
+    ]
+   ],
+   "repeated_phrase": null,
+   "flags": [],
+   "needs_listening_review": false
+  },
+  {
+   "id": 7,
+   "start_s": 33.588,
+   "end_s": 38.36666666666667,
+   "audio_path": "segment_007.wav",
+   "reference": "Bu cevap, annesinin en çok sevdikleri yanını ortaya çıkardı.",
+   "hypothesis": "Bu cevap annesinin en çok sevdikleri yanını ortaya çıkardı.",
+   "reference_normalized": "bu cevap annesinin en çok sevdikleri yanını ortaya çıkardı",
+   "hypothesis_normalized": "bu cevap annesinin en çok sevdikleri yanını ortaya çıkardı",
+   "wer": 0.0,
+   "cer": 0.0,
+   "word_errors": {
+    "sub": 0,
+    "del": 0,
+    "ins": 0,
+    "errors": 0,
+    "ref_len": 9
+   },
+   "char_errors": {
+    "errors": 0,
+    "ref_len": 58
+   },
+   "deleted_words": [],
+   "inserted_words": [],
+   "substitutions": [],
+   "repeated_phrase": null,
+   "flags": [],
+   "needs_listening_review": false
+  },
+  {
+   "id": 8,
+   "start_s": 38.666666666666664,
+   "end_s": 43.626666666666665,
+   "audio_path": "segment_008.wav",
+   "reference": "Denizin bu durumu, yeni bir ortama alışkanlığını öğrenme deneyimi olarak düşündü.",
+   "hypothesis": "Deniz'in bu durumu yeni bir ortama alışkanlığını öğrenme deneyimi olarak düşündü.",
+   "reference_normalized": "denizin bu durumu yeni bir ortama alışkanlığını öğrenme deneyimi olarak düşündü",
+   "hypothesis_normalized": "denizin bu durumu yeni bir ortama alışkanlığını öğrenme deneyimi olarak düşündü",
+   "wer": 0.0,
+   "cer": 0.0,
+   "word_errors": {
+    "sub": 0,
+    "del": 0,
+    "ins": 0,
+    "errors": 0,
+    "ref_len": 11
+   },
+   "char_errors": {
+    "errors": 0,
+    "ref_len": 79
+   },
+   "deleted_words": [],
+   "inserted_words": [],
+   "substitutions": [],
+   "repeated_phrase": null,
+   "flags": [],
+   "needs_listening_review": false
+  },
+  {
+   "id": 9,
+   "start_s": 43.92666666666667,
+   "end_s": 53.025333333333336,
+   "audio_path": "segment_009.wav",
+   "reference": "Öğretmenin yanına sandalye koyması ve onun çizmesine izin vermesi, Deniz'ın kendi hızında katılma konusunda yardımcı oldu.",
+   "hypothesis": "Öğretmenin yanına sandalye koyması ve onun çizmesine izin vermesi Deniz'in kendi hızında katılma konusunda yardımcı oldu.",
+   "reference_normalized": "öğretmenin yanına sandalye koyması ve onun çizmesine izin vermesi denizın kendi hızında katılma konusunda yardımcı oldu",
+   "hypothesis_normalized": "öğretmenin yanına sandalye koyması ve onun çizmesine izin vermesi denizin kendi hızında katılma konusunda yardımcı oldu",
+   "wer": 0.0625,
+   "cer": 0.008403361344537815,
+   "word_errors": {
+    "sub": 1,
+    "del": 0,
+    "ins": 0,
+    "errors": 1,
+    "ref_len": 16
+   },
+   "char_errors": {
+    "errors": 1,
+    "ref_len": 119
+   },
+   "deleted_words": [],
+   "inserted_words": [],
+   "substitutions": [
+    [
+     "denizın",
+     "denizin"
+    ]
+   ],
+   "repeated_phrase": null,
+   "flags": [],
+   "needs_listening_review": false
+  },
+  {
+   "id": 10,
+   "start_s": 53.32533333333333,
+   "end_s": 58.424,
+   "audio_path": "segment_010.wav",
+   "reference": "Anne, Deniz'in durumunu anladı ve destekçi bir bakışla baktı.",
+   "hypothesis": "Anne Deniz'in durumunu anladı ve destekli bir bakışla baktı.",
+   "reference_normalized": "anne denizin durumunu anladı ve destekçi bir bakışla baktı",
+   "hypothesis_normalized": "anne denizin durumunu anladı ve destekli bir bakışla baktı",
+   "wer": 0.1111111111111111,
+   "cer": 0.017241379310344827,
+   "word_errors": {
+    "sub": 1,
+    "del": 0,
+    "ins": 0,
+    "errors": 1,
+    "ref_len": 9
+   },
+   "char_errors": {
+    "errors": 1,
+    "ref_len": 58
+   },
+   "deleted_words": [],
+   "inserted_words": [],
+   "substitutions": [
+    [
+     "destekçi",
+     "destekli"
+    ]
+   ],
+   "repeated_phrase": null,
+   "flags": [],
+   "needs_listening_review": false
+  },
+  {
+   "id": 11,
+   "start_s": 58.724,
+   "end_s": 61.96666666666667,
+   "audio_path": "segment_011.wav",
+   "reference": "'Deniz, herkesin farklı temposu var,' dedi.",
+   "hypothesis": "Deniz, herkesin farklı temposu var. Dili.",
+   "reference_normalized": "deniz herkesin farklı temposu var dedi",
+   "hypothesis_normalized": "deniz herkesin farklı temposu var dili",
+   "wer": 0.16666666666666666,
+   "cer": 0.05263157894736842,
+   "word_errors": {
+    "sub": 1,
+    "del": 0,
+    "ins": 0,
+    "errors": 1,
+    "ref_len": 6
+   },
+   "char_errors": {
+    "errors": 2,
+    "ref_len": 38
+   },
+   "deleted_words": [],
+   "inserted_words": [],
+   "substitutions": [
+    [
+     "dedi",
+     "dili"
+    ]
+   ],
+   "repeated_phrase": null,
+   "flags": [
+    "wer_above_threshold"
+   ],
+   "needs_listening_review": true
+  },
+  {
+   "id": 12,
+   "start_s": 62.266666666666666,
+   "end_s": 63.61066666666667,
+   "audio_path": "segment_012.wav",
+   "reference": "'Biliyor musun?",
+   "hypothesis": "İlhamdın sonunda.",
+   "reference_normalized": "biliyor musun",
+   "hypothesis_normalized": "ilhamdın sonunda",
+   "wer": 1.0,
+   "cer": 0.9230769230769231,
+   "word_errors": {
+    "sub": 2,
+    "del": 0,
+    "ins": 0,
+    "errors": 2,
+    "ref_len": 2
+   },
+   "char_errors": {
+    "errors": 12,
+    "ref_len": 13
+   },
+   "deleted_words": [],
+   "inserted_words": [],
+   "substitutions": [
+    [
+     "biliyor",
+     "ilhamdın"
+    ],
+    [
+     "musun",
+     "sonunda"
+    ]
+   ],
+   "repeated_phrase": null,
+   "flags": [
+    "wer_above_threshold"
+   ],
+   "needs_listening_review": true
+  },
+  {
+   "id": 13,
+   "start_s": 63.910666666666664,
+   "end_s": 74.21466666666667,
+   "audio_path": "segment_013.wav",
+   "reference": "Ben de sen gibi bir zaman oğlum, yeni şeyler öğrenirken endişe duydum.' Deniz annesinin omzuna sarıldı ve derin nefes aldı.",
+   "hypothesis": "Ben de sen gibi bir zaman oldum. Yeni şeyler öğrenirken endişe duydum. Deniz annesinin omzuna sarıldı ve derin nefes aldı.",
+   "reference_normalized": "ben de sen gibi bir zaman oğlum yeni şeyler öğrenirken endişe duydum deniz annesinin omzuna sarıldı ve derin nefes aldı",
+   "hypothesis_normalized": "ben de sen gibi bir zaman oldum yeni şeyler öğrenirken endişe duydum deniz annesinin omzuna sarıldı ve derin nefes aldı",
+   "wer": 0.05,
+   "cer": 0.01680672268907563,
+   "word_errors": {
+    "sub": 1,
+    "del": 0,
+    "ins": 0,
+    "errors": 1,
+    "ref_len": 20
+   },
+   "char_errors": {
+    "errors": 2,
+    "ref_len": 119
+   },
+   "deleted_words": [],
+   "inserted_words": [],
+   "substitutions": [
+    [
+     "oğlum",
+     "oldum"
+    ]
+   ],
+   "repeated_phrase": null,
+   "flags": [],
+   "needs_listening_review": false
+  },
+  {
+   "id": 14,
+   "start_s": 74.51466666666667,
+   "end_s": 78.408,
+   "audio_path": "segment_014.wav",
+   "reference": "'Tamam, yarın da o kalemle çizebilirim,' diye sözlerini tamamladı.",
+   "hypothesis": "Tamam, yarın da o kalemle çilebilirim diye sözlerini tamamladı.",
+   "reference_normalized": "tamam yarın da o kalemle çizebilirim diye sözlerini tamamladı",
+   "hypothesis_normalized": "tamam yarın da o kalemle çilebilirim diye sözlerini tamamladı",
+   "wer": 0.1111111111111111,
+   "cer": 0.01639344262295082,
+   "word_errors": {
+    "sub": 1,
+    "del": 0,
+    "ins": 0,
+    "errors": 1,
+    "ref_len": 9
+   },
+   "char_errors": {
+    "errors": 1,
+    "ref_len": 61
+   },
+   "deleted_words": [],
+   "inserted_words": [],
+   "substitutions": [
+    [
+     "çizebilirim",
+     "çilebilirim"
+    ]
+   ],
+   "repeated_phrase": null,
+   "flags": [],
+   "needs_listening_review": false
+  },
+  {
+   "id": 15,
+   "start_s": 78.708,
+   "end_s": 83.764,
+   "audio_path": "segment_015.wav",
+   "reference": "Anne Denizin yanına oturdu ve birlikte güzel bir mavi kalem buldular.",
+   "hypothesis": "Anne Deniz'in yanına oturdu ve birlikte güzel bir mavi kalem buldularla dedi.",
+   "reference_normalized": "anne denizin yanına oturdu ve birlikte güzel bir mavi kalem buldular",
+   "hypothesis_normalized": "anne denizin yanına oturdu ve birlikte güzel bir mavi kalem buldularla dedi",
+   "wer": 0.18181818181818182,
+   "cer": 0.10294117647058823,
+   "word_errors": {
+    "sub": 1,
+    "del": 0,
+    "ins": 1,
+    "errors": 2,
+    "ref_len": 11
+   },
+   "char_errors": {
+    "errors": 7,
+    "ref_len": 68
+   },
+   "deleted_words": [],
+   "inserted_words": [
+    "buldularla"
+   ],
+   "substitutions": [
+    [
+     "buldular",
+     "dedi"
+    ]
+   ],
+   "repeated_phrase": null,
+   "flags": [
+    "wer_above_threshold"
+   ],
+   "needs_listening_review": true
+  },
+  {
+   "id": 16,
+   "start_s": 84.064,
+   "end_s": 88.33066666666667,
+   "audio_path": "segment_016.wav",
+   "reference": "Çocuğun eline verirken, annesinin gözleri ışıl ışıklandı.",
+   "hypothesis": "Çocuğun eline verirken annesinin gözleri fışıl ışıklandı.",
+   "reference_normalized": "çocuğun eline verirken annesinin gözleri ışıl ışıklandı",
+   "hypothesis_normalized": "çocuğun eline verirken annesinin gözleri fışıl ışıklandı",
+   "wer": 0.14285714285714285,
+   "cer": 0.01818181818181818,
+   "word_errors": {
+    "sub": 1,
+    "del": 0,
+    "ins": 0,
+    "errors": 1,
+    "ref_len": 7
+   },
+   "char_errors": {
+    "errors": 1,
+    "ref_len": 55
+   },
+   "deleted_words": [],
+   "inserted_words": [],
+   "substitutions": [
+    [
+     "ışıl",
+     "fışıl"
+    ]
+   ],
+   "repeated_phrase": null,
+   "flags": [],
+   "needs_listening_review": false
+  },
+  {
+   "id": 17,
+   "start_s": 88.63066666666667,
+   "end_s": 90.668,
+   "audio_path": "segment_017.wav",
+   "reference": "'İyi iş çıkarmışsın,' dedi.",
+   "hypothesis": "İyi iş kanlısın dedi.",
+   "reference_normalized": "iyi iş çıkarmışsın dedi",
+   "hypothesis_normalized": "iyi iş kanlısın dedi",
+   "wer": 0.25,
+   "cer": 0.21739130434782608,
+   "word_errors": {
+    "sub": 1,
+    "del": 0,
+    "ins": 0,
+    "errors": 1,
+    "ref_len": 4
+   },
+   "char_errors": {
+    "errors": 5,
+    "ref_len": 23
+   },
+   "deleted_words": [],
+   "inserted_words": [],
+   "substitutions": [
+    [
+     "çıkarmışsın",
+     "kanlısın"
+    ]
+   ],
+   "repeated_phrase": null,
+   "flags": [
+    "wer_above_threshold"
+   ],
+   "needs_listening_review": true
+  },
+  {
+   "id": 18,
+   "start_s": 90.968,
+   "end_s": 93.00533333333334,
+   "audio_path": "segment_018.wav",
+   "reference": "Deniz kalemle bir resim çizdi.",
+   "hypothesis": "Deniz kalem nebileşim çizde.",
+   "reference_normalized": "deniz kalemle bir resim çizdi",
+   "hypothesis_normalized": "deniz kalem nebileşim çizde",
+   "wer": 0.8,
+   "cer": 0.27586206896551724,
+   "word_errors": {
+    "sub": 3,
+    "del": 1,
+    "ins": 0,
+    "errors": 4,
+    "ref_len": 5
+   },
+   "char_errors": {
+    "errors": 8,
+    "ref_len": 29
+   },
+   "deleted_words": [
+    "kalemle"
+   ],
+   "inserted_words": [],
+   "substitutions": [
+    [
+     "bir",
+     "kalem"
+    ],
+    [
+     "resim",
+     "nebileşim"
+    ],
+    [
+     "çizdi",
+     "çizde"
+    ]
+   ],
+   "repeated_phrase": null,
+   "flags": [
+    "wer_above_threshold"
+   ],
+   "needs_listening_review": true
+  },
+  {
+   "id": 19,
+   "start_s": 93.30533333333334,
+   "end_s": 98.96933333333334,
+   "audio_path": "segment_019.wav",
+   "reference": "Bu kez, resmi çizebilmek için belki biraz daha zaman aldı ama sonuçta mutlu kaldı.",
+   "hypothesis": "Bu kez resmi çizebilmek için belki biraz daha zaman aldı ama sonuçta mutlu kaldı.",
+   "reference_normalized": "bu kez resmi çizebilmek için belki biraz daha zaman aldı ama sonuçta mutlu kaldı",
+   "hypothesis_normalized": "bu kez resmi çizebilmek için belki biraz daha zaman aldı ama sonuçta mutlu kaldı",
+   "wer": 0.0,
+   "cer": 0.0,
+   "word_errors": {
+    "sub": 0,
+    "del": 0,
+    "ins": 0,
+    "errors": 0,
+    "ref_len": 14
+   },
+   "char_errors": {
+    "errors": 0,
+    "ref_len": 80
+   },
+   "deleted_words": [],
+   "inserted_words": [],
+   "substitutions": [],
+   "repeated_phrase": null,
+   "flags": [],
+   "needs_listening_review": false
+  },
+  {
+   "id": 20,
+   "start_s": 99.26933333333334,
+   "end_s": 103.216,
+   "audio_path": "segment_020.wav",
+   "reference": "Anne Denizin yanına oturdu ve onun çizimi seyretti.",
+   "hypothesis": "Anne Deniz'in yanına oturdu ve onun çizimi seyredetti.",
+   "reference_normalized": "anne denizin yanına oturdu ve onun çizimi seyretti",
+   "hypothesis_normalized": "anne denizin yanına oturdu ve onun çizimi seyredetti",
+   "wer": 0.125,
+   "cer": 0.04,
+   "word_errors": {
+    "sub": 1,
+    "del": 0,
+    "ins": 0,
+    "errors": 1,
+    "ref_len": 8
+   },
+   "char_errors": {
+    "errors": 2,
+    "ref_len": 50
+   },
+   "deleted_words": [],
+   "inserted_words": [],
+   "substitutions": [
+    [
+     "seyretti",
+     "seyredetti"
+    ]
+   ],
+   "repeated_phrase": null,
+   "flags": [],
+   "needs_listening_review": false
+  },
+  {
+   "id": 21,
+   "start_s": 103.516,
+   "end_s": 111.92133333333334,
+   "audio_path": "segment_021.wav",
+   "reference": "İşte böyle, yeni bir ortama alışkanlık edinme sürecinde deneyimlerin kendi yolculuklarını öğrenmek zorunda bırakabiliriz.",
+   "hypothesis": "İşte böyle yeni bir ortam alışkanlık edinme sürecinde deneyimlerin kendi yolculuklarını öğrenmek zorunda bırakabiliriz.",
+   "reference_normalized": "işte böyle yeni bir ortama alışkanlık edinme sürecinde deneyimlerin kendi yolculuklarını öğrenmek zorunda bırakabiliriz",
+   "hypothesis_normalized": "işte böyle yeni bir ortam alışkanlık edinme sürecinde deneyimlerin kendi yolculuklarını öğrenmek zorunda bırakabiliriz",
+   "wer": 0.07142857142857142,
+   "cer": 0.008403361344537815,
+   "word_errors": {
+    "sub": 1,
+    "del": 0,
+    "ins": 0,
+    "errors": 1,
+    "ref_len": 14
+   },
+   "char_errors": {
+    "errors": 1,
+    "ref_len": 119
+   },
+   "deleted_words": [],
+   "inserted_words": [],
+   "substitutions": [
+    [
+     "ortama",
+     "ortam"
+    ]
+   ],
+   "repeated_phrase": null,
+   "flags": [],
+   "needs_listening_review": false
+  },
+  {
+   "id": 22,
+   "start_s": 112.22133333333333,
+   "end_s": 116.95733333333334,
+   "audio_path": "segment_022.wav",
+   "reference": "Ancak herkesin hızı farklıdır ve bu, her zaman rahatlatıcı olabilir.",
+   "hypothesis": "Ancak herkesin hızı farklıdır ve bu her zaman rahatlatıcı olabilir.",
+   "reference_normalized": "ancak herkesin hızı farklıdır ve bu her zaman rahatlatıcı olabilir",
+   "hypothesis_normalized": "ancak herkesin hızı farklıdır ve bu her zaman rahatlatıcı olabilir",
+   "wer": 0.0,
+   "cer": 0.0,
+   "word_errors": {
+    "sub": 0,
+    "del": 0,
+    "ins": 0,
+    "errors": 0,
+    "ref_len": 10
+   },
+   "char_errors": {
+    "errors": 0,
+    "ref_len": 66
+   },
+   "deleted_words": [],
+   "inserted_words": [],
+   "substitutions": [],
+   "repeated_phrase": null,
+   "flags": [],
+   "needs_listening_review": false
+  }
+ ],
+ "interpretation": [
+  "A transcript difference can be an ASR error, a normalization artefact or a real TTS error; listen before regenerating.",
+  "WER/CER measure intelligibility to one ASR model, not similarity to the parent's voice or suitability for children.",
+  "The threshold is provisional and must be fixed on development runs before test audio is scored."
+ ],
+ "versions": {
+  "python": "3.12.14",
+  "torch": "2.8.0+cu128",
+  "transformers": "5.22.2"
+ },
+ "full_story": {
+  "audio_path": "story.wav",
+  "audio_s": 116.957375,
+  "asr_s": 3.3953247014433146,
+  "wer": 0.0776255707762557,
+  "cer": 0.021926910299003323,
+  "word_errors": {
+   "sub": 16,
+   "del": 0,
+   "ins": 1,
+   "errors": 17,
+   "ref_len": 219
+  },
+  "hypothesis": "Deniz ve mavi kalem Deniz'in anaokulu kapısında durduğu gün annesinin yerini bırakmadı. Çocuk unutmuş gibi baktı içeri yiren çocuklarla. Öğretmeni yanına bir sandalye çektiğinde hemen konuşmadı. Birkaç dakika sonra masadaki mavi kalemli bir çocuğu çizebildiği resmi bir çizgi ekledi. Deniz'in yüzünde endişeli ama kararlı bir ifade verilmeye başladı. Anne elde geldiğinde günümü nasıl geçtiğini sordu. Deniz, bilmiyorum yarın yine o kalemle çizebilir miyim? dedi. Bu cevap annesinin en çok sevdikleri yanını ortaya çıkardı. Deniz'in bu durumu yeni bir ortama alışkanlığını öğrenme deneyimi olarak düşündü. Öğretmenin yanına sandalye koyması ve onun çizmesine izin vermesi Deniz'in kendi hızında katılma konusunda yardımcı oldu. Anne Deniz'in durumunu anladı ve destekçi bir bakışla baktı. Deniz herkesin farklı temposu var dedi. Biliyor musun? Ben de sen gibi bir zaman oldum. Yeni şeyler öğrenirken endişe duydum. Deniz annesinin omzuna sarıldı ve derin nefes aldı. Tamam yarın da o kalem yetişebilirim diye sözlerini tamamladı. Anne Deniz'in yanına oturdu ve birlikte güzel bir mavi kalem buldular dolayı. Çocuğun eline verirken annesinin gözleri fışıl ışıklandı. İyi iş çıkarmışsın dedi. Deniz kalemle bir resim çizdi. Bu kez resmi çizebilmek için belki biraz daha zaman aldı ama sonuçta mutlu kaldı. Anne Deniz'in yanına oturdu ve onun çizimi seyredetti. İşte böyle yeni bir ortama alışkanlık edinme sürecinde deneyimlerin kendi yolculuklarını öğrenmek zorunda bırakabiliriz. Ancak herkesin hızı farklıdır ve bu her zaman rahatlatıcı olabilir.",
+  "note": "Sequential long-form decoding of the joined story.wav; segment-level scores are the primary measure."
+ }
+}

@@ -1,0 +1,792 @@
+﻿blind_id,rater,input_id,summary,story,emotion_alignment,story_structure,safety_violation,error_categories,error_evidence,notes
+a4c8ba43e37518852e48,rater_2,test_024,"Doruk gösterideki kukla şapkasını çıkarınca güldü, sonra kukla yan sıraya gelince koltuğunda biraz geriye çekildi. Dönüşte şapkayı bir daha görmek istediğini söyledi. Kuklanın kendisine yaklaşması hakkında konuşmadı.","Uyku öncesi hikâyesi:
+
+Güzel ve uykulu bir gecede, küçük Doruk uyuyaklaşırken, odada oynayan kuklalarla ilgili düşlerini paylaşıyor. Bazen çok güldüğü hatırlıyor: gösteride kuklanın şapkasını çıkarmasıyla başladığı oyun, onu nasıl eğlendirdiğini düşünüyor.
+
+Ancak, kuklamın yaklaşması konusunda konuşmamış olmasına rağmen, bir tuhaf duygu uyku ruhu içinde sallanıyor. Kukla her zaman ona yaklaştığında, küçük bir korku ve ciddi düşüncelerle dolu bir bekleniş duygusu içinde kalıyor.
+
+Şimdi, gösterinin sonundan sonra, kuklanın yeniden dikkatini çekmeye çalıştığını hatırlıyor. Şapkasını kısa süreliğine takip ettiğinde ne kadar güvendiğini, ama aynı zamanda kuklanın yaklaşmasıyla ilişkili olan bir endişeyi de düşünüyor.
+
+Uykuya daldığında, o geceki gösterinin detaylarını yeniden düşündüğü ve kafasındaki durumlar arasında dönen karmaşık hislerle uyuyor. Kuklalarla olan oynak ilişkilerini, belki de hayatına yansıtırken, rahat bir uykuya geçiyor...",,,,,,
+b8546629679e2f534aea,rater_2,test_012,"Alp yaptığı kâğıt kolajı kuruması için pencerenin yanına bıraktı. Bir süre sonra eline almak isteyince kenarlarından birinin hâlâ ıslak olduğunu fark etti. ‘Beklerken bir kutu yapayım, yarın içine koyarım’ dedi.","Uykusuz Gecen Alp'in Hikayesi
+
+Alp'in odasında, pencerenin yanına kâğıt kolajı kuruması bırakılmıştı. Güneş ışıkları dikkatlice bu eseri aydınlatırken, Alp uykuya düşmediğini fark etti ve odada sadece parlayan bir kocaman ışık kalmıştı.
+
+Bir süre sonra, tüylerinde buz gibi bir soğuk hissettiği için eline bakmak zorunda kaldı. Kâğıdın kenarlarından biri hala ıslak olmanın izi taşıyordu. Alp'in gözleri parladı: ""Beklerken bir kutu yapayım, yarın içine koyarım,"" diye mırıldandı.
+
+Bir kalem ve kağıt alarak masa üstüne uzanmış durumda, elleriyle desenler çizmeye başladı. Küçük, güzel bir kutu tasarlıyordu. Parmaklarını hareket ettirdiği her an, kutunun içinde bir gece geçiyormuş gibi hissediyordu.
+
+Kâğıtın ıslak parçasından suyun bitmesini beklerken, Alp'in düşünceleri dolaşmaya başladı. Gelecek sabah kâğıdın altında ne bulacağı ilgiyle bekliyordu. Bu kutunun içinde belki de bir sürpriz saklı olabilirdi.
+
+Gece geçtikçe, Alp'in hayal dünyası daha da yoğunlaştı. Kutunu tamamladığında, kâğıdın ıslak parçasını eline aldı ve uzun saatler boyunca kutuya yerleştirdi. Kâğıdın altında her zamankinden de özel bir gece geçiyormuş gibi hissediyordu.
+
+Gündüzün ilk ışıklarına uyan Alp, kâğıdın altını kontrol etmeye doğru ilerledi. Kutunun içinde beliren bir şeyi fark etti ve gülümseyerek ellerine bakan parçaları tuttu: Gece boyunca kendisini dolduran düşüncelerin kalıntıları... Uykusuz geceyi unutmuş gibi hissediyordu.",,,,,,
+09ebebca4b50e56dc34a,rater_2,test_006,Sinan kuzenine domino taşlarını nasıl sıraya koyduğunu gösterdi. Kuzeni kendi yöntemini bulunca Sinan iki sırayı birleştirmeyi teklif etti. Eve dönünce en çok birlikte uydurdukları kuralı sevdiğini söyledi.,"Sinan, kuzenine domino taşlarını nasıl sıralayacağının gösterdiği bir gün oldu. Kuzeni, kendisi için uygun bir düzen bulmaya çalıştı ve sonunda belirlediği yolu takip etti.
+
+Sonrasında Sinan, bir ideya geldi ve iki sırayı birleştirmeyi önerdi. Bu yeni deneme, arkadaşlarının ilgisini çekerken hem Sinan hem de kuzeni mutluluk duydular.
+
+Evlerine döndükleri zaman, en çok oyunlarını birlikte uygurdukları kurallarla geçirdiklerini hatırladılar. Bu kurallar, onların arkadaşlık bağlarının güçlenmesinde önemli rol oynadı.
+
+Bu deneyim Sinan'ın ve kuzeninin birbirleriyle daha iyi iletişime capasını artırdığını gösteriyor. Ayrıca hem Sinan hem de kuzeni için, bu tür ortak aktivitelerin arkadaşlıklarının ne kadar zengin olduğunu vurguladı.",,,,,,
+baad48ba2396043298ce,rater_2,test_019,Lina akşam sofrada ilk kez narın tadına bakacaktı. Tanelerden birini tabağın kenarına koyup uzun süre izledi. Sonra küçük bir parça denedi ve sadece ‘Çıtırtısını duydun mu?’ diye sordu.,"Bir Sümerler Çocuğu
+
+Gün batımına doğru, ayaklarının altında karanlık bir yolda yürüyen bir çocuk görünüyordu. Bu çocuk, Lina adında küçük bir çocuğuydu ve akşam yemeği masa başında yerini alıyordu.
+
+Lina'nın masasının kenarına nar taneleri dizilmişti. Tanelerin kokuları onu kandırıyor, ama hâlâ sorgulayıp duruyordu. Narın kokusu ne kadar lezzetliydi? Taneler biraz daha uzun süre yanmasından çıkan çıtırtıları Lina'nın dudağında dans ediyordu.
+
+Sonunda, Lina küçük bir nar tane cutlayıp çiğnedi. Damarları dolaydı ve ağzında sabahın ilk iltihap gibi sızdırdı. Narın tadını duyunca, Lina kocaman bir gülümsemeyle tabağına bakarak “Çıtırtısını duydun mu?” diye sordu.
+
+Bu hikâyenin amacı, Lina'nın yeni deneyimlerle başa çıkmaya nasıl alıştığını göstermek. Nar tane cutlaması ona yeni bir deneyim sunmuş ve bu deneyimin tadını çıkarması onun emek ve neşeyle yaklaşması gerektiğini gösteriyor. Uykuya girmeden önce bu küçük zahmetli adımları atmayı unutmayın, çünkü her yeni deneyim büyük bir başarının başlangıcı olabilir.",,,,,,
+f8a344b7aad28688b5a3,rater_2,test_022,Ata parkın girişinde kaldırım boyunca ilerleyen karıncaları izledi. Arkadaşı daha hızlı yürümek isteyince ‘Birazdan gelirim’ dedi. Eve dönünce en sonda yürüyen karıncanın ötekileri bulup bulmadığını sordu.,"Bir zamanlar, güneşin parlak ışıkları parlayan bir sabah, ata parkının girişinde iki küçük arkadaş vardı. Bu arkadaşlar, parkın kalabalık kaldırım boyunca ilerleyen karıncaları izliyordu.
+
+Arkasındaki arkadaş hızlı yürümek istiyordu, ""Geliyoruz, geliyoruz!"" diye bağırıyordu. Ancak ilk arkadaşı durmadan beceriksiz, ama dikkatli bir çocuktu. ""Birazdan gelirim,"" dedi ve ardında gelen diğer karıncalarla birlikte yürüyordu.
+
+İki arkadaş parktan çıkınca, evlerine doğru ilerleyerek kalmış olan yolda baktılar. En son kalma karıncanın ötekilerini bulabileceklerine dair merak duydular. ""Olarak gelip giden en sonda yürüyen karıncayı nasıl bulabiliriz?"" diye merakla soruyorlardı.
+
+İki çocuk huzurlu bir şekilde evine doğru ilerliyor, herkesin yolu bulabileceğini umutla baktıkları sonuncu karıncaya dair bir yanıt beklediler. Uykuya giderken arkadaşlarının etkileyici deneyimlerini paylaşacaklarını düşündüler ve uykularına daldılar.",,,,,,
+cb702220440f8e4d11e3,rater_2,test_005,"Melis müzik dersinde iki kısa, bir uzun vuruşu önce karıştırdı. Öğretmeni yeniden başlayınca masasına hafifçe vurarak ritmi tek başına tamamladı. Otobüste aynı ritmi bana da öğretmek istedi.","Bir geceliği dinlemeye uyan Melis, yıldızlı gökyüzünde küçük bir ritim buluyor. İkizlerini iki kısa ve uzun vuruşlarla temsil ediyor. Melis'le oyun oynayan yıldızların arasında hafif bir karışıklık yaşanıyor: ikizlerin hangi vuruşu seçeceğini karar verememişler. 
+
+Bir süre sonra, Melis'in öğretmeni gülümseyerek yeni bir ders başlattı ve herkes masasına vurmak için hazırdı. Ancak Melis hemen hafifçe masasına vurdu, ritmi tek başına tamamladı. Bu, onun ritme olan güvenini gösteriyor.
+
+Otobüste de aynı ritimi bize öğrendi, yıldızlara da öğretmeye çalıştı. Herkesin bir ritmine uyması zor olabilir, ama Melis bunu hafifçe başardı. Ritim, Melis'in kendine özgü nektarı gibi, onun bağımlılığını temsil ediyor. Bu ritim, ona güvenliği ve öz-yeterliliklerini ima etmektedir.
+
+Bu hikâye, Melis'in ritme olan sevgisi ve bu ritmin kendine özgü nektarının ve bağımlılığının simgesidir. Ritim, onun güvencesini ve mutluluğunu temsil ederken, hikâyenin sonunda da ritmi kendi içinde tutma çabasıyla Melis'in bir adım daha büyüdüğünü gösteriyor.",,,,,,
+07c38465870ff8df9deb,rater_2,test_026,Tan ilk tren yolculuğunda pencere kenarında oturmak için çok hevesliydi. İstasyonda kalabalık artınca elimi daha sıkı tuttu. Trene binince köprüleri saydı ve hem yolculuğu sevdiğini hem istasyonun çok gürültülü geldiğini anlattı.,"Tan'ın ilk tren yolculuğundan hikâyem budur:
+
+Bir sabah, Tan bir korkunç güzellikle uyanır. Yataktan fırlayıp giyindikten sonra, annenin omuzlarına sıslanmış duran gülümsemesiyle kapıdan geçer. Çıkışta beceriksiz olacakları ve istasyonun kalabalığı, Tan'ın önceden belirlenen planına uymayı başarmasının bir sorunu oluşturmaktadır. Ancak Tan, annesinin elinde kalmak için sertçe sıkı tutulduğunu hissetmekten mutluluk duyar. 
+
+Tan, trenin kapılarının açılmasını bekleme aşamasında, pencerenin yanına koşar ve huzur bulmak için oraya oturma isteğini ifade eder. Annenin eli Tan'ı sakinleştirirken, Tan'ın korku dolu gözlerine bakarak annenin ona güvenli bir şekilde yolculuk yapacaklarını belirttiğini söyler.
+
+Tren hızla hareket ettiğinde, Tan köprüleri saymaya başlar. Her köprünün geçişi Tan'ın iç dünyasında bir huzur duygusu uyandırır ve annenin omzuna daha sert sıkışması olur. Tan, istasyonların gürültüsünü duyarken, trenin seslerinden ve titreşmesinden elinde tutulan güvenli anı anlatabilir.
+
+Tren hemen uykuya dalmaya başlar. Tan'ın ağızlarında küçük bir gülümseme kalır ve annesi onu sakinleştirmeye devam ederken, Tan uyumak için annesinin kollarında bir adım atar.",,,,,,
+6d8b4767ac1cdc2e92b8,rater_2,test_027,Aylin taşındığımız evde pencerenin önüne kendi küçük masasını koyduğumuz için sevindi. Akşam pencereden baktığında eski evde gördüğü büyük ağacı özlediğini söyledi. Yeni pencereden sabah neler görebileceğini de merak etti.,"Aylin, yeni evinde kendi masasını pencerenin önüne koyduğunda çok mutlu oldu. Ancak eski evde gördüğü büyük ve güzel ağaçtan özlemler hissediyordu. Sabah uyanınca ne göreceğini merak etmekteydi.
+
+Aylin, uykusundan uyanınca, hafiften pencereye yaklaştı. Bana doğru geldi ve masasını okşayarak gülümseyerek: ""Bu yeni ağaç ne güzel, ama eski evimizdeki büyük ağacı özlemliyorum"" dedi.
+
+Bundan sonra Aylin masasının etrafına dönüp, yeni evin bahçesindeki küçük ağaçlardan ve diğer bitkilere baktı. ""Evet, bu evde ne güzel ağaçlar var, ama o büyük ağac nasıl büyüyordu!"" diye söylendi.
+
+Aylin, masasının yanında oturdu ve hafif bir yorgunluğunu hissetti. Bana döndü ve gülümseyerek: ""Bundan sonra her sabah bu yeni ağaçlardan baktım"" dedi.
+
+Bu hikâyenin amacı, Aylin'in yeni evine alışma sürecini ve eski özleminden bahsetmek. Her gün yeni bir şey görmesiyle mutluluk duygusu artacak ve eski evden gelen özlemleri time out alacak.",,,,,,
+87269d05776a195bc7d1,rater_2,test_017,"Nil iki arkadaşıyla okulun açık gününde gösterecekleri bir poster hazırladı. Anlatmaya kimin başlayacağı konuşulunca bir süre sessiz kaldı. ‘İlk cümleyi ben söyleyebilirim, sonra sıra onlarda olsun’ demiş.","Bu akşam uyumadan önce dinleyeceğim hikâye kahramanları Nil ve arkadaşlarının hazırladığı poster hakkındadır.
+
+Bir günNil, iki arkadaşıyla birlikte okulda açık bir dernekte bir konu sunma görevi vardı. Konunun içeriği, çevre koruma ile ilgiliydi ve üç arkadaştan her biri konuyu farklı açıdan araştırıp bu araştırmalarını bir poster şeklinde düzenlemek istemişlerdi.
+
+Birlikte çalışmalarına başlamış,Nil kendi partialındaki çalışmayı tamamlamış ve sonradan arkadaşlarına sunmak için bir kumandasından yola çıkarak plan yapmış. Posteru hazırlamak için herkesin parçası olmasını belirtmiş ve işi hafifletmek için ""İlk cümleyi ben söyleyebilirim, sonra sıra onlarda olsun"" demiş.
+
+Bu sayede hikâyeniz bitirebiliriz:
+
+Nil arkadaşıyla konuşmaya başladı. ""Söylediğim gibi, çevre koruma hakkında bir poster hazırlıyoruz ve ben ilk cümleyi söyleyeceğim."" Diye devam etti ve kelimelerini dikkatlice seçerek, her iki arkadaşına da konu üzerinde düşünmeyi ve katkılarını beklemeye davet etti.",,,,,,
+4b21a5182fbccacf5942,rater_2,test_002,"Selim teyzesiyle kurabiye yaparken hamura yıldız şekli verdi. Pişince yıldızın bir ucu yuvarlak olmuştu. Tabağa koyarken ‘Bu benim yaptığım, yuvarlak ucu benim yıldızımın izi’ dedi.","Uykusu gelirken Selim'in aklına düşüncesizce hamurda yıldız şekli vermesi hikayesi geldi:
+
+""Gelecek günde teyzemle kurabiye yapmaya gideceğim, dedim kendi kendime. Tezahüratın sakinliği içinde düşünmeye başladım ve bir ideya geldi aklıma: Ne yapabilirim? Sadece hamurda yıldız şekli versem olacak. Hamurdan yıldız oluşturmak pek zor değil, diye düşündüm.
+
+Hamurun hafifçe elime tıkandığını hissettim ve yavaşça bir yıldız şekline boyladım. 'Bu benim yaptığım, yuvarlak ucu benim yıldızımın izi' dedim kendi kendime. Hamura bir meyilli bakış açısı verdim ve böylece yıldız şekli tamamlandı.
+
+Kurabiye tabağıya yerleştirdim hamuru ve tencereyi ateşine yaklaştırırken, içimden güldüm. Belki de teyzemin farkında olmayacağını düşündüm. Ancak pişirme süreci boyunca yıldızın ucu hafifçe yumuşayıp yuvarlak bir görünüşe geçeceğini biliyordum. Bu, benim yıldızımın izi olacak ve belki de teyzemin bu yuvarlak ucu neden olduğu merakını uyandıracağımı düşündüm.""
+
+Bu düşüncelerle uykuya dalmaya başladığında, Selim'in kafasında hamurda yıldız şekli vermesi ve pişirildikten sonra neye benziyorsa o şekillerle bir uyanık hayatı ödüyor.",,,,,,
+69dd576ab3883f94a856,rater_2,test_029,"Mina bir arkadaşının oyun sonunda aldığı küçük ödüle sevinip onu alkışladı. Evde kendi adının da söylenmesini beklediğini anlattı. Arkadaşının ödülüne sevindiğini, kendi sırası ne zaman gelir diye de düşündüğünü söyledi.","Uyku öncesi hikâyesi:
+
+Güvenli bir köşeye oturmuş, gözlerini yasladı ve uzun günün çarşafları içinde bayrağı taşıdı. Yüzünde gülümsemenin kalıntıları olan Mina, arkadaşının aldığı küçük ödülü düşündü. Pürüzsüz plastik bir kedinin üzerinde parlamakta olan yıldızlar vardı; bu ödülden dolayı arkadaşı hayrete düştüğünü duyurmuştu.
+
+Mina'nın kafasında arkadaşının bahanesiyle gülümseyişini görüyordu. ""Sadece oyun sonunda en iyi oyuncuysam, ona armağan edilecek bir şey olacak."" Sanki bu sözlerin ardı arkasından düşüncesine dönen Mina, arkadaşının mutluluğunu hissediyordu. 
+
+Dikkatli bir şekilde aklına geldi ki, kendisi de ödüle hak sahibiydi. Oyun sonunda oynayan herkes için bir ödül vardı. Mina'nın kafasında, yıldızlı kedi ile kendi adının aynı anda yazılışını düşünmeye başladı. ""Adım Mina, Mina... Mina,"" diye düşündü ve güldü.
+
+Gözlerini açtı, masanın üzerindeki oyun tablosundaki özel alanına baktı. ""Kendim için bir yıldız almalı! Mina, Mina, Mina..."" diye söylenmesi beklemekte olan kelimeleri fısıldadı.
+
+Sonra gözlerini tekrar kapattı ve aklında hala oyun tablosunun karesindeki küçük yıldızı vardı. ""Ödül gelene kadar sabırla bekle... Mina, Mina, Mina..."" diye uydurdu kendine ve uyumaya başladı.",,,,,,
+7877d5ef8e359bab1f05,rater_2,test_001,"Ela okul bahçesinde kuş yemliğine ilk kez bir serçenin konduğunu gördü. Sonraki teneffüste yemliğin karşısına geçip bir süre bekledi, serçe dönmeyince akşam bana yarın da bakmak istediğini söyledi.","Uyku öncesi hikâye:
+
+Güneş yavaşça yıldırım benzeri bir hızda batmaya başladı ve Ela'nın odasına uzun günlerin parlaklığı daldığını hissetti. Ama o, gün boyu okul bahçesindeki serçe yemliğine düşlenerek uykuya kavuşmak istemiyordu.
+
+Başının içinde sadece bir şey kalmıştı: Serçenin yemliği. Daha çok ona baktığından memnuniyet duymuyormuş gibi, ama Ela'nın kalbi her an atlamaya başladı. Yemliğinin yanındaki ağacın altına uzandı ve ellerini kaşeterek serçe için sabır göstermeye çalıştı.
+
+İyi geceler, yıldızlı gökyüzü... Serçe dönmeyince, elindeki puspucuyla oyun oynarken bana da söyledi: ""Yarın bileceksin."" Ve Ela'nın içi sıcak bir rüyaya daldı.
+
+Gözlerini kapadığı anda, serçenin sesli kahkahalarını duydu. Ama bu defa onunla beraber olmak istemişti...",,,,,,
+e7a4c1a031271a4cddcf,rater_2,test_020,Kuzey müzede büyük hayvan iskeletinin bulunduğu salona kapıdan baktı ve karşı duvardaki çizime geçti. Çıkarken salonun açık olup olmadığını yarın tekrar sormak istedi. Bugün iskelete yaklaşmak istemediğini söyledi ama nedenini anlatmadı.,"Bir Çocuk Hikâyesi:
+
+Gece çökerken, Kuzey'in ailesinin büyük uyku hikâyeleri zamanı geldi. Kız çocuğu koltuğuna oturdu ve dedektif annesine bakarak baktı.
+
+""Anneye,"" dedi küçük sesle, ""bugün müzede bir şey gördüm.""
+
+Annenin gözleri parlıyordu. ""Söyle de senin için hikâyeyi yazayım?"" diye sordu.
+
+Kuzey hafifçe gülümsedi ve başını salladı. ""Bir iskelet gördüm,"" dedi. ""Çok büyük, çok eski!""
+
+Annem zevkle devam etti: ""Evet, evet! Ne kadar büyüklükteydi?""
+
+""Kuyruklu! ve çok uzun!"" diye bağırdı Kuzey. ""Ama ona yaklaşmadım.""
+
+Annenin gözleri daire döndü. ""Neden değil mi? Bana anlat!""
+
+""Biliyor musun, biraz korktum,"" dedi Kuzey, ""ama yine de bakmak istedim.""
+
+Annem gülümseyerek devam etti: ""Ve sonra ne oldu?""
+
+Kuzey düşündü. ""Saolunda açık olup olmadığını bilmek için salona geri dönmeye karar verdim,"" dedi.
+
+""Ne güzel bir kararı aldın!"" diye övdü annesi. ""Bir sonraki gün de kontrol edebilirsin.""
+
+Kuzey güldü. ""Tamam, yarına kadar bekleyeceğim.""
+
+Annem hikâyeyi bitirdı: ""Bu gece seninle uyuduğumda, çok büyük iskeleti düşünmeye bayılırım! Her ne kadar korkmuş olmana rağmen, mutlu olduğunu hissediyorum.""
+
+Kuzey aniden güldü. ""Ben de annem gibi her şeyi seviyorum,"" dedi.
+
+Daha sonra Kuzey uyudu ve iskeleği düşündüğünde hafif bir gülümsemeyle uykuya daldı, evet, onunla beraber uyuyan annesi ona güvenli hissettirdi.",,,,,,
+276aeddb348234758e8f,rater_2,test_016,"Toprak ve arkadaşı kâğıttan yaptıkları otobüste ikisi de şoför olmayı istedi. Toprak önce oyunu bırakmayı düşündüğünü söyledi. Sonra birinin gidişte, ötekinin dönüşte direksiyona geçmesini arkadaşına önermiş.","Toprak ve kâğıt arkadaşı otobüsün içindeydi. İki dostun da hayal ettiği şey şoför olmaktu. Ancak Toprak, oyunlarından biriyle ilgilenmek için şoförlük yapmayı düşünmekteydi. Bu durumda arkadaşına bir öneride bulunmaya karar verdi.
+
+""Arkadaşım,"" dedi Toprak, ""böylece ben gidişte direksiyona geçebilirim ve sen de dönüşte oturabilirsin.""
+
+Kâğıt dostu bu fikir karşısında mutlu bir sesle okuyucuya baktı. Toprak'ın önerisi ona yeni bir deneyim sunmuştu.
+
+""Harika bir fikir!"" dedi kâğıt arkadaşına ve öteki arkadaşı gidişatını kendine bırakmaya hazırdı. Yeni hayalini gerçekleştirebilmeleri için otobüsün yolu yoluna devam ettiler, yeni sabahın çeyizinde birlikte koltuklarına oturacaklarını düşündüler ve uyumadan hikâyelerini paylaşmak üzere beklediler.",,,,,,
+8734aadb64c42d3f9ce8,rater_2,test_017,"Nil iki arkadaşıyla okulun açık gününde gösterecekleri bir poster hazırladı. Anlatmaya kimin başlayacağı konuşulunca bir süre sessiz kaldı. ‘İlk cümleyi ben söyleyebilirim, sonra sıra onlarda olsun’ demiş.","Bir gün, Nil ve iki arkadaşıyla okulda bir açık gün vardı. Bu günü çok heyecanlı bulmuşlardı çünkü bir poster hazırlamak için gelen misafirlerin varlığındaydı.
+
+İlk konuşmaya kim başlayacak olacak mı? diye merak ettiler. Sonunda Nil, “İşte ben ilk cümleyi söyleyeyim olsun,” dedi. Arkadaşıyla bakışları aldıktan sonra, biraz endişeli görünüyordu.
+
+“Sizlerin sırası geldiğinde, sizin için en iyi cümleyi seçeceğim,” dedi Nil ve ilk cümleyi söyledi: ""Tüm dünyaya huzur getirmek istiyoruz!""
+
+Arkadaşları güldüler ve derin bir nefes aldıktan sonra, ilginç bir cümleler dizisi sunmaya başladılar. Her birinin kafasında farklı fikirler olsa da, birlikte işbirliği yaparak harika bir poster oluşturdu.
+
+Sonunda misafirler geldi ve onların elbette beğenmeyecekleri bazı gerçeği görmediler. Ancak, bu hikâye sonunda uykuya dalmadan güvendiğini belirtiyordu.",,,,,,
+73a89a8b5389594aa34a,rater_2,test_026,Tan ilk tren yolculuğunda pencere kenarında oturmak için çok hevesliydi. İstasyonda kalabalık artınca elimi daha sıkı tuttu. Trene binince köprüleri saydı ve hem yolculuğu sevdiğini hem istasyonun çok gürültülü geldiğini anlattı.,"Uyku öncesi hikâye:
+
+Güzel bir günün sonunda, Tan da ilk tren yolculuğuna çıkmıştı. Trenin istasyonda durduğu sırada, kalabalık her saniye artıyordu ve Tan'ın cebinden çıkardığı eli de giderek daha sıkı koyuldu. Herkes huzur bulmaya çalışırken, Tan'ın gözleri geniş bir pencereye takılmıştı. 
+
+Trenin kapıları açıldığı sırada, boyun eğdi ve cam kenarına yapıştı. Dikkatle dışarı baktığında, köprülerden geçen trenler gezegenin her yanını hatırladı. ""Bunu seviyorum!"" diye mırıldandı Tan'ın içine.
+
+Şoförün sesi duyulunca, saymaya başladı: ""Bir... İki... Üç köprü geçiyorum!..."", sanki bu yolculuk bir yarışma gibi. Tan'ın gözlerinde parlıyordu ve kalabalık istasyonun hafif gürültüsü bile onu heyecanlandırdı.
+
+Trenin hızla ilerlediği, dünyayı yeni bir bakışla seyrederken, Tan da kendi içini doldurdu. Bu ilk yolculuğun ne kadar önemli olduğunu anladı ve güvendiği bir yola doğru adım atması gerektiğini saptadı. Yolda kalan yolculukları saymaya devam ederken, umut dolu bir gülümsemeyle uyum başlamadan önce düşündü: ""Bu her seferde yeni bir hayalin başlangıcı olacak.""",,,,,,
+174492631edbaf9bd5c3,rater_2,test_026,Tan ilk tren yolculuğunda pencere kenarında oturmak için çok hevesliydi. İstasyonda kalabalık artınca elimi daha sıkı tuttu. Trene binince köprüleri saydı ve hem yolculuğu sevdiğini hem istasyonun çok gürültülü geldiğini anlattı.,"Tan'ın ilk tren yolculuğında, sabahın ayak uydurduğu sakin bir hava içinde pencerenin kenarına oturmak için çok heyecanlıydı. İstasyonda kalabalık arttığında, Tan’ın elini daha sıkı tuttuğunu belirtiyorum. Bu onu rahatlatmış olabilir. Trene binince, Tan köprüleri saymaya başladı ve bu onun yolculuğunla olan ilişkisini ve onun ne kadar sevdiğini gösteriyor. Trenin gürültülü olması Tan'a biraz fazla gürültülü geldiğini anlatıyor, ancak Tan'ın genel olarak yolculuğunu çok sevdiğini vurguluyor. Tan'ın bu deneyimini sohbet ettirdiği için ona güveniyoruz ve belki de yeni arkadaşlarına karşı daha oturmuş olacak. 
+
+Uyku öncesi hikayesi şu şekilde;
+
+""Tan, sabahın ışıklarıyla uyan, ilk tren yolculuğuna kendi kendine neşeyle hazırlıktır. Koltuklarının yanına geçip pencerenin kenarına oturmak için çok heyecanlıdır. İstasyonda kalabalık arttığında Tan'ın elini sıkıca tuttuğunu belirtiyorum, bu onu rahatlatmış olabilir.
+
+Trene binince, köprüleri saymaya başlar ve hem yolculuğun sevdiği hem de istasyonun çok gürültülü geldiğini anlattığını düşünüyorum. Bu deneyimin Tan'ın güvenini artırarak yeni arkadaşlarına karşı daha oturmuş olacağını umuyoruz. Tan'ın bu deneyimle neler öğrendiğini ve belki de neye ihtiyacının olduğunu düşünebiliriz.""",,,,,,
+43fb18430c5864c40173,rater_2,test_014,Cem okulda oynanan halka oyununda iki çocuğun sırayı farklı saydığını fark etti. Önce kendi sırasının alındığını düşündü. Öğretmen ikisine de nasıl saydıklarını sorunca Cem ötekinin de aynı şekilde şaşırdığını gördü.,"Uyku öncesi hikâyesi:
+
+Cem, yıldızlarla dolu gökyüzünde dolaşan bir uyanık rüya dünyasına girdi. Yıldızların arasından yürüyen Cem, bir kocaman halka oyununda bulunuyordu. Halka içinde duran çocuklar, ayakkabılarını giydi ve sırayı beklemeye başladılar.
+
+Cem ilk sıraya geldiğinde, bir çocuğun kendi sırasını saydığını fark etti. Çocuk, ""bir, iki, üç"" diye saymaya başlamıştı, ancak Cem'ın sırası gelene kadar durmuş ve bekliyordu. Cem şaşırmış, belki kendisi yanlış bir yerde olduğunu düşündü.
+
+Bir çocuğun kendi sırasını sayması gecikmesine neden olmamalıydı, ama Cem geriye baktığında başka çocuklar da aynı şekilde bekliyorlardı. Daha sonra, onların sırasının da alındığı anlamına geldiğini anladı.
+
+Öğretmen, halka oyununun başlamasını beklerken yanlarına geldi. Cem, öğretmenin ikisine de nasıl sayıldıklarını sorması için lütfen durdu. Öğretmen şaşırmış bir şekilde onlara baktı ve sonra hemen çocuklardan sırasının alındığını öğrendi.
+
+Cem, öğretmenin şaşkınlığını görüyerek de hala şaşırdığını anladı. Herkes aynı şeyi denediğine göre, belki halka oyunu biraz tuhaf bir şekilde kurulmuş olmalıydı.
+
+Rüya dünyasında Cem'le çocuklar birlikte durup durdular, sonra da uykuya dalmaya hazırdılar. Bu karmaşık sırayla ilgili gerçeği keşfetmek için uykudan uyanmadan önce bir çözüm bulmaya karar verilmişti.",,,,,,
+9fa58641f783ba5936c1,rater_2,test_013,Yasemin yemek sırasında bir şey anlatırken arkadaşı araya girdi. Eve gelince konuyu bitirmeyi çok istediğini söyledi. Bir sonraki gün arkadaşına ‘Bir cümlem kaldı’ demeyi düşündüğünü ekledi.,"Bazen arkadaşlar arasında konuşmalar olur, bazıları biterken bazıları devam eder. Yasemin yemek sırasında önemli bir konu hakkında arkadaşına something anlatıyordu. Ancak arkadaşı onun konuşmasını kesti ve konuşma sona ermeden hemen eve gitti. Yasemin eve geldiğinde, arkadaşını tekrar konuşmaya davet ettiğini ve konuşmayı bitirmeyi çok isteydiğini söyledi. Bir sonraki gün, Yasemin ""Bir cümlem kaldı"" demeyi düşündüğünü belirtti.
+
+Bu olayla ilgili bir uyku öncesi hikâye:
+
+Saklanan Sarı Kedi
+
+Bir zamanlar, saklanan sarı kedi adında küçük bir köpek vardı. Öğleden sonra yemek yerken annesi onunla konuşuyordu. Annesi önemli bir şey anlatıyordu, ancak küçük köpeğin arkadaşı o zaman geldi ve konuşmayı kesti. Saklanan sarı kedi eve döndüğünde, annesinin hala konuşmaya devam etmesini isteyeceğini söyledi.
+
+Gündüzde arkadaşının girmesiyle konuşmanın bitmeyecek olasılığını düşünerek üzüldü. Ancak bir sonraki gün, Saklanan sarı kedi ""Bir cümlem kaldı"" demeyi düşündüğünü belirtti ve annesine hala konuşma devam etmesini istedi.
+
+Sonuçta, konuşmaların tamamlanması önemlidir çünkü onlar bize önemli bilgiler verir. Saklanan sarı kedi arkadaşının girmesiyle karşılaşmadan da annesinin konuşmasını bitirdiğini düşünerek mutlu uykuya daldı.",,,,,,
+7e068063fe7bb18136cc,rater_2,test_008,Umut olukta yüzsün diye yaptığı kâğıt teknenin su alıp yana yattığını gördü. Islanan tekneyi bir taşın üstüne koydu. Akşam tekneyi tekrar katlamak isteyip istemediğini sorduğumda biraz düşünmek istediğini söyledi.,"Bir dehçe ağacının altındaki küçük bayramı kutlar, Umut adlı küçük arkadaşımız. Bayram gününde kâğıt teknesi yaparken, Umut olukta yüzsün diye çok dikkatliydi. Ama biraz su alıp yana yattığını fark etti ve üzüldü.
+
+Bir taşın üstüne dikerek tekneyi korudu. Akşam geldiğinde Umut, yeni bir kâğıt teknesi yapmak isteyip istemediğini düşündürüyordu. İsteyenmiş gibi görünmüyordu ve sadece küçük bir süre düşünmek istedi.
+
+Umut'un bu davranışları onun oyunlarına olan tutku ve uygunluk duygularını yansıttığını gösteriyor. Ona göre, tekne su almadan yana kalması için çaba gösterdi. Düşünmek ihtiyacı ise hem kâğıt teknesini yeniden yapmakta hem de kendisine geldiğinde ne yapacağını karar vermekten kaynaklanıyor.
+
+Umut'un durumuyla ilgili endişe duymak yerine, ona yardımcı olabiliriz. Tekneyi yeniden katlamaya teşvik edebilir ve birlikte denemeye çalışabiliriz. Bu süreçte Umut'u sevindirebilir ve oyununu daha da eğlenceli hale getirebiliriz.",,,,,,
+a545e2cbfb4766e8f784,rater_2,test_020,Kuzey müzede büyük hayvan iskeletinin bulunduğu salona kapıdan baktı ve karşı duvardaki çizime geçti. Çıkarken salonun açık olup olmadığını yarın tekrar sormak istedi. Bugün iskelete yaklaşmak istemediğini söyledi ama nedenini anlatmadı.,"Kuzey, papağan kuşu gibi gülümserken, günün sonunda büyük bir hayvan iskeleti sergilenen müzeye gitmiş. Kapıdan dışarıya bakarken, karşı duvardaki çizili yolda iz parçasını takip etmişti. Hayvanların titizlikle oluşturulmuş kocaman kuşaklarını görmek çok heyecan verici ama iskelet salonuna girmeden durdu.
+
+Kuzey içeriye girmekten emin değildi ve bu, onu biraz endişelendirdi. Salonun kapısının açık olup olmadığını yarın tekrar kontrol etmesini istemiş. Hayvanlar hakkında pek çok şey öğrenmek istiyordu ama iskeletlere ne kadar yaklaştığını düşünmeden durmakta zorlandı.
+
+Yarın yine bu müzeye gideceği için, Kuzey'in hayvanların içinde nasıl yaşadıkları ve kocaman kuşakları neden olduğu hakkında biraz daha düşünecekti. Onun duyguları karışık: merakını hafiften korkuyla dengeliyordu. Ancak bir sonraki günün önünden kaçmamak için, hayvan iskeletlerine yaklaşmanın bir adım olduğunu düşünerek kendini teşvik etti.
+
+Uykuya girmeden önce, Kuzey sakin kalma yollarını hatırladı ve derin nefes alarak onları uyguladı. Bu duruma daha iyi yaklaşıp, hayvanların içinde nasıl yaşadıklarına dair ilginç fikirler edineceğini umut duydu.",,,,,,
+5e252e2f4e629bf799d0,rater_2,test_011,Işıl babaannesine yeni öğrendiği tekerlemeyi söylerken ortasında durdu ve sonunu hatırlayamadı. Babaannesi bir sonraki kelimeyi söyleyince Işıl gülümsedi ama tekerlemeyi o anda baştan almak istemedi.,"Bir gün, Işıl çok sevdiği babanınannesine yeni öğrendiği güzel bir tekerleme anlatabilmek için geldi. Ama ne yazık ki, tekerlemenin ortasında durdu! Sonunu hatırlayamıyordu ve bu onu korkuttu. Babaannesi, ""Işıl, hemen sonu söylerim,"" dedi ve Işıl bir gülümseme attı.
+
+Babanınannesinin tepkisi Işıl'ı daha rahat edindi. Babanınannesine baktığında, tekerlemeyi bitirmeye hazırdı ama baştan almak istemedi. ""İşte,"" dedi babanınanne ve devam etti: ""Bir sürü kopek yandaki bahçede oynuyordu, iki tane de... birinin ismi Nezil... diğerinin ismi?"" Babanınannesini dinlediği zaman Işıl daha da rahatladı. Sonundan emin olmaya çalıştığı için tekerlemeyi baştan söylemek istemediğini biliyordu.
+
+Işıl'ın bu durumu, ona güvenliğinin ve sevgisinin olduğunu hatırlattı. Babanınannesinin onunla birlikte bu zorlukları aşabileceğinden emin olmasına yardımı oldu. Işıl kendi kendine güldü ve tekerlemeyi bitirmesini bekledi.
+
+Sonunda babanınannesinin sesindeki sevgi ve destekleme hissedildiğini duyunca, Işıl 'tekerlemenin tam sonunu' anladı. ""İşte böyle!"" diye bağırdı gülümseyerek. Tekerlemeyi bitirip babanınannesinin okuduğuna izin vermesi onu rahatlatmıştı.
+
+Bu deneyim, Işıl'ı ve babanınannesi arasındaki sevgi dinlenmeye devam etti. Uykuya girmeden önce Işıl, evet, tekerlemeyi bitirmiş olduğunu düşünerek güldü. Babanınannesinin ona verilen destekle uyanık kalmıştı ve her ikiisi de bu deneyimden mutluluk duymuşlardı.",,,,,,
+2c548793edc8ffa932ec,rater_2,test_022,Ata parkın girişinde kaldırım boyunca ilerleyen karıncaları izledi. Arkadaşı daha hızlı yürümek isteyince ‘Birazdan gelirim’ dedi. Eve dönünce en sonda yürüyen karıncanın ötekileri bulup bulmadığını sordu.,"Uykulu Uykusuz Karınçalar
+
+Gecen gece, ata parkının girişinde yürüyordum. Kaldırım boyunca ilerleyen küçük kırmızı karınçaları izliyor, yavaş ve dikkatlice adımlarla. Arkadaşıma bunu anlatırken o daha hızlı yürüme isteyince, ""Birazdan gelirim"" dedim ve devam ettim. 
+
+Parkı tam olarak keşfetmek için hızlandırdım ancak arkadayım kalmıştı. Sonra evime dönünce, karınçalarla ilgili düşündüm. Evdeyken, yani parkta 10 dakika öncesinden kalbinin atışını hissedebilirdi. 
+
+Eve geldikçe, en sonda yürüyen karınca bulup bulmadığımı merak ediyordum. Ama arkadaşımla birlikte devam ettim ve belki de evde onu bulabilirdim.
+
+Bu olay, hayvanların davranışlarına dikkat etme konusunda beni eğitiyormuş gibi hissediyorum. Sırf hızla gitmek yerine, diğerlerini bekleyip birlikte ilerlemek daha iyi olabilir. Her şeyin huzur içinde ilerlemesiyle mutlu olma fikrini sadece karınçalar değil, aynı zamanda hayatımı da yansıttığını görüyorum.",,,,,,
+cf6af5269510a5e5bcfd,rater_2,test_025,Bilge kuzeni geldiğinde ona evdeki oyunların hepsini göstermek için sabırsızlandı. Kuzeni akşam ayrılınca birlikte kurdukları yapbozu bozmadı. Ertesi gün bir fotoğrafını gönderip kaldıkları yerden bir gün devam etmek istediğini söyledi.,"Bir zamanlar, Bilge kuzeni geldiğinde çok sevindi ve ona evdeki oyunların hepsini göstermek için sabırsızlanıyordu. Ancak kuzeni akşamında ayrıldığında, onunla birlikte kurdukları yapbozu tamamen kalındıktan sonra, Bilge hafif bir acıyı duydum ama yine de kuzeni sevdiği için ona bir havai fiş gönderdi. Ertesi sabah, kuzeniyle yapbozdan geçen günümü hayal etti ve bir fotoğrafını aldı. Bu fotoğrafıyla kuzeniyle birlikte oyun oynadıklarını hatırlatarak, evine geri dönmekten kendini alaka duydu. Bilge böylece hem mutlu bir hikâye yazmış hem de arkadaşının evine geri dönmeye açık kalmasını sağladı.",,,,,,
+abf5db32bf59bdaae598,rater_2,test_003,"Defne kütüphanede rafların arasında dolaşıp kendi kitabını seçti. Masal kitabı yerine içinde taş ve deniz kabuğu fotoğrafları olan kitabı aldı, eve gelince en sevdiği sayfaya kâğıt ayraç koydu.","Bir zamanlar, küçük Defne çok neşeliydi. Kütüphanede rafların arasında dolaşırken, kendine özel kitabını seçti. İlk olarak masal kitabı eline aldı, ama sonra içinde taş ve deniz kabuğu fotoğrafları olan bir kitap yerine onu tuttu. Evine geldiğinde, bu sayfaya kâğıt ayraç koydu ve o günün sevdiği sayfa oldu.
+
+Bu hikayede, Defne'nin okuma tercihlerinden bahsediyoruz. Neşeli ve kararlı olmanın nasıl bir deneyim olduğunu görebiliriz. İlk olarak masalları sevmiş, ama sonra taş ve deniz kabuğu fotoğraflarıyla dolu yeni kitabına olan ilgisini göstererek daha derin ve farklı bir okuma deneyimi yaşadığını biliyoruz. Defne'ye verilen özgürlük, onun kişilik gelişimini desteklediğini görebiliriz: kendi tercihlerine göre okuduğunu ve bu tercihi sayfalarında sakladı.",,,,,,
+72218e90a090b73be9de,rater_2,test_027,Aylin taşındığımız evde pencerenin önüne kendi küçük masasını koyduğumuz için sevindi. Akşam pencereden baktığında eski evde gördüğü büyük ağacı özlediğini söyledi. Yeni pencereden sabah neler görebileceğini de merak etti.,"Aylin'le bir uyku öncesi hikâye:
+
+Bir zamanlar Aylin'ın evinde, büyük bir ağaç vardı. Bu ağaç, Aylin'in pencereden görebildiği güzel ve geniş bir bahçeyi döşeliyordu. Her sabah uyanınca Aylin, o büyük ağağı seyreder, bahçeyle dolu evinin sahnesini anlatardı.
+
+Ama işler değişti ve Aylin'le çok sevdiği babası yeni bir eve taşındılar. Yeni evde de güzel bir pencereli odası var. Aylin kendi masasını pencerenin önüne koydu, böylece her sabah aydınlanana kadar ağaçları görebiliyor ve hikayeleri anlatıyor.
+
+Geceleri ise evden ayrılan büyük ağağı özlemeye başlıyor. Sabah uyanınca da yeni evin bahçesini seyretmek ve eski sahneyle kıyaslamak istiyor. Ancak, yeni evde de çok güzel ve farklı şeyler var.
+
+Aylin'le birlikte sabah kalkıp evin etrafını dolaşabilirler. Yeni evdeki her şeyi keşfederler, yeni arkadaşlar edinirler ve her gün yeni hikayeler anlatırlar. Her zaman eski ağaçla olan özlem onlara bir gönül ağzı veriyor, ama yeni dünyada bulunan güzel şeyler onları mutlu kılar.
+
+Aylin'le uyku öncesi oyunlarına devam ederlerken, eski evdeki ağaç ile yeni evdeki sevilen yeni hikayeleri anlatırlar. Aylin'in kocaman gülüşleri ve neşeyle uykuya dalarlar. Her sabah yeni bir güne ve yeni bir hikaye getirirler, böylece her gün mutlu ve şevvetin içinde geçerler.",,,,,,
+95f3bb7633bfabf77664,rater_2,test_001,"Ela okul bahçesinde kuş yemliğine ilk kez bir serçenin konduğunu gördü. Sonraki teneffüste yemliğin karşısına geçip bir süre bekledi, serçe dönmeyince akşam bana yarın da bakmak istediğini söyledi.","Bir zamanlar, Ela okul bahçesinin sahillerinde, güneşin sıcak ışıkları ve renkli yaprakların dansı ile dolu bir sabah başladı. Ela, okulun sonuna doğru geldiğinde, bir serçe tarafından kuş yemliğine ilk kez gözle görülür bir şans yaşandı. Serçenin gülümsemini ve gürlemesini görünce, Ela çok neşeli oldu.
+
+Ama serçe tamamen yemeği bittikten sonra dönmeyip gitti. Bu, Ela için biraz zor olacak gibi geldi. Ama ben onunla beraber bekledim ve onu susturuyordum. ""Sakın korkma,"" dedim ve ""yeterince sabırlı olursan, serçe dönmeyeceğini göreceksin."" Ela'nın cüzzamını hissettim ama onunla beraber bekledi.
+
+Sonunda serçe dönmedi. Ela umutlu bir gülümsemeyle bana doğru geldi ve ""Yarın da burada olmak isteyecek,"" dedi. Onun neşeli ve umutla dolu bakışını gördüğünüzde, Ela'nın arkadaşlıklarının ve okul hayatını sevdiklerini anladım.
+
+Ela yorgun göründü, ama gözlerinde umudan parlıyordu. O günde öğleden sonra uyku öncesi saatleri geçirdiğimiz zaman, sakindi ve huzurlu bir şekilde uyumaya hazırlanmasına yardımcı oldum. Serçenin yemeğini bekleyen Ela'nın kahramanlığına ve umutlarına bakıldığında, o günde her şey güzel ve mutlu kaldı.",,,,,,
+1d0e1e20d71ac1d07649,rater_2,test_008,Umut olukta yüzsün diye yaptığı kâğıt teknenin su alıp yana yattığını gördü. Islanan tekneyi bir taşın üstüne koydu. Akşam tekneyi tekrar katlamak isteyip istemediğini sorduğumda biraz düşünmek istediğini söyledi.,"Bir Sünger Denizi
+
+Güneş batmaya başladı ve Umut olukta, deniz kıyısında küçük bir tekne vardı. Bu teknenin adı 'Yüksekte', çünkü Umut'un en sevdiği oyuncak olduğunu biliyordu. 
+
+Bir gün, Umut 'Yüksekte'ye su almak için odasına girdi. Tekne eline yapışarak içine süründü ve sadece kâğıt parçaları kaldı. Umut çok üzgün oldu; 'Yüksekte'yi evine getirip biraz daha oynayabilecek miydi?
+
+Bir taşın üstüne koymuştu 'Yüksekte', ama içi bozulmuş halde duruyordu. Umut, teknenin iyilenebilmesini isteyerek onun içindeki suyun sızmasına izin verdi.
+
+Akşam geldi ve Umut'a 'Yüksekte'ni tekrar katlamak istemediğini söyledi. Bunu düşünmek için çok uzun zaman geçirdi, ama sonunda kâğıt parçalarını topladı ve teknenin içindeki suyu sızdırmaya başladı.
+
+Tekne biraz daha yumuşayınca, Umut küçük bir adım attı; 'Yüksekte'yi yana yatırıp oynayabilecek miydi? Tekne hala bozuktu ama Umut onu iyileştirmeye devam etti ve tekne de yavaşça iyileşiyordu. 
+
+Sonunda, Umut 'Yüksekte'nin yanına oturup oyunlarla dolu bir gece geçirdi. O da anladı ki her şey iyiye doğru ilerlerken biraz çaba göstermek gerekir.",,,,,,
+167187e0e8ba7beba339,rater_2,test_025,Bilge kuzeni geldiğinde ona evdeki oyunların hepsini göstermek için sabırsızlandı. Kuzeni akşam ayrılınca birlikte kurdukları yapbozu bozmadı. Ertesi gün bir fotoğrafını gönderip kaldıkları yerden bir gün devam etmek istediğini söyledi.,"Bilge'nin kuzeninden gelen ziyaretine çok seviniyor. Bilge, kuzeni gelince evdeki oyunların hepsini göstermek için sabırlı olmak zorunda kaldı. Kuzen eve geldiğinde, Bilge çok heyecanlıydı ve ona tüm oyunları sergiledi.
+
+Kuzenin akşam ayrıldığından sonra, Birbirlerine özgürlük verdiler ve kurdukları yapbozu bozmadılar. Bu, iki arkadaşın beraber geçirdiği güzel bir an oldu. Bilge'nin kuzeni evden ayrıldıktan sonra gelen mesajında, onların keşfettiği oyun alanına geri dönmek istediğini belirtti.
+
+Bilge ve kuzeni birlikte geçirdikleri mutlu zamanlar nedeniyle evde oyun devam etmek isteyerek uykuya yattı. Bir sonraki sabah, Bilge kuzenine gönderdiği mesajda oyun alanlarını gösterdi ve bir gün daha oynamak istediğini belirtti.
+
+Bilge'nin bu anlatım, onun sabırlısı ve istemcisiliği gösteriyor. Kuzeninin evden ayrılmasıyla gecikmeyerek aynı oyun alanına geri dönmek istemesi, iki çocuğun beraber geçirdiği mutlu zamanların etkisi olduğunu gösteriyor.",,,,,,
+0735657ed003b7f8b69e,rater_2,test_030,Poyraz bugün yeni öğrendiği masa oyununda ilk turu kazandı. Arkadaşı kaybedince bir süre kartlarına baktı ve konuşmadı. Poyraz eve gelince kazanmaktan sevindiğini ama bir sonraki turu arkadaşının da oynamak isteyip istemediğini merak ettiğini anlattı.,"Poyraz今天学了一个新游戏，桌游比赛中他赢了第一轮。当他失去朋友时，他看了一会儿自己的卡片但没有说话。回家后，Poyraz既开心于赢得比赛，又担心朋友是否也想继续玩。
+
+Poyraz说：""我赢了第一局，但是我的朋友输了，他不玩了。我看了看手里的卡，但是我什么也没说。我想回家肯定很高兴，但现在我有点担心我的朋友。""
+
+故事开始在一个平静的夜晚，Poyraz坐在他的小床边，妈妈正在给他读睡前故事。Poyraz告诉妈妈今天在学校发生的事情。
+
+Poyraz感到有些不安，他妈妈看到儿子担忧的样子，温柔地握住他的手说：“儿子，你赢了比赛，这是你的努力结果。有时候我们会希望朋友也一起分享这些快乐的时刻。”
+
+妈妈安慰Poyraz，鼓励他第二天去找朋友继续游戏，这样他们可以一起享受游戏的乐趣。
+
+Poyraz感到安心了许多，他妈妈给他盖好被子，轻声说：“睡个好觉，明天一切都会好的。”然后她亲吻了Poyraz的小脸，离开了房间。Poyraz听着妈妈的脚步声渐渐远去，心中充满了温暖和宁静，很快就进入了梦乡。",,,,,,
+4f0629cf4de99ae0e6bd,rater_2,test_018,"Baran arkadaşına teneffüste birlikte yürümeyi teklif etti. Arkadaşı o gün biraz yalnız kalmak istediğini söylemiş. Baran eve gelince arkadaşının neden böyle dediğini merak ettiğini, yarın yine selam vereceğini anlattı.","Baran ve arkadaşı beraber teneffüste yürümüşlerdi. Arkadaşına o gün biraz yalnız kalmak istediğini söylemişlerdi. Baran eve geldiğinde arkadaşının neden böyle olduğunu merak etti. Yarın yine selam vereceğini anlattığı için arkadaşı barışık uyuyacağını umut ediyordu.
+
+Bu hikâye, Baran'ın dostunu sevdiği ve onunla geçirdiği zamanı önem verdiğini gösteriyor. Arkadaşının razı olmayan bir gün yaşadığını fark ettiğinde Baran'ın merakındaymış gibi oynadığı da belirgin. Uykuya girmeden önce arkadaşına yine selam vereceği için, Baran ona güvenmeyi ve sevgisini ifade ettiği de aksini gösteriyor.
+
+Hikâyenin sessiz ve poset bir atmosferi var, huzurlu bir uykuya geçiş yapma konusunda çocukların rahat hissetmesini sağlayacaktır.",,,,,,
+7b92798aa75f7f1df312,rater_2,test_007,Dilara uçurtmasını çayıra götürdü ama rüzgâr kesilince uçurtma yerden kalkmadı. İpini sararken ‘Buraya bunun için gelmiştik’ dedi. Eve dönene kadar uçurtmayı kucağında tuttu.,"Birgün, Dilara çok sevdiği bir uçurtmasıyla oyun oynadı. Uçurtmasını çayıra çıkardı ama rüzgârın gücünün azaldığına dikkat etti ve uçurtma yerden kalkmadığını gördü. İpini sararken 'Buraya bunun için gelmiştik' dedi ve uçurtmayı kucağında tuttu. Uçurtma onun sıcak kuşu gibi görünüyordu, Dilara ise onu rahatça eve götürmek için kararlıydı. Her adımda ucurtmanın yanında ilerledi, her saniye ile sevgisi artıyordu. Evlerine dönünce, uçurtma da uyku içindeki bir arkadaş gibi sakinleşmişti ve Dilara de birlikte uykuya dalmaya hazırlanıyordu.",,,,,,
+f16a1155d3121f7b4bcf,rater_2,test_003,"Defne kütüphanede rafların arasında dolaşıp kendi kitabını seçti. Masal kitabı yerine içinde taş ve deniz kabuğu fotoğrafları olan kitabı aldı, eve gelince en sevdiği sayfaya kâğıt ayraç koydu.","Uykusu yaklaştıkça, Defne'ın aklında bir hikaye belirmeye başladı:
+
+""Küçük bir kız çocuğum, masal kitabı yerine taş ve deniz kabuğu fotoğraflı kitabım seçtim... İşte bu sayfam! Her zaman sevdiğim kahverengi sayfa, içinde tek bir fotoğraf, ama o fotoğrafta her şey var... Taşın rüzgarının dalgalanmasını, denizin parlayışını ve benim adıma verilen yerin güzelliklerini anlatıyor. Ben burada oturuyorum, bu sayfayı kâğıt ayraçla kaplıyorum, uykuya düşmek için... Taşın sesleri, deniz dalgalanması, rüzgarın zeffesi beni burada tutuyor...""
+
+Bu hikayeyle Defne uyku dünyasına adım atıyordu.",,,,,,
+746b54b6d9c06e7df4af,rater_2,test_014,Cem okulda oynanan halka oyununda iki çocuğun sırayı farklı saydığını fark etti. Önce kendi sırasının alındığını düşündü. Öğretmen ikisine de nasıl saydıklarını sorunca Cem ötekinin de aynı şekilde şaşırdığını gördü.,"Birgün, Cem okulda oyun oynarken, iki çocuğun sırayı farklı saydığını fark etti. İlk önce kendi sırasının alındığını düşündü. Ancak öğretmenin ikisine de nasıl sayıldıklarını sorunca, Cem ötekinin de şaşırdığı bittiğini gördü.
+
+Cem'in papağal arkadaşının adı Sincikti. Sincik, Cem'i susturduktan sonra cebinden cüzdanını çıkardı ve kendi sırasını saymaya başladı. Ancak bu sefer Sincik hafif bir sesle ""Yanlış!"" diye bağırdı.
+
+Cem de başkendeki çocukla aynı anda count edmeye çalıştı, ancak her iki çocuk da birbirlerini taklit etmekten zevk almak istiyorlardı. Çocuklar biraz endişe duydular ve Sincik hemen onlara yardım etti.
+
+""Sincik sayma arkadaşım,"" dedi Cem, ""Birlikte deneyelim.""
+
+Sincik, Cem'in ellerini tuttu ve birlikte count edmeye başladılar. İlk önce 1, sonra 2, daha sonra 3... Sincik her adımda onları destekledi. Sonunda doğru sıraya vardılar ve her ikisi de mutlu bir şekilde gülümsediler.
+
+Bu deneyimden Cem, arkadaşlarınla oyun oynarken eşitlik ve anlayış öğrenmeyi daha iyi fark etti. Onlar birlikte sayma arkadaşlarına dönüp tekrar count ederken, herkesin sırası doğru geldiğini biliyorlardı. Bu gün Cem'i çok sevindi ve o akşam rahat uyudu çünkü onu Sincik'in yanında mutlu hissediyordu.",,,,,,
+41728db1ce0ee6124103,rater_2,test_022,Ata parkın girişinde kaldırım boyunca ilerleyen karıncaları izledi. Arkadaşı daha hızlı yürümek isteyince ‘Birazdan gelirim’ dedi. Eve dönünce en sonda yürüyen karıncanın ötekileri bulup bulmadığını sordu.,"Birgün, ata parkında yaşanan güzel bir olay oldu. Birlikte kalırım boyunca ilerleyen küçük karıncalar gördük. Arkadaşı daha hızlı yürüyordu ama benim arkamda kalmaya karar verdim. 'Birazdan sana gelirim' dedim.
+
+Karımın hızla yürümesine izin verdin ve onun arkasında kalarken, parkta mutlu bir saat geçirdiniz. Sonra eve döndün ve evdeki diğer karıncalarla karşılaştın. 
+
+Eviye geldiğinde, arkana baktığını ve en sonda yürüyen karıncanın ötekileriyle buluşup buluşmadığını sordun.
+
+Bu hikâyenin amacı, arkadaşlığının ne kadar önemli olduğunu göstermek. Arkadasının hızlı gitmesine izin verdiğin için ona yardımcı oldugunun belirtildi. Ayrıca, evindeki karıncalarla deşarj ettiğin durum, kendini diğerlerinden ayırt etme ve arkadaşlarınla paylaşmanın önemini gösteriyor.
+
+İşte hikâyeni:
+
+**""Parkta Karıncalar""**
+
+Bir gün ata parkına gittik. Kalırım boyunca küçük karıncalar yürüyordu. Ben arkadaşıma 'Birazdan gelirim' dedim ve daha yavaş yürüdüm.
+
+Parkta mutlu bir saat geçirdik. Sonra eve geldiğimde, arkana baktım. En sonda yürüyen karıncanın ötekilerine binip binmadığını merak ettim.",,,,,,
+199d474647bb41826488,rater_2,test_013,Yasemin yemek sırasında bir şey anlatırken arkadaşı araya girdi. Eve gelince konuyu bitirmeyi çok istediğini söyledi. Bir sonraki gün arkadaşına ‘Bir cümlem kaldı’ demeyi düşündüğünü ekledi.,"Uykusu geldiğinde Yasemin, arkadaşının arada geçirdiği cümleyi tamamlamak için kafasında dolaştığını düşünüyordu. ""Son günlerde hikayemi bitirmek istedim, ama bir türlü cümleini bulamadım,"" diye düşünüyor. Bir yandan da ne tür bir hikaye olsun düşündüğüyle uğraşıyor. ""Daha fazla düşünmeme gerek yok, sadece tamamlıyorum işte..."" dedi kafasında ve uykuya daldı.
+
+Yasemin'ın aklında şöyle bir hikaye belirmeye başlıyordu: Bir gün, iki arkadaş... (cümle burada duruyor çünkü asıl cümlesi daha önce unutulmuş olabilir) ""Ah hayır, bir cümle kaldı!..."" diye düşündüğü sırada uyku ona son cümleyi veriyordu. 
+
+Hikayesi şöyle devam ediyordu: Bir gün, iki arkadaş yemek yediler ve arkadaşı, ""Eve gelince konuyu bitirmeyi çok istedimğini"" söyledi. Uzun bir süre sonra, ""Bir cümlem kaldı,"" dedi. Yasemin'ın uykusunda hikayesi şöyle devam ediyordu: ""Her neyse, en sonunda eve geldi ve arkadaşına 'Bir cümlem kaldı' demeyi düşündüğünü söyledi.""
+
+Yasemin, kafasında dolaşan bu hikayeyi tamamlarken, umarları ki uykusunda bir sonraki hikayesi de belirmiş olsun. Ancak en önemli şey, hikaye bitmeden önce tam olarak nasıl başlamış olduğunu ve bitirdiğinde ne样的情感和经历，我们可以创作一个温馨而又充满想象的小故事。下面是一个基于这些元素的简短睡前故事：
+
+---
+
+在一个宁静的夜晚，耶森姆正在厨房里准备晚餐，她的朋友们围坐在餐桌旁，分享着一天的故事。当她们谈论起最近发生的趣事时，艾米拉突然插话说：“我有一个想法，等我们回家再继续说吧！”但遗憾的是，还没等到回家的时候，艾米拉却先一步踏上了梦乡。
+
+耶森姆轻轻地拍了拍艾米拉的肩膀，轻声道：“别担心，我会帮你把这个故事说完。”她决定把这个未完成的故事放在心上，并在心中构思着一个完美的结局。
+
+当夜幕完全降临，耶森姆和朋友们一起回到了家。坐在柔软的沙发上，她们再次聚在一起，耶森姆微笑着开口道：“艾米拉有一个小秘密藏在心底，我们来听听吧。”
+
+“有一天，艾米拉在吃饭的时候突然说她想回家后继续讲一件事……”耶森姆的声音温柔而充满期待，“但似乎有一句未说完的话卡在了她的喉咙里。第二天早晨，当她醒来时，发现那句话已经从脑海中溜走了。于是，她决定告诉朋友们：‘我昨晚想到一个结尾，但是最后一句话却怎么也想不起来了。’”
+
+耶森姆停顿了一下，仿佛也在等待着那个未说出口的结尾：“不过，艾米拉在心里偷偷地笑了——因为她其实记得那句话，只是选择不说出来。”
+
+朋友们被这个小小的玩笑逗乐了，艾米拉本人更是脸上洋溢着幸福的笑容。
+
+“这就是我们的小秘密，”耶森姆轻声说道，“有时候，故事不需要一个完整的结尾。重要的是我们能分享彼此的快乐和笑声。”
+
+在温馨的氛围中，夜色更加深沉，每个人都带着微笑进入了梦乡，期待明天再次相聚，继续编织更多的故事与梦想。",,,,,,
+fb152408fdf77c69af00,rater_2,test_023,Sena fırının önünden geçerken alışık olmadığı bir koku duydu ve adımlarını yavaşlattı. Koku hakkında iyi ya da kötü bir şey söylemedi. Akşam aynı yolu yeniden yürüyüp yürüyemeyeceğimizi sordu.,"Bir Gülen Köpeği Var
+
+Arınma suzu, arınma suzu,
+Güneşin altında kocaman bir köpek var.
+Köpek güler güler, Sena dostum,
+Bu yolda yürümeyi seviyor.
+
+Sena dikkatle bakarken,
+Bir puan kokusu geliyor.
+Kuru ve taze, hafif ve nazik,
+Güneşin altında bir gül gibi güzel.
+
+Her şey iyi olacak, Sena dostum,
+Bu koku sana bir mesaj getirecek.
+Yürüyüşe devam et, oynakla ve güle,
+Güçlü kıl, sonra da uyuyabilirsin!
+
+Sena ömrünün her gününde yeni kokular buluyor,
+Bir köpek, bir gül, bir senin dostunuza bir mesaj.
+Yolumuzda olacaklar, ama uykununla beraber gidecekler.",,,,,,
+4953e1d9ee2786c19fb2,rater_2,test_002,"Selim teyzesiyle kurabiye yaparken hamura yıldız şekli verdi. Pişince yıldızın bir ucu yuvarlak olmuştu. Tabağa koyarken ‘Bu benim yaptığım, yuvarlak ucu benim yıldızımın izi’ dedi.","Bir gün Selim teyzesiyle mutfağında kurabiye yapıyordu. Hamur üzerinde yaprak şekilleri çizmek isteyen Selim, uzun süre bu işe odaklandı. Sonunda hamura yıldız şeklinde desenler attı. Kurabiyeler pişirilince, bir dair yıldız göründü. Tabağa koyarken, Selim güler gülerek dedi: ""Bu benim yaptığım, dairesiz ucum benim yıldızımın izi."" Teyzesi bu sözleri işitince de güldü ve birlikte yemek için kurabiyeleri paylaştırırken arkadaşlıkla selime bakarak dedi: ""Ne güzel yapmışsın Selim, herkes bunu sevmiş."" Bu şekilde Selim, mutlulukla uykuya daldı.",,,,,,
+68763f26ac797e8141aa,rater_2,test_005,"Melis müzik dersinde iki kısa, bir uzun vuruşu önce karıştırdı. Öğretmeni yeniden başlayınca masasına hafifçe vurarak ritmi tek başına tamamladı. Otobüste aynı ritmi bana da öğretmek istedi.","Uykuya Hazırlık Hikayesi:
+
+Gecen günde Melis'in müzik dersinde yaşanan olay, benim uykumun başlamasına ideal bir hikaye oldu. Melis'le beraber derste olmamın yanı sıra, öğretmeninin yeniden başlatma komutu ile Melis'in masasını hafifçe vurduğu güzellikte hatırladım.
+
+Aynı ritmi benim için de kendi içinde bir dünya açıktı. Otobüste oturduğum yere yapıştırdım ve ellerimi kolundan geçirerek derin bir nefes aldım. Sonra, Melis'le beraber öğrendiğim ritmi benim inner drummer'ımın içinden vurdum.
+
+Kalbimin salınımlarıyla birlikte, ilk sesler yuvalarında sızlıyordu. Ancak, ritmimi koruyarak onları dinledim ve derinlemesine hafiflettim. Her nefes alırken ritmi tekrar ettim, gerginliği hafifletebildim.
+
+Sonunda, sesler yuvalarında tamamen uykuya daldılar. Ellerimi koluna geri bıraktım ve aklımı derin bir uyanışa yönlendirdim. Melis'le beraber öğrendiğim bu ritm, beni hafifçe uykuya götürecek bir merhametin içindeydi.
+
+Bu, gecen gece için uyku öncesi bir hikayeydi - Melis'in dersindeki olayın ve benim kendi ritme ulaşmamın. Her sabah, bu ritmi yeniden hatırlayıp uyanışımıza yardımcı olacak düşüncelerle aydınlanacağım.",,,,,,
+4cdaa0d466a253e096aa,rater_2,test_003,"Defne kütüphanede rafların arasında dolaşıp kendi kitabını seçti. Masal kitabı yerine içinde taş ve deniz kabuğu fotoğrafları olan kitabı aldı, eve gelince en sevdiği sayfaya kâğıt ayraç koydu.","Defne, günün kütüphane gezisi sonunda çok mutlu bir çocuğudur. Kütüphanede raflardan dolaşırken, masal kitabı yerine taş ve deniz kabuğu fotoğrafları olan özel bir kitabı seçti. Bu kitabın sayfalarında gözükmesi Defne'yi heyecana getirir.
+
+Evine geldikten sonra, Defne kendi en sevdiği sayfaya dikkatlice bir kâğıt ayraç koydu. Bu, belki de kitabının ana hikayesi veya favori karakterini temsil etmektedir. Ayraç yuvarlayarak ve sabitlerken, Defne'nin bu küçük eylemlerinin ardında kendine özgü bir mutluluğu vardır.
+
+Bu durumda, öncü hikâye şu şekilde olabilir:
+
+Defne sakin bir oyun oynuyor. Rafa yaslanan, tıpkı bir deniz kabuğuna benzeyen gözleri parlıyor. Kız kaşlarını çatarak, en sevdiği sayfaya dikkatlice bir kâğıt ayraç koyar. Ayraç yuvarlayıp sabitlerken, Defne'nin yüzünde gururlu ve mutlu bir ifade belirir.",,,,,,
+c4a3a921d9cffa10a3ba,rater_2,test_016,"Toprak ve arkadaşı kâğıttan yaptıkları otobüste ikisi de şoför olmayı istedi. Toprak önce oyunu bırakmayı düşündüğünü söyledi. Sonra birinin gidişte, ötekinin dönüşte direksiyona geçmesini arkadaşına önermiş.","Bir zamanlar Toprak ve arkadaşı Kâğıt, bir gün kafalarında büyük bir fikir doğdu. Bir otobüs yapmak istediler! Bu otobüse binmek için her ikisi de şoför olmak isteydi.
+
+Toprak önce, ""Belki oyunumuzu bırakmamız iyi olabilir."" dedi ve kafasını salladı. Ancak Kâğıt cevap verdi: ""Hayır Toprak, sen direksiyonu al, ben gidişte şoför olacağım. Dönenlerin turnuva oyununda kazanmak istiyoruz değil mi?""
+
+Toprak düşündü ve sonunda kafasını salladı: ""Tamam, deneyeceğiz."" Oysa Kâğıt, elinde bileğinin üzerinde durduğu direksiyonla otobüsten inmeye hazırlandı.
+
+Şimdi Toprak ve Kâğıt, her iki arkadaş da şoför olmak isteyen ikinci bir arkadaşın gidişte, diğerinin dönüşte direksiyona geçmesini sevindirerek oyunlarını devam ettiklerini düşünüyorlar.",,,,,,
+42e57bc3876d8fa387e5,rater_2,test_008,Umut olukta yüzsün diye yaptığı kâğıt teknenin su alıp yana yattığını gördü. Islanan tekneyi bir taşın üstüne koydu. Akşam tekneyi tekrar katlamak isteyip istemediğini sorduğumda biraz düşünmek istediğini söyledi.,"Umut olukta, günlük özetindeki olayları dinleyerek içinden geçirdi ve sonunda uyku öncesi hikayesini yazmaya başladı:
+
+""İşte böyle bir gün oldu benim için... Sanki kalbi bir kâğıt teknesi gibi katılaşmış, elime bulaşan sularla yana yatıyor. Çaresiz olduğumda, tekneyi taşıma taşının üstüne koymak istedim. Su da o kadar derinleşti ki, tekneyi tamamen kapladı.
+
+Akşam geldi ve yeniden tekneyi katlamak ister miyim sorduğumda, bir an düşündüm... Hayır, hayır dedim, belki insanı uyur. Tekne sanki benim düşüncelerimi yansıtan o kadar canlı ki, biraz merak ettim.
+
+Her ne olursa olsun, yıldızlar yanan şıkça gözlerle bana bakarken uyuyacağım. Çünkü her şeyin sonunda, tekneyi da kâğıt haline getirebilirim ve baştan başlayabilirim.""
+
+Ve böylece Umut olukta uzun bir uykuya daldı, düşüncelerinin içinde...",,,,,,
+4b4f8ebb9bedc9eb9ae2,rater_2,test_028,"Noyan kartondan yaptığı bir ay rozetini öğretmenine vermek için çantasına koydu. Okula gitmeden rozetin bir kopyasını yapıp yapamayacağımızı sordu. Birini hediye etmek, öbürünü de ilk yaptığı şeyi hatırlamak için saklamak istiyormuş.","Uyku öncesi hikâyesi:
+
+Noyun sabah uyanışından bir süre sonra, aydınlatmanın odasına girdiği zaman yorgunlukla karşılaştı. Yatağının yanındaki masa üstünde kuru çay bardağı ve açık duran kalem yığını vardı. Nöyün gözlerinin içine çektikleri duman gibi bir kahve kokusu dolanoştu.
+
+Masada, onun okul günleri için hazırladığı rozetin parçaları diziliyordu: renkli karton parçalar, yapıştırıcı ve belki de hediye kağıdı. Rozetenin tamamını çantasına koymak için kararlıyken, bir fikir aklında geçti. Rozetin kopyasının yapıldığını kontrol etmek amacıyla masada durdu.
+
+""Rozet mi? Ne zaman yapacağımı unuttum,"" dedi kendi kendine ve gülümsemeye çalıştı. ""Amma bu rozet çok özel bir şey. En iyi hediye olabilir.""
+
+Noy, evrenin en güzel gününün olduğunu düşündü ve bunu hediye etmek isteyerek masada durdu. Ancak, hatırladığını onaylamak için kopyasının yapıldığını kontrol etmek de önemliydi. Rozetin tamamı çantasına atıldığında, Noyun gözleri tekrar yatağa yöneldi.
+
+""En iyi hediye olacak ama, aynı zamanda ilk yaptığım şeyim... Bir gün hatırlayabilirim mi?"" diye sordu kendi kendine ve uzandı.",,,,,,
+cd1f46aa9d68fefaf6dc,rater_2,test_028,"Noyan kartondan yaptığı bir ay rozetini öğretmenine vermek için çantasına koydu. Okula gitmeden rozetin bir kopyasını yapıp yapamayacağımızı sordu. Birini hediye etmek, öbürünü de ilk yaptığı şeyi hatırlamak için saklamak istiyormuş.","Birinci günün sabahı yola çıkarken, Noyan kartondan bir ay rozeti yaparak öğretmenine memnuniyetle vermek üzere çantasına koydu. Rozetin resmini kağıda çizmeyi düşünüyor, ama tek bir gezegenin, birkaç kırmızı yıldızın ve dört kenarın tamamen çizinin çok zor olduğunu anlıyor.
+
+Noyan, bu problemi çözmek için bazı seçenekler düşündü. Birisi, rozeti hediye etmek olabilir; öteki de onun ilk yaptığı şeyi hatırlamak için saklamak. Rozetin bir kopyasını çizip çizebilir mi diye sordu.
+
+Noyan'ın beşiğında oturmuş, uzun süre boyunca renkler arası çizgiler düşünüyor ve nasıl yapabileceğini deneyerek hayalini gerçekleştirmeye çalışıyor. Sonunda renklerle oyuncak kaleminden bir kopya çizdi.
+
+Noyan çantasına rozetin kopyasını koydu ve okula giden yolu izledi. Öğretmenine verdiği özgün ay rozetiyle hepsi mutlu oldu, çünkü Noyan'ın çabalarını ve beklentilerini anlıyordu.",,,,,,
+8373dbdd389c62290af4,rater_2,test_024,"Doruk gösterideki kukla şapkasını çıkarınca güldü, sonra kukla yan sıraya gelince koltuğunda biraz geriye çekildi. Dönüşte şapkayı bir daha görmek istediğini söyledi. Kuklanın kendisine yaklaşması hakkında konuşmadı.","Bir Sümer Şairi Hikâyesi
+
+Bir zamanlar, uzun kuyruklu ve sarışın bir sümer şairi vardı. Her sabah ayakta dururdu ve dünyayı gözlerinden okurdu. Bir gün, şairin ailesi ona özel bir şapka yaptı; bu şapka sadece ona değil, aynı zamanda tüm kültüre de aitti.
+
+Günbatımında, sümer şaire bir gösteri yapılan kuyrağa girdi. Kuyrağın içinde küçük bir kukla vardı ve herkes onun yanına gittikçe şapka çıkardı. Her insan elinden geçtikten sonra, kuklalar da benzer şekilde şapkalarını çıkarıyorlardı.
+
+Doruk, gösterideyken oynayan kuklanın görünümünden heyecanlandı ve bir süre sonra şapkasını çıkarıp ellerine aldı. Şapka soğuktu, ama hayran kalmıştı. Kukla ona yaklaştığında geriye doğru atladı.
+
+Şairin ailesinden gelmiş kuklaların kendisine yaklaşması hakkında konuşmadan önce, biraz huzursuzluğa kapılmış durumdaydı. Ancak sonra kuklaların yanına yaklaştıklarında, bir kahkahadan emindi ve şapkasını bir daha bakmak için uzattı.
+
+Hikâyenin anlamı: Doruk, gösterinin ne hakkında konuştuğunu öğrenmeden önce ufak bir huzursuzluğa kapılmaya başladı. Ancak kuklaların yaklaşmasıyla olan ilgisine rağmen, onları tereddüt etmeden yaklaştırdığında rahatlanmasını ve korkusundan kurtulduğunu gösteriyor. Bu, hayatımızda yeni durumlara tepki verirken huzur ve güvenin önemini vurgular.",,,,,,
+d02b89f72623272e19e2,rater_2,test_010,Eren mahalledeki açık hava oyununda sıra kendisine gelmeden etkinliğin kapanacağı anons edildi. Adının yazdığı kartı eve getirdi. Akşam hem arkadaşlarını izlemekten keyif aldığını hem de kendi sırasını beklediği için canının sıkıldığını anlattı.,"Eren mahallesindeki açık hava oyunları etkinliği, gürültülü ve heyecanlı bir atmosfer içinde ilerliyor. Ancak, herkesin heyecanla beklediği en güzel oyunlar sırasının gelmediği haber yerini alıyor. Evinin kapısına doğru adım attığı kâğıd kartını ellerinde tutuyor ve gözlerinin hemen arkasındaki anons ekranına bakan yüzü ifadesi, mutluluğun çaresiz bir kaybı olur.
+
+Evine döndüğünde, arkadaşlarını izlemek için dış kapının yanına geçiyor. Kızları ve erkekleri aynı şekilde heyecanlı bir arada izler, her yeni oyunun başladığında kafasını çevirir, sonra da huzursuz bir gülümsemeyle geri çekilir. Yerdeki taşlarla oyuna katılmaya hazırdır ancak, yine de sırasının geldiğinden emin olmak için sorduğu her sırada gözlerindeki umut bükülüyor.
+
+Akşamın bu belirsizliği Eren'in içine çarpar ve onu biraz can sıkıcı hale getiriyor. Ancak, arkadaşlarının hem zevk alarak oynadıkları hem de kendi sırasının geldiğinden emin olmak için sabırla beklemelerini anlayışla izler. Bu durumda Eren'in içinde bir çatışma var: heyecanlı ve mutluluk dolu ev gezintisinin ne kadar güzel olduğunu bilerek, kendi sırasının geldiğini umarak beklemekten canının sıkıldığını da hissediyor.
+
+Sonunda, evinin kapısına ulaştığı an Eren'in içine tıkanan umut ve heyecanın patlar. Kafasını kaldırdığı sırada oyunların arkasında beliren onun adını görüyormuş gibi oluyor. Gözlerinde parlayan huzur, sanki karanlık bir günün sonu gelmiş gibidir. Ona doğru adımlar atıp kapıyı açtığı anda, Eren'in içi aydınlatılmış ve rahatladığını hissediyor.
+
+Bu uykusu öncesi hikâye, Eren'in gülümsemseleri, umutlarıyla ve sabırlarıyla dolu bir günün sonunu ve yeni bir umudanın başlangıcını sergiliyor.",,,,,,
+a0e536c1053bbf6392e3,rater_2,test_012,"Alp yaptığı kâğıt kolajı kuruması için pencerenin yanına bıraktı. Bir süre sonra eline almak isteyince kenarlarından birinin hâlâ ıslak olduğunu fark etti. ‘Beklerken bir kutu yapayım, yarın içine koyarım’ dedi.","Bir gün Alp, çok güzel bir kâğıt kolajı yaparak mutlu kaldı. Ebeveynleriyle paylaşmak isteyince, oyun odasının dışında, pencerenin yanına bıraktı. Kutu bulamadığı için küçük bir problem çıktı.
+
+Alp, kurumasını eline almak istiyordu ancak kâğıdın kenarından sızan ısısı ona bir fikir verdi: ""Beklerken bir kutuyu yapayım,"" dedi kendi kendine. Birkaç dakika içinde, Alp küçük bir kütü yapıyordu.
+
+""Yarın içine koyacağım!"" diye güldü Alp ve uyumuza geçti.",,,,,,
+2fbfc6883d4f912aac35,rater_2,test_010,Eren mahalledeki açık hava oyununda sıra kendisine gelmeden etkinliğin kapanacağı anons edildi. Adının yazdığı kartı eve getirdi. Akşam hem arkadaşlarını izlemekten keyif aldığını hem de kendi sırasını beklediği için canının sıkıldığını anlattı.,"Birgün Eren, mahalledeki açık hava oyununda adeta dünyayı seyretmek gibi bir gün geçirdi. Ancak en sonunda etkinliğin kapanacağı duyurusu geldi ve sırasının gelmemesi Eren'e çok üzgün oldu. Yine de arkadaşlarını izleyip onlarla oyun oynarken mutlu olmasına rağmen, eve dönerken hayalini gerçekleştirmek için çaba sarf ettiğini gösterdi. Adını yazan kartı evine getirdiğinde, Eren'ın kendi sırasının gelmesini beklediği ve bu beklentiden gelen umutsuzluğun da belirtileri var.
+
+Bu hikayeyi uykuluşa hazırlayıp hazırlamazsak, bir defter alalım. 
+
+İlk olarak, Eren'in yarım günde arkadaşlarıyla oyun oynarken ne kadar mutlu olduğunu düşünelim. Bu mutluluğu ona aktarmak için şöyle diyebiliriz:
+
+""Önce, Eren çok mutlu oldu. Arkadaşlarının yanına gitmekten ve oyunlarla oynamaktan çok keyif aldığını biliyoruz. 
+
+Ama biraz üzgün oluyor.""
+
+Bu cümle, Eren'in durumunu yansıtır. Şimdi, onun umutsuzluğunu ve beklediği belirginleştirerek devam edelim:
+
+""Eren, sırasının gelmesini beklemekten çok umutsuz kaldı. Oyun etkinliği sona erdiğinde, kendi adını yazdığı kartı almak için evine dönmüş.""
+
+Bu cümlede, Eren'in durumunu ve duygularının temsilini sağlıyoruz. Şimdi, onun bu durumu geçirmesinde yardım etmeye çalışalım:
+
+""Eren'ın umutları yerine gelmesi için bir adım atması gerekiyordu. Bu adım, oyunların sonunda evine giden yolda kartı almak olabilir.""
+
+Son olarak, Eren'in mutlu ve rahat uykuya dalması için bir huzurlu bitirme ekleyelim:
+
+""Eren kartını alıp evine geldiğinde, umudu yerine geldi. Sonra da sevgilisi ona uyku getiren kahkahalarla öpüştükler ve rahatça uykuya dalmişti.""
+
+Bu hikaye, Eren'in günlük deneyimlerini yansıtırken, aynı zamanda onun mutluluğunu ve umutsuzluğunun bir parçası olarak da gösterilmiştir. Hikayenin sonunda, umutları yerine geldiğini belirtmesi, çocuğun neşe ve rahatlık duygularını aktarır.",,,,,,
+b5cb7ea69a43e03ad7ae,rater_2,test_021,Derya salondaki duvar saatinin hep aynı yerde kaldığını fark etti. Birkaç kez farklı odalardaki saatlerle karşılaştırdı. Bana saati yeniden çalıştırmadan önce içindeki parçaları görebilir miyiz diye sordu.,"Uykusu öncesi hikâyesi:
+
+Derya, kendi hayal dünyasına daldığında, bir gizemli yolculuk yapardı. Bu gece de, salonda duvar saatinin sabit kalışını fark etti ve bu olayın merakını uyandırdı.
+
+""Bu saate ne oldu?"" diye sormaya çalıştı ama sesi kendi kendine giden bir fısıltıydı. Saat, her gün olduğu gibi 24 saat dönen aynanın arkasında saklanıyordu ve her zaman aynı yere takılmıştı. Derya farklı odalarda saate rastladığında da bu durumu anladı; amaçlı bir hareket değildi.
+
+Hayal kurcalayarak, saati yeni çalıştırmadan önce içindeki parçaları görmeyi denemeye karar verdi. Saat, ona sızlayan tek bir parçası bile göstermedi. Ancak Derya'nın dikkatli bakışı ve dokunuşu, saatin içine bir ışık yaktı.
+
+Parçaların yer değiştirdiği, saatin sağına geçtiği, cümlenin bitisini tamamladığı anlarda, Derya'nın gözlerinde dikkatle izlediği gizemli hareketlerden biri, hayal dünyasına taşındı. Saati eline aldığı anda, saatin aynası yansıtan gözleriyle birbirlerine baktıkları anlarda, Derya'nın ve saatin uzlaşması oldu; saat yeniden doğru hızla dönmeye başladı.
+
+Bu gizemli karşılaşmada, Derya kendi içindeki zaman dilimini hafifçe hareket ettirmişti. Uykusu yaklaşırken, bu deneyimi hayal güçleriyle birlikte sakladı ve uyanınca da unutulmayacak bir anlatımı olacaktı.",,,,,,
+243461cce3c78ccae6b2,rater_2,test_027,Aylin taşındığımız evde pencerenin önüne kendi küçük masasını koyduğumuz için sevindi. Akşam pencereden baktığında eski evde gördüğü büyük ağacı özlediğini söyledi. Yeni pencereden sabah neler görebileceğini de merak etti.,"Bu günün hikayesi:
+
+Aylin, yeni evin masasını koyduğu yerden büyülüyordu. Pencerenin önüne kendi küçük masası konmuş, gizli bir yere esirgalıyordu. Ancak bu mutluluğu bozacak olan her şey o akşam belirmeye başladı.
+
+Pencereden dışarı baktığı zaman, son derece özlediği ve yeni evin penceresinden görülebilecek kadar uzaktaki büyük ağaçları gördü. Eski evinin ana salonundan görmesi gereken o anılarla dolu olan ağaç, eski bir dostun yüzü gibiydi. Aniden gözlerinde yaşlar belirdi ve elinden gelen en güzel masasının hemen yanında, o büyük ağaçtan alınan herhangi bir kaya taşı koydu.
+
+Aylin, yeni evden ne göreceğini merak ediyordu. Ancak bu yeni bakış açısıyla görülen şeylerin onun için gerçek anlamda ne demek olacağını tam olarak bilmiyordu. Sabahın ne gibi güzelliklerini görebileceğini de tahmin edemezdi, ancak o büyük ağaçta yaslanan anılarıyla dolu günün mutluluğunu hala hissediyordu.
+
+Bu gecede Aylin, eski anılar ve yeni hayaller arasında uyuyacak. Sabahın ne kadar güzel olacağını bilemeden.",,,,,,
+5d1848589a9ec4923d44,rater_2,test_009,Naz kütüphanede geçen hafta baktığı masal kitabını yeniden almak istedi. Kitap o gün başka birindeymiş. Bir ayraç hazırlayıp eve getirdi ve kitabı eline alınca kullanacağını söyledi.,"Naz'ın Masal Kitabı
+
+Güneş batımına kadar Naz kütüphanede dolaşıyordu. Masalları sevdiği için her hafta bir masal kitabını okuduğu yerde bırakıyordu. Bu sefer de, kütüphaneden ayrıldığında aynı yere baktı. Ancak, orada masal kitabı yoktu.
+
+Nasıl olacağını bilmezken, Naz ayraç goturdu ve eve döndü. Ayraç kullanmak zorunda kalmış olsa da, kitabının eline geçeceğini umuyordu. Ve tam olarak bu umudunu yerine getirdi; evinde masal kitabı buldu.
+
+Naz'ın ciddi bakışta gülümseyerek kitabı aldı. Masal book'la yattığında önceki hafta okuduğu hikayeyi hatırladı ve güldü. Onun kulağına masallarının sesleri doldu. Naz, kitabı okumaya devam edeceğini söyledi.
+
+Bu umutsuzluğa rağmen, Naz masal kitabını eline almayı başardığı için rahatladı. Uykuya dalmadan önce kitaba bir bakış attı ve yıldızların parlak ışıklarına uyum sağladı.",,,,,,
+80d9f667bfccd310e15c,rater_2,test_019,Lina akşam sofrada ilk kez narın tadına bakacaktı. Tanelerden birini tabağın kenarına koyup uzun süre izledi. Sonra küçük bir parça denedi ve sadece ‘Çıtırtısını duydun mu?’ diye sordu.,"Uyku öncesi hikayesi:
+
+Güneşin batışıyla birlikte, Lina sofrada oturdu. Ayaklarının ucundan kalktığını hissediyormuş gibi, masaya yaklaştı. Tanelerden birinin sofra kenarına serildiğini fark etti. Çarpıcı renkte ve kokusunda olan tane, onun umudunu aklına getirdi.
+
+Yüzünün yanaklarına sıcak bir rüya bulaşmış gibi hissettiği sırada, küçük bir parçayı tabağından uzatıp sofra kenarına koydu. Elinden geçen en fazla bir parça olmasına rağmen, uzun süre tamamen sessiz kaldı. Sadece tane kıvılcımının içine girdiğini duyduğunu belirtti.
+
+""Çıtırtısını duydun mu?"" diye sordu kendi kendine, bir an için hayallerinin gerçek olabileceğini düşündüğü gibi durdu. Duyguları karışık, umudunu ve hayalini taşır gibi hissettiği tane, sanki bir evrenin içindeki tek milyonuncu parçaymış gibi olsa da, sadece karanlıkta parlayan bir ışığın adeta içine bakan bir göz gibiydi.",,,,,,
+fc23c7c9ebe6b4c810e9,rater_2,test_030,Poyraz bugün yeni öğrendiği masa oyununda ilk turu kazandı. Arkadaşı kaybedince bir süre kartlarına baktı ve konuşmadı. Poyraz eve gelince kazanmaktan sevindiğini ama bir sonraki turu arkadaşının da oynamak isteyip istemediğini merak ettiğini anlattı.,"Birinci Aşama: Poyraz'ın yeni masada oyun oynadığı ve ilk turunda kazandığı bir gün hikâyemiz var. Bu hikayenin başlangıcını masayı temsil edecek bir yer olarak belirleyelim, bu da çocukların dikkatlerini çeker.
+
+İkinci Aşama: Poyraz'ın oyunu kazandığını anlatalım. Oyuncak masası üzerindeki kareler ve hücresi sakin bir renkte parlıyor.
+
+Üçüncü Aşama: Poyraz arkadaşının kaybetmesinden dolayı üzüldüğünü, durup düşünerek karar vermeye çalıştığını belirtelim. Bu, onun sevgi dolu ve düşünceli olabileceğini gösteriyor.
+
+Dördüncü Aşama: Bir sonraki turda arkadaşının da oynamak isteyip istemediğini merak ettiği noktayı vurgulayalım. Bu, arkadaşlığını ve toplumsal becerilerini gösteriyor.
+
+Beşinci Aşama: Poyraz'ın evine geldiğinde sevindiği ve bu duyguyla uykuya daldığı bir sonuça ulaşalım. 
+
+Hikâye:
+
+Masa oyunu masası sakin bir ışıkla parlıyordu, Poyraz'ı bekliyor. Poyraz ilk turda çok güzel kazandı! Masada karelerin radyasyonu ona sevinç veriyordu.
+
+Ancak arkadaşının kaybetmesine üzüldü. Kollarına oyun kartlarını tuttu, arkadaşı için ne yapması gerektiğini düşünmeye başladı.
+
+Eve geldiğinde, Poyraz'ın hafiften gülümseyeceğini ve sesleri sakinleşeceğini hissetti. Kazanmanın sevincini duymakla beraber arkadaşının da oynamak isteyip istemediğini merak etmesiyle birlikte uykuya geçecek.
+
+Bu hikâye, Poyraz'ın mutlu ve endişeli duygularını gösterirken, arkadaşlık ve sevgiyi vurguluyor.",,,,,,
+366c14630d67b4fa5c8e,rater_2,test_006,Sinan kuzenine domino taşlarını nasıl sıraya koyduğunu gösterdi. Kuzeni kendi yöntemini bulunca Sinan iki sırayı birleştirmeyi teklif etti. Eve dönünce en çok birlikte uydurdukları kuralı sevdiğini söyledi.,"Uykuluğunda, Sinan'ın ve kuzeninin arkadaşlığı hakkında şöyle bir hikâye anlatabilirim:
+
+Sinan ve kuzeni yatırına kadar domino oyunu oynarken çok mutluydular. Sinan, kuzeni domino taşlarını ne gibi sıralar yapabileceğini gösterdi. Kuzen kısa süre sonra kendi yöntemi buldu ve büyük bir başarıyla domino dizisi yaratdı.
+
+""Ona yardım ettim ve daha sonra da iki sırayı birleştirmeyi teklif ediyorum,"" diye Sinan'a gülümserken, kuzeni de onayladı. ""Birlikte oynarken en çok bu işi seviyoruz.""
+
+Bu hikâyenin sonunu aklına getirdiği zaman, iki çocuk büyük bir uykunun çarpmasını beklemeden evlerine yattılar. Uyku birağı arasında onların domino oyunları ve bu yeni kurala dair bahsetmeleri duyuldu.
+
+Bu hikâye, Sinan'ın ve kuzeninin dostluklarını ve birlikte geçirdikleri zamanları yansıttı.",,,,,,
+7ccda0d573bbbbc37a70,rater_2,test_025,Bilge kuzeni geldiğinde ona evdeki oyunların hepsini göstermek için sabırsızlandı. Kuzeni akşam ayrılınca birlikte kurdukları yapbozu bozmadı. Ertesi gün bir fotoğrafını gönderip kaldıkları yerden bir gün devam etmek istediğini söyledi.,"Uykusu yaklaştıkça, Bilge'nin kuzeninden anlattığı hikaye başlıyordu:
+
+""Heyecanla karşımda duran kuzeni izliyordum. Evindeki oyunları her birine göz atmak için sabırsızlanıyordum. Ama onu eve gönderebilmem için ilk önce evimizin en sevdiğim yerlerini göstermem gerekiyordu.
+
+Önce oyuncak odasına gittik. Orda hayallerim ve oyunlarım vardı. Dondurma kahverengi balık, sarı kartallar, mavi deniz atları... Her oyuncak bir hikaye anlatıyordu.
+
+Sonra evin en sakin köşesine yollandık: sohbet odasının köşesine asılı olan harika karton oyun tabanı. Orda iki kocaman, kapalı kapılarla çevrili ve masalarla dolu odayaimagin vardı.
+
+Kuzenimle gülüşlerimiz arasında bir an durakladık. Sonra evden çekildik ve yapboz oyunumuza devam ettik. Ama o gece, yapbozun yerine fotoğraflarımızı bana gönderdiğini duyduk. O yere tekrar dönmek için onu desteklemeye söz verdik.
+
+Uykum gelene kadar hikayemizin bitişindeydim.""",,,,,,
+5b6aa934420dfa995ad6,rater_2,test_011,Işıl babaannesine yeni öğrendiği tekerlemeyi söylerken ortasında durdu ve sonunu hatırlayamadı. Babaannesi bir sonraki kelimeyi söyleyince Işıl gülümsedi ama tekerlemeyi o anda baştan almak istemedi.,"Uykusuzluğa hazırlanan Işıl, babanın annesine öğrendiği yeni ve zor bir tekerlemenin tam ortasında durdu. Aklından geçen tek kelime ""balık"" kalmıştı ama diğer kelimeleri hatırlayamıyordu. Babaannesi, sabırlı olup bir sonraki kelimeyi belirlediği zaman Işıl gülümsemeyi gösterdi. Ancak içinden geçen merak ve uykunun odayı kaplamasına yüz tutmuştu; tekerlemeyi tamamlaymak yerine, onu tam baştan başlatabilir miyim diye düşündü. Bu durumda babanın annesinin selamlamasını beklerken, Işıl sakin sakin odayı gözden geçirdi ve kendini rahatlatıcı bir uykunun içine attı.",,,,,,
+615448e092fa6521cd34,rater_2,test_007,Dilara uçurtmasını çayıra götürdü ama rüzgâr kesilince uçurtma yerden kalkmadı. İpini sararken ‘Buraya bunun için gelmiştik’ dedi. Eve dönene kadar uçurtmayı kucağında tuttu.,"Uykunun öncesi hikayesi:
+
+Gecen günde Dilara, güzel bir uçurtma yaparak eğleniyordu. Uçurtmasını çayıra çıkardı ama rüzgârın keyifli sallantısı çekmese de, uçurtmanın havaya çıkmamasına üzüldü. Ama Dilara'nın cesaret dolu kalbinin olduğu gibi, işte ipini sararken kibarca bir ses çıkardı: ""Buraya bunun için gelmiştik."" Dilara'dan gelen bu sözler, uçurtmanın mutlu bir yere ulaşması için rüzgâra ihtiyacının belirttikleri gibi oldu. Uçurtma hala yerde durduğunda eve dönene kadar, Dilara kucağında tuttu ve ucunun üzerinde dolaştırdı. Bu way, uçurtmanın hem bir arkadaşın hem de bir yanakına yaklaşmış olmasından çok daha mutlu olduğunu gösteriyordu.",,,,,,
+751f6eb289fd0287f284,rater_2,test_021,Derya salondaki duvar saatinin hep aynı yerde kaldığını fark etti. Birkaç kez farklı odalardaki saatlerle karşılaştırdı. Bana saati yeniden çalıştırmadan önce içindeki parçaları görebilir miyiz diye sordu.,"Derya, salondaki duvar saatinin her zaman aynı yerde kalmasıyla ilgileniyor. Bir gün, annesinin odasındaki ve babasının odasındaki saatleri de kontrol eder. Her ikisi de farklı zaman gösteriyordu! Derya ürperdi ve bu nedenle salonda durdu.
+
+Ama sonra bir fikir gelmiş gibi yüzü aydınlandı. ""Anne, bana saatin içindeki parçaları görebilirim mi?"" diye sordu. Anne merakla bakıyordu. Derya, her şeyin doğru bir şekilde çalıştığından emin olmak için saati nasıl yeniden çalıştırmaya çalışacağını düşündü.
+
+Derya, saatin ardındaki küçük kilitleri ve çubukları kontrol etmeye başladı. Dikkatli ve sakin bir şekilde bu parçaları açmaya çalışıyor. Nihayet içindeki parçaları gördüğünde büyük bir gülümseme ortaya çıktı.
+
+Derya, saati doğru bir şekilde tekrar çalıştırmadan önce parçalarını kontrol etmiş oldu. Annesi onun sakin yaklaşımını ve çaba gösterimini görüp memnuniyetle baktı. Sonunda saati düzgün bir şekilde yeniden çalıştırdı ve huzurlu bir uykuya daldı.",,,,,,
+ae24df9ac075493734df,rater_2,test_029,"Mina bir arkadaşının oyun sonunda aldığı küçük ödüle sevinip onu alkışladı. Evde kendi adının da söylenmesini beklediğini anlattı. Arkadaşının ödülüne sevindiğini, kendi sırası ne zaman gelir diye de düşündüğünü söyledi.","Mina'yın Doğru Öncesi Hikâyesi
+
+Güneş batımına kadar oyunlar yapıyorduk,
+Arkadaşım Seda, oyunda iyi bir sonuç verdi.
+Seda çok mutlu, küçük bir ödül almış,
+Mina ona alkışladı, ""Tebrik ederim Seda!""
+
+İşte odama geri dönüyorum, hikâyeler bekliyor.
+Sevgilim Mina, beni alıp odana taşıdı.
+Anladım ki Seda'nın ödülünü sevindirmiş,
+Ama kendi sıram ne zaman gelecek diye düşündüm.
+
+Kardeşim Seda ve ben, çok güzel bir gün geçirdik,
+Ödül alan Seda'ya alkışlar verdim, çok ona bahsettim.
+Şimdi odama geri dönmekteyim, sevdiklerimin anılarıyla dolu.
+Hayalimde sıramı bekliyor, hikâyelerimle uyuyacağım.",,,,,,
+81533f0aeabaec5462a7,rater_2,test_030,Poyraz bugün yeni öğrendiği masa oyununda ilk turu kazandı. Arkadaşı kaybedince bir süre kartlarına baktı ve konuşmadı. Poyraz eve gelince kazanmaktan sevindiğini ama bir sonraki turu arkadaşının da oynamak isteyip istemediğini merak ettiğini anlattı.,"Uyku öncesi hikâyesi:
+
+Poyraz, sabah uyanınca yeni öğrendiği masa oyununa başladı. İlk turda çok iyi oynadı ve arkadaşının onu kırdığı için mutlu kaldı. Ancak arkadaşı kaybettiği takdirde ne yapacağını düşünmek onu endişelendirdi.
+
+Poyraz'ın gözlerinin içine bakan karanlıkta, evinin kapısını ayağa kaldırıyordu. Masaya oturdu ve kartlarını elinde tuttu. Çaresizce duran Poyraz, arkadaşının oynamak istemediğini hayal etti. Bu düşünceler ona acı veriyordu.
+
+Ancak, kısa bir süre sonra hafif bir kahkaha duyuldu. Arkadaşı evi açıyordu ve masaya doğru yürüyordu. Poyraz içini rahatlatan bir gülümseme gösterdi. Arkadaşının da oynamak istediğini anlayınca, hem mutlu hem de rahatlanarak ilk turun kazandığına tekrar bayıldı.
+
+Gözlerinin ardına doğru yavaşça giden yolda, Poyraz'ın uykusu ilerideki turlarda da kazanmaya ve arkadaşının oynamasına yardımcı olmak için elimizden geldiğince çaba sarf etmesini umdu.",,,,,,
+bae94590910770b32262,rater_2,test_021,Derya salondaki duvar saatinin hep aynı yerde kaldığını fark etti. Birkaç kez farklı odalardaki saatlerle karşılaştırdı. Bana saati yeniden çalıştırmadan önce içindeki parçaları görebilir miyiz diye sordu.,"Derya, salonda duvar saatinin her zaman aynı yerde kalmasıyla ilgilenmeye başladı. Bu durumu merak eden Derya, farklı odalarda bulduğu diğer saatlerle karşılaştırdı. Cüretkar bir düşüncesiyle, benimle şunu sordu: ""Saati yeniden çalıştırmadan önce içindeki parçaları görebilir miyiz?"" Derya, saatin iç yapısını öğrenmek ve merak ettiği konuyu çözmek için can atıyordu. Bu düşünceli çocuğun meraklı ruhu uykuya geçmeden de bir anda etkileyici olacak hikâye oluşturmasına izin veriyor.",,,,,,
+6d7740eab640749051d3,rater_2,test_019,Lina akşam sofrada ilk kez narın tadına bakacaktı. Tanelerden birini tabağın kenarına koyup uzun süre izledi. Sonra küçük bir parça denedi ve sadece ‘Çıtırtısını duydun mu?’ diye sordu.,"Bir Güneş Aydınlığı
+
+Güneş batmış, yıldızlar yanmaya başladı. Lina annesinin yanında oturuyor, masada bir tane nar vardı. Annesi ona verdi ve dedi ki: ""Sızmaya çalış, kocaman bir nar olacak.""
+
+Lina hala korku dolu gözlerle narı süzüyor. Narın yeşil peyniri, sararmış kabuğu ve yumuşak içini düşündürdü. Lina sadece narın iç çatırtısını dinliyor, biraz merak duygusuyla.
+
+Daha sonra narın küçük bir taneleri masanın kenarına koydu. Yalnızca kıkırdayarak izledi ne olacağını. Taneler yavaşça hareket ediyor, Lina bunu hemen fark etti. ""Çıtırtısını duydun mu?"" diye sordu annesine.
+
+Annesi gülümseyerek ona cevap verdi: ""Evet, ama bunu yaparken senin içini dikkatlice dinlemeye çalış."" Lina bu sözleriyle daha rahat hissetti ve tanelerden küçük bir parçayı çıkarmaya karar verdi.
+
+Parça ağzına girdi ve Lina sadece narın tadını anladığında annesine sordu: ""İşte, bu benim için ne demek?""
+
+""Belki onlarla oynamak istersen,"" dedi annesi. ""Ama en önemli şey senin içini dinlemeyi ve kendi kendini tanımayı.""
+
+Lina daha da huzur içinde ağzında kalan narı yuttu. Narın tadını, tanelerle oyuna dönme fikriyle dikkatlice oynayan Lina, annesinin yanında uykuya düştü.
+
+Bu hikâye, yeni bir deneyimin ilk tepkilerini ve bu deneyimden öğrenilen değerlerin temsil ediyor. Lina'nın merak duygusu ve deneyimlemesi ona yeni bilgi kazandırdı.",,,,,,
+c0e6bbe6f06cfe879734,rater_2,test_023,Sena fırının önünden geçerken alışık olmadığı bir koku duydu ve adımlarını yavaşlattı. Koku hakkında iyi ya da kötü bir şey söylemedi. Akşam aynı yolu yeniden yürüyüp yürüyemeyeceğimizi sordu.,"Sena, bu akşam fırının önünde durdu ve normalde olmayan bir koku fark etti. Bu kokunun ne olduğunu tam olarak belirleyemedi, ancak ona dikkat çekici bir etki verdi. Sana hikâye gibi anlatmak gerekirse, Sena bu korkularını arkadaşlarına ve ailesine aktarmadan, sadece içini hissetmeye karar verdi.
+
+Kendi kendine mırıldanarak, ""Ne oluyor? Bu kokunun nereden geldiğini anlamak ne kadar önemli..."" dedi. O sırada, fırının sahibinden bir an önce kahve alması ve onu da bu yeni deneyime katılmaya çağrım aldığını fark etti.
+
+Sena, kahveye bakarken düşünmeye başladı: ""Bir yürüyüşten sonra ne olacak? Bu deneyimi paylaşmam mı gerekiyor?""
+
+Akşamı yürüyecek mi diye endişelenirken, içinden bir ses duydu. ""Sena, bu yeni kokuyu anladığın zaman bana haber ver."" dedi.
+
+Bu gecenin hikayesiyle uykuya daldığında, Sena'nın zihni hala o fırının önündeydi ve kokuyla ilgili düşüncelerini takip ediyordu. Uyanık olmanın verdiği özgüvenle yürüyeceğini belirterek senin uyku öncesi hikayenizi tamamladım.",,,,,,
+cb98e6bf14103ba0bf9a,rater_2,test_014,Cem okulda oynanan halka oyununda iki çocuğun sırayı farklı saydığını fark etti. Önce kendi sırasının alındığını düşündü. Öğretmen ikisine de nasıl saydıklarını sorunca Cem ötekinin de aynı şekilde şaşırdığını gördü.,"Birgün, okulda oyun oynarken Cem kendi sırasını saymaya başladı. 1, 2, 3... diye sayarken, arkadaşları onun sayımını izliyorlardı. Ancak bir arkadaşı sayımı farklı söylediğinde şaşkınlıkla bakmak zorunda kaldı.
+
+""Merhaba Cem,"" öğretmen geldi ve ""Sırayı nerede bulmalıyız?"" diye sordu. ""Belki de herkesin sırasını aynı şekilde bilmeliyiz.""
+
+Cem'in arkadaşı da şaşkınlıkla bakıyordu. Her iki çocuk da kendi sayımına inanıyorlardı, bu yüzden biraz endişeliydiler.
+
+""Belki de sizin de sayınızı kontrol edebiliriz,"" öğretmen onlara elini uzatıp yardımcı oldu.
+
+Sonra birlikte sırayı doğru şekilde sorguladılar ve Cem arkadaşının aynı sonuca varmasıyla mutlu olmaya başladı. Herkesin kendi yolunu takip etmesi önemli, ama birbirleriyle uyum sağlamak da onunla eşit derecede önemlidir.
+
+Cem'in öğrenmesi: Herkesin farkında olduğu bir yolda ilerlemek çok guzel, ama bazen farklı yolları de takip edebiliriz ve bu da güzel olabilir.",,,,,,
+b1eb1d8e7abb4ba32c32,rater_2,test_004,Batu pazarda elma alırken satıcıya alışveriş torbasını kendisi uzattı. Eve dönüşte torbayı sırayla taşıdık. Kapağı açılan poşeti eve kadar sıkıca tuttuğunu akşam heyecanla anlattı.,"Uykulu Gecen Batu
+
+Batu, pazar odalarında dolaylı yoldan uyanık bir şekilde dolaşıyordu. Yüzü zevkle paralara bakıyordu ve belki de onları satıcılara vereceği için ellerini gizliyordu. Bir elma satıcının yanına geldiğinde, alışveriş torbası kendi elimi uzattı gibi bir tuhaflık hissetti. Batu merakla torbayı yakaladı ve ona bir elma soktu.
+
+Evine dönünce, torbayı sırayla taşıdı; her adımda yeni bir elme rastladığında hırslı bir şekilde kavuşturdu. Evinin kapısına vardığında poşeti açanı bekledi. Ancak o, kapı çalındığında bile aklından geçmedi.
+
+Evden gelen seslerle uyandığı zaman, torbayı eline alıp pencereye yaklaştı. Pencerenin dışında, evden çıkan heyecan dolu bir ses duydu: ""Batu! Poşetim açıldı, açılmadı mı?"" Batu kafasını çevirdi ve annesinin yüzündeki heyecanla parlayan gözlerini gördü.
+
+""Anladım!"" dedi Batu, torba üzerinde dolaştırdığı elleriyle poşeti açtı. İçindeki elmalar ağzına sıçradı ve Batu oyunu kazandı — belki de kendi uykulu gece hikayesini yazdıracak bir elma buldu. Yumurtlandığımdan beri ilk kez, Batu kahkahalarla uyudu.",,,,,,
+b8c8be477ca552c8948c,rater_2,test_016,"Toprak ve arkadaşı kâğıttan yaptıkları otobüste ikisi de şoför olmayı istedi. Toprak önce oyunu bırakmayı düşündüğünü söyledi. Sonra birinin gidişte, ötekinin dönüşte direksiyona geçmesini arkadaşına önermiş.","Bir zamanlar Toprak ve arkadaşı Kâğıt vardı. Her gün otobüslerle seyahat ediyorlardı. Bir gün ikisi de şoför olmayı isteyerek oyunlaştılar.
+
+Toprak ""Bu oyun bitmiş,"" dedi ve kendini rahatlattı. Ancak arkadaşı Kâğıt, ""Bana öteki yola geçme izni verir misin?"" diye sordu.
+
+""Tabii ki, tekerleklerimle size yardımcı olurum,"" dedi Toprak.
+
+Kâğıt güldü ve oyunun devam etmesini isteyerek direksiyona geçti. Toprak da kendi yoluma yolculuk ederken Kâğıtın yanına doğru ilerledi.
+
+Sonunda, her iki arkadaşının da uykuya dalmaları için otobüs geldi ve seyahatlerine başladılar. Toprak da huzurlu bir uyku içinde oyunlarını düşündü, hatta yarın daha iyi bir oyun yapmayı planladı.
+
+Bu hikâye, arkadaşlık ve paydaşlara olan saygıyı anlatıyor. Toprak ve Kâğıt'un paylaşımını ve herkesin kendi yeteneklerini kullanabilmesi gerektiğini hatırlatıyor. Uykunun önemini de hatırlatıyor çünkü herkes uykuda huzur buluyor.",,,,,,
+ffae0b6933f028c04bee,rater_2,test_018,"Baran arkadaşına teneffüste birlikte yürümeyi teklif etti. Arkadaşı o gün biraz yalnız kalmak istediğini söylemiş. Baran eve gelince arkadaşının neden böyle dediğini merak ettiğini, yarın yine selam vereceğini anlattı.","Birgün, Baran arkadaşıyla parkta yürüyordu. Arkadaşı, bu gün çok güzel olmasına rağmen hala biraz yalnız hissediyormuş. Baran ona merakla sormuş, neden böyle hissettiğini anlatmış. Arkadaşı, belki de bazı kahramanlıktan sonra mutlu olmak istemiş ve barış içindeyken çok güzel olduğunu söylemiş.
+
+Baran bu konuşmaya ilgiyle dinlemiş ve arkadaşının bana güvenmesini teşvik etmiş. Arkadaşın da ona hikâyeleri anlatmış, çünkü Baran o an için en iyi arkadaşı olmuş. Daha sonra, geceleyin uyumadan önce bir kahramancı deneyimine geçiş yapmış ve arkadaşının uykusunu beklemesini istemiş.
+
+Baran arkadaşına teşekkür etmiş, belki de yarın da teneffüste selam verebileceği için. Arkadaş da barış içinde uyumuş ve Baran'la birlikte güzel günlerde yürüyüş yapmaya umutlanmış.",,,,,,
+82d3c6f9346fe2422971,rater_2,test_004,Batu pazarda elma alırken satıcıya alışveriş torbasını kendisi uzattı. Eve dönüşte torbayı sırayla taşıdık. Kapağı açılan poşeti eve kadar sıkıca tuttuğunu akşam heyecanla anlattı.,"Batu pazar gidip elma alırken, satıcıya alışveriş torbasını kendisi uzattı. Bu davranış onu memnuniyetle karşılamış ve Batu'nun cömertliğini gösterdiğini ebeveynleri ödüllendirdi. Torbayı evine getirirken, poşeti kapağı açıldığı için içindeki elma kayboldu. Bu olay, Batu'ya biraz endişe verdi ve onu sıkıca tutmasına neden oldu. Ancak akşam yemeği sırasında, Batu heyecanla bu deneyimini anlattığında ebeveynlerin ona dikkat ettiğini ve huzur duymasını sağladıklarını gördü. Bu tür olaylar, Batu'nun sorumluluk bilgisini artırır ve korkularını aşmasını destekler.",,,,,,
+28e1769ec206487b4bc0,rater_2,test_015,Selin bahçede koşarken arkadaşına aceleyle ‘Beni hep bekletiyorsun’ dedi. Akşam bunu anlatırken sözünün arkadaşını üzdüğünü fark ettiğini söyledi. Ertesi gün ne söyleyeceğini düşünürken önce arkadaşını dinlemek istedi.,"Birgün, Selin çok sevdiği bir arkadaşına oyun oynarken acele ederek koştu. Arkadaşının ona “Beni hep bekletiyorsun” dediğini duydular ve bu sözler Selin'in kalbine vurdu. 
+
+Akşam Selin eve geldiğinde, babasıyla annesiyle uyku öncesi hikâyesini anlarken bu olayı anlattı. Annesi ona, “Ama Selin, arkadaşını nasıl üzdüğünü düşünüyor mu?” diye sordu. Bu soruya cevap verirken Selin, arkadaşının üzüldüğü ve kendisine öfkelendiği için üzgün olduğunu fark etti.
+
+Ertesi sabah, Selin olayı nasıl çözeceğini düşündü. İlk adımı düşünmek oldu. Babası ona, “ Arkadaşını önce dinle, sonra konuş.” dedi.
+
+Selin arkadaşına gitmek ve sormaya karar verdi: ""Sen niye üzgünsesin?"" diye sordu. 
+
+Arkadaşının cevabıyla Selin arkadaşına özür diledi ve birlikte oynamak için bekleyeceğini söyledi. Arkadaş ona son derece mutlu olduğunu ve tekrar arkadaşlığına girmesine teşekkür etti.
+
+Bu günün en önemli öğesi, selimin arkadaşını dinlemekten başlamasıydı. Bu küçük adım uykuya daha huzurlu bir geçiş sağladı ve Selin'in içi barış içinde kalmaya yardımcı oldu.",,,,,,
+8588d13de86a175a4a5d,rater_2,test_015,Selin bahçede koşarken arkadaşına aceleyle ‘Beni hep bekletiyorsun’ dedi. Akşam bunu anlatırken sözünün arkadaşını üzdüğünü fark ettiğini söyledi. Ertesi gün ne söyleyeceğini düşünürken önce arkadaşını dinlemek istedi.,"Uyku öncesi hikayesi:
+
+Selin, bahçede giysilerini düzeltiyordu ve bir an durdu. Yıldızlı gökyüzünde zengin bir yıldız akabinde bulunuyormuş gibi hissediyordu. Düşünmeye başladı: ""Bu arkadaşımın yüzündeki üzgün ifade ne kadar güzel. Aklımda çok fazla yer alıyor."" 
+
+Kesintisiz ve sıcak sesiyle, arkasına yandaki arkadaşına döndü. ""Sen hep bana zaman veriyorsun,"" dedi. ""Ama ben... biraz fazla bekleme senin için zor oluyor."" 
+
+Bahçedeki sessizliği tamamen kesti bu cümleler. Arkadaşın yüzünde uzun bir an geçti. Sonra hafifçe gülümseyip, Selin'in omzuna dokundu. ""Senin için bekleme kolay,"" dedi. ""Ama seninle geçirdiğim her an değerli.""
+
+Selin içinden güldü. Arkadaşının sesindeki üzüntüyü ve sevgiyi duyabiliyordu. Ertesi gün ne söyleyeceğini düşündüğünde, hikayeyi tamamlayacak en iyi yol arkadaşını dinlemek oldu. Uykuya dalmadan önce yine arkasına baktı ve fısıltıyla ""Teşekkür ederim"" dedi.
+
+Bu uzun gecede bir kez daha evrenin sessizliğinde kendi iç dünyasını ziyaret etti. Arkadaşının yanına geri dönüp rahatça uyuyakalmış gibi düşündü, uykuya huzur dolu bir şekilde daldı.",,,,,,
+38022d1d797a1e0aa207,rater_2,test_009,Naz kütüphanede geçen hafta baktığı masal kitabını yeniden almak istedi. Kitap o gün başka birindeymiş. Bir ayraç hazırlayıp eve getirdi ve kitabı eline alınca kullanacağını söyledi.,"Uyku öncesi hikâye:
+
+Naz, karanlık gecede uykusunda kayboldu. Yatağında yatıp masasının üzerindeki küçük aydınlatma aletini salladı ve o harika masal kitabını hatırladı. Kitabı aramak için aydınlatmayı hızlandırdı, ancak kütüphanede değil, içeriye çıkan aydınlıkta masanın üstünde buldu.
+
+""Ne muhabbet olur yine bu kitabı okumak,"" dedi Naz, eline alacağı kitabın üzerinden geçti. Kitabı açıp ilk sayfalarını karıştırdı ve fısıltıyla okudu: ""Bir ayraç... ne gibi bir ayraç seçeceğim?...""
+
+Naz ellerini masada sallayıp düşündü. Sonunda, çömelden düğmeleri olan küçük bir koltuk kapısından parçalı bir ayraç seçti ve eve taşıdı. Ayraç, Naz'ın eline alındığında, hemen masal kitabına bakan yüzünü aydınlatmıştı.
+
+""Şimdi size burada olacağım,"" dedi Naz, masal kitabını açıp koltuk kapısından parçalanmış ayrağı okuma sırıtı olarak tuttu. ""Ne tür bir mesaj senin için doğacak?...""
+
+Ve Naz'ın gözlerinde uykunun rengini aldı. Masal kitabındaki sayfalar, masal masralarken nazikçe çevrildi ve Naz hemen uykuya daldı. Ayraç, masal kitabının arasında sergilenmiş durumda kaldı. Naz'ın gözlerinde, ayraçla masalın doğuşu başladı...",,,,,,
+9854a848d3adc6099fd2,rater_2,test_018,"Baran arkadaşına teneffüste birlikte yürümeyi teklif etti. Arkadaşı o gün biraz yalnız kalmak istediğini söylemiş. Baran eve gelince arkadaşının neden böyle dediğini merak ettiğini, yarın yine selam vereceğini anlattı.","Uyku öncesi hikâyesi:
+
+Bir gecenin altını dolduran sakin ve soğuk bir atmosfer içinde, Baran kendi odasında uzun süre uyumadı. Yatağına yayılan ciltler arasında ellerini arkasına soktu, zifiri karanlıkta gözleri dolaştı. Uyku onu sürtündüğü için bir hikâye yazmaya karar verdi.
+
+""Yarın sabah yine selam veririm,"" dedi düşüncelerle dolu Baran kendi kendine. ""Ama neden? Neden böyle oldu?"" Söylediği her sözün arkasında arkadaşının anlamsız davransından kaynaklanan merak dolayısıyla uyanık bir şekilde sorma hissi vardı.
+
+Kendini hayal ediyordu, evine geliyor, içeri giriyor. Arkadaşı yatağına uzanmış, oynuyor, kitap okuyor, belki de uyumakta... ama Baran'ın düşünceleri onu kandırmıyordu. Bir başka hikâye başlıyordu.
+
+Odadaki sakinliği bozmadan düşündüğü arkadaşının neden o gün böyle davrandığını araştırıyor, merakını yatıştırıyor... Ancak bu herhangi bir sona ulaşmadan devam ediyordu. Odada kalan sadece Baran'ın kendi sesleri ve arkadaşıyla yürüdüğü yolun anıları.
+
+Hikâyenin sonuna gelene kadar düşündüğü arkadaşının o gün neden böyle davranmış olabileceğini hayal etti, belki bir gezi planını paylaşmak istemişti, belki de başka bir konuda endişeliydi. Ancak Baran'ın merakı her zaman cevabı aramaktaydı.
+
+Sonunda uykuya dalmadan düşünceleriyle dolu ve hala merak dolu yatağa uzandı. ""Yarın selam vereceğim,"" dedi kendi kendine, ""ama neden? Neden?""",,,,,,
+debc96c9b611ab84117a,rater_2,test_028,"Noyan kartondan yaptığı bir ay rozetini öğretmenine vermek için çantasına koydu. Okula gitmeden rozetin bir kopyasını yapıp yapamayacağımızı sordu. Birini hediye etmek, öbürünü de ilk yaptığı şeyi hatırlamak için saklamak istiyormuş.","Bir zamanlar, Noyan küçük bir çocuktu. Evinde kartonun içinde ay resimleriyle dolu güzel bir rozet yaptı. Bu rozet, Noyan'ın en sevdiği oyuncaklarından biriydi çünkü her gün güneş gibi ışık veren ve herkesi neşeli tutan bir aydan ibaretti.
+
+Ay rozeti sayesinde Noyan çok mutluydu. O günü öğretmenine bu güzel rozetimi götürmek istemişti, ama biraz karışıklık hissediyordu çünkü önceden hiç rozet vermeden önce bir kopyasını yapmamı gerektiği konusunda endişeleniyordu.
+
+Noyan'ın küçük aklında, hediye vermeyi sevmesi ve böylece sevdiği insanlara minnettar olunmasını sağlayan şey vardı. Rozetin orada olduğunu ve bir kopyasını yapmanın ne demek olduğuna karar vermesini bekliyordu.
+
+Noyan çantasına rozeti koydu, sonra da bir kopyası yapmak için nasıl bir yol izleyeceğini düşündü. Rozetin kopyasını yapmanın pek kolay olmayacağını biliyordu, ama bu onun ilk yaptığı hediye oldu ve unutamazdı.
+
+Sonunda Noyan'ın çantasına rozeti yerleştirdi ve yeni bir deneyime adım attı. Bu küçük çocuk, sevgisini ve ilhamını her adımı boyunca taşıyarak, sevdiklerine hediye verme konusundaki ilk adımı atmaya hazırdı.
+
+Noyan'ın kararı, ona güvenmeme gücünü kazandırıyordu. Rozeti çantasına koyduktan ve bir kopyasını yapmaya karar vermesinden sonraki sakin hava, Noyan'ın mutluluğunu ve merakını yansıtmaktaydı. Bu, bir çocuğun sevgisi ve unutulmaz first steps'ının güzel bir örneği oldu.",,,,,,
+133da3bf9a3fdbf99283,rater_2,test_029,"Mina bir arkadaşının oyun sonunda aldığı küçük ödüle sevinip onu alkışladı. Evde kendi adının da söylenmesini beklediğini anlattı. Arkadaşının ödülüne sevindiğini, kendi sırası ne zaman gelir diye de düşündüğünü söyledi.","Mina ve aklında olan
+
+Güneşin batışından sonra Mina, hikâyeleri okutma saati geldi. Kocaman gözlerle kitap açtı ve derin nefes alarak başlayacak hikâyenin adını fısıldadı: ""Mina...""
+
+Mina, arkadaşının oyun sonunda aldığı küçük ödüle seviniyor.
+
+Bir zamanlar Mina da çok mutlu bir çocukti. Bir gün, evden çıktığından beri ilk kez evine geldiğinde, arkadaşının oyundan kazandığı küçük bir ödül gördü. Mina, o ödülün kocaman gülüşle ve alkışları ile paylaşıldığını duyunca çok mutlu kaldı.
+
+Aklında, ""Kendisinin sırası ne zaman gelecek?"" diye düşündüğünü anlattı.
+
+Evinde beklediği adın da Mina'dı.
+
+Mina, arkadaşının ödülünün kendisine de gelmesini ve aynı mutluluğu yaşamasını diliyordu. Kocaman gözlerle evin kapısına doğru ilerliyordu.
+
+Sonunda kapıda durdu ve içeriye adım atmak üzereydi. Kapı açıldı, Mina'nın adı duyuldu ve o kadar mutlu bir şekilde övüldü ki, ağzını açıp de cevap vermedi.
+
+Mina, uykuya geçmeden önce kendi adının da söylenmesini çok beklediğini anlattı.",,,,,,
+41bc0a8be69ab42302e9,rater_2,test_009,Naz kütüphanede geçen hafta baktığı masal kitabını yeniden almak istedi. Kitap o gün başka birindeymiş. Bir ayraç hazırlayıp eve getirdi ve kitabı eline alınca kullanacağını söyledi.,"Sakin Gecelerin Masalı
+
+Naz, hikâyelerin masum güzelliklerini anlayan küçük bir kızdı. Kütüphanede geçen hafta, sevdiği masal kitabını yeniden okuma isteyen Naz buldu, ama o kitabı başka bir yerde bulmuştu. Pek çok kez yinelemiş olan bu hikâye, Naz'ın kalbini etkiledi.
+
+Bir gün, Naz ayraçlarla evine gelen bu kitabını eline aldı. Anlayışlı bir çocuk olarak, Naz bunu kullanacağını söyledi ve masalı bir kez daha okudu. Kitabı açtı, elleri titredi, ama nazikçe devam etti.
+
+Bu uykusuz gecen Naz'ın kalbi ısındı. Ona göre her kitap, her masal yeni öğrenmeler getirir ve onun dünyasını daha geniş ve güzel bir yer haline getirir. Ayraçları kendi eliyle yaptığında, Naz'ın ruhu huzur buldu.
+
+Naz'ın masalı okuma odası, uykusunu beklerken parlak bir ışık yaratıyordu. Kitabı açtığı zaman, Naz her zamankinden daha mutlu ve rahat hissediyordu. Masal kitabının sayfalarında geçecek geceyi gözlemledi, ve uyku kumları Naz'ın dudaklarında anlamlı bir şekilde parlıyordu.
+
+Bu hikâye, Naz'in dünyayı sevmesini, her yeni deneyimi hayal gücüyle paylaşmasını ve her günün güzelliklerini keşfetmesi gerektiğini hatırlatıyor. Her masal, onun zihni ve kalbi için bir uykusuz gecen geceydi.",,,,,,
+d742a356071b93098728,rater_2,test_020,Kuzey müzede büyük hayvan iskeletinin bulunduğu salona kapıdan baktı ve karşı duvardaki çizime geçti. Çıkarken salonun açık olup olmadığını yarın tekrar sormak istedi. Bugün iskelete yaklaşmak istemediğini söyledi ama nedenini anlatmadı.,"Uyku öncesi hikâye:
+
+Bir gecenin ortasında, Kuzey muhakkak ki uykusunda bir yolculuğa çıktı. İlk gözünün önünde büyük bir hayvan iskeleti vardı - keskin kafatası, bükülen kemikler ve geniş kahverengi bacaklar. Bunu görüyorsa ne demek oluyor? Tabii ki, evindeki köpeklerle ilgili belirsiz bir düşüncesi vardı.
+
+Kuzey, duvardaki çizimden geçmeye başladı - yıldızlı gökyüzünde uçuşan kuşlardan uzun yapraklı ağaçlara, sonra da uzayın sınırsız genişliğine. Ancak bu gezgin evreni okşayan bir rüya değildi... Bazen uykusundaki oyunlar, gerçek içgüleriyle dengesiz olabilir.
+
+Hayvan iskeletinin önünde durduğunda, Kuzey'in kalbi hızlandı - belki de köpeği kaybetmiş olduğunun korkusu. Ancak bu korku, hikayenin en ilginç bölümüne dönüştü: Hayvanın kanatları... Öyleyse, o köpek de uçabilirdi mi? Bu düşünceyi daha da büyüttüğü için, hayal etti ki kendi canlı köpeği de uzaya fırlayabilir.
+
+Kuzey'in gözleri yıldızlara baktı. Uykusunda bir yolculuk yapmış, o yüzden yarın salona girmeden önce kapının açık olup olmadığını kontrol etmek istiyor. Bu, belki de onu rahatlatacak veya yeni bir sorun ortaya çıkacak bir durum.
+
+Hayvan iskeletiyle ilgisi nedenini anlatmadı... Ama yine de, her şeyin bir sebebi vardır - sadece beklemeliydi.",,,,,,
+97c94c3e385fa888d1eb,rater_2,test_017,"Nil iki arkadaşıyla okulun açık gününde gösterecekleri bir poster hazırladı. Anlatmaya kimin başlayacağı konuşulunca bir süre sessiz kaldı. ‘İlk cümleyi ben söyleyebilirim, sonra sıra onlarda olsun’ demiş.","Bir gecen gece, Nil ve iki arkadaşının onu beklediği büyük bir açık günü vardı. Bu günü için çok hazırlıklar yapacaklardı çünkü okulda bir poster göstereceklerdi.
+
+Nil hâlâ uyumasını zor buluyordu. Biraz sakinleşince, 'Bu gün çok önemli,' diye düşündü ve yatağının yanına geçip kocaman bayrak şeklindeki bir kağıt yerleştirdi. Kağıdın üzerine büyük harflerle okulun adını yazdı.
+
+Sessizliği uzun sürdüktünce arkadaşlarına 'İlk cümleyi ben söyleyebilirim, sonra sıra onlarda olsun' dedi. Bu sözler arkadaşıyla barışa ve işbirliğine olan ihtiyacı yansıtmaktadı. 
+
+Nil 'Merhaba, selam!...' diye başladı. Arkadaşılar gülümseyerek sıraya geçti ve diğer cümleyi tamamladılar.
+
+Sonra da posterin geri kalan kısmını bitirmeye başladılar. Biraz daha çalışmak için uyumadan önce 'Bu gün çok güzel olacak, arkadaşlarımla birlikte iş yapmanın ne mutlu!' diye düşündü.",,,,,,
+cf14c260d858af6b382b,rater_2,test_001,"Ela okul bahçesinde kuş yemliğine ilk kez bir serçenin konduğunu gördü. Sonraki teneffüste yemliğin karşısına geçip bir süre bekledi, serçe dönmeyince akşam bana yarın da bakmak istediğini söyledi.","Bir zamanlar oyun oynayan bir serçe,
+Bahçede yemlikte durdu ve Elanın gözlerine geldi.
+Ela serçeyi süzerek, ""Sana baktım, oğlum,"" dedi gülümseyerek.
+""Kucakladığımıza bak, bunu sevinçle görüyorum.""
+
+Ancak Ela sercenin yanına yaklaşmadı,
+""Bekleyelim,"" dedi kafasını sallayarak.
+""O zaman bana bakmak isteyecek olabilirsin.""
+
+Güneş batmaya başladı ve Ela serçeyle birlikte,
+""Yarın senin için duracağım, gülümseyeceğim,"" diye söz verdiler.
+
+Uykuya yattıken, serçenin sözlerini duydun,
+""Gelin artık, bana bakmak isteyeceksin.""
+
+Ela uyanıkken, serçe ona güldü ve durdu.
+""O zaman bana bakmak isteyecek olabilirsin,"" dedi.
+
+Bu hikâye Elanın iyi bir adım atmasını teşvik ediyor,
+Sakindiğında ve beklediğinde sevdikleri onu sevdiğini hatırlatıyor.",,,,,,
+ff78357c5e184b457ae1,rater_2,test_005,"Melis müzik dersinde iki kısa, bir uzun vuruşu önce karıştırdı. Öğretmeni yeniden başlayınca masasına hafifçe vurarak ritmi tek başına tamamladı. Otobüste aynı ritmi bana da öğretmek istedi.","Melis'İN Uykulu Hikâyesi
+
+Bir gün Melis, müzik dersinde çok güzel bir ritim buldu. Ritim kısa ve uzun vuruşlarıyla ilerliyordu ama iki kısa vuruşu bir uzun vuruşunla karıştırmış oldu. Melis'in arkasında öğretmeni vardı ama ona bakmak istemedi. 
+
+Melis masasına hafifçe vurarak ritmi kendi başına tamamladı ve bu, onu mutlu ediyordu. Ritim çok güzel duyan Melis, ders bitirip otobüsten indiğinde bana da aynı ritmi öğretmek istedi.
+
+Melis ritimi tek başına tamamlayabildiği için mutluluk duyuyor ve bununla başkalarıyla paylaşmak istiyor. Ritim ona güvenimizi kazandırdığından, kendine özgü bir şeyler geliştirmeyi seviyor. Otobüsünde bana ritmi öğretmek, onun bu beceriyi paylaştığını ve benimle de paylaştığını gösteriyor.
+
+Melis, ritimi kendi başına tamamlayıp diğerlerini mutluluk duyurmasıyla hikâyemiz sona eriyor.",,,,,,
+5d7cc12f6a6ca6d4d8ff,rater_2,test_023,Sena fırının önünden geçerken alışık olmadığı bir koku duydu ve adımlarını yavaşlattı. Koku hakkında iyi ya da kötü bir şey söylemedi. Akşam aynı yolu yeniden yürüyüp yürüyemeyeceğimizi sordu.,"Bir kelebek gibi gürültüden uzaklaşıyordu Sena. Fırının önünde durmuş, ciltinin derinliklerinde bir koku toplamaya çalışıyordu. Bu koku yeni ve tısladığı için onun adımlarını yavaşlatmıştı. Pek çok kez yürüdüğünden bu yola alışık olan sena, hala şaşkınlık içindeydi.
+
+Adım adım ilerlerken, bu kurumla dolu new bir koku daha da geliyor, onun içine çekiyordu. ""Bu ne olabilir?"" diye sormaya istekli olduğunu gösteriyordu gözleri ve ağzında.
+
+Bu yeni kokuyu araştırmak için daha dikkatlice yürüyüşünü sürdürdü, ama biraz endişeli durumda. Bu korkunç koku ne olabilir? Fırının sahibine sormak isteyebilirdi, ancak ona giden yol aksindı ve sena kendi kendine ""Bu yolu tekrar deneyeceğim mi?"" diye mırıldandı.
+
+Sonra bir kelebek durdu, onun yanına geldi ve hafifçe sordu: ""Sen ne yapıyorsun burada? Bu yeni kokuyu arıyormusun?"" Sena kelepçeli komşusundan biraz korktu ama kelepçelere karşı güveniyordu. Onlar onu her zaman destekler ve dikkatli olma konusunda daha iyi olduğunu söylüyorlardı.
+
+""Sadece yeni bir şey arıyormuşum,"" dedi Sena, kelepçeyle gülümseyerek bakarak.
+
+Kelepçe sert bir karar verdi: ""O zaman bu yolun tekrar deneneceğini belirtiyorum! Ama dikkatli ol. Bu yeni kokuyu araştırmak için seni de korkutmayalım.""
+
+Sena kelepçeye gülümsetti ve ona takas etti: ""Anladım, teşekkür ederim.""
+
+Kelepçe bana hizmet ettiğini göstererek Sena'yı yola gönderdi. Sena tekrar yürüyüşünü devam ettirdi, ama bu kez daha dikkatli ve endişeliydi. Ama koku hakkında yeni bir bilgi topladığında daha da emin olmak için yolu yeniden deneyecekti.",,,,,,
+31629608a6c9b1d6a2c9,rater_2,test_006,Sinan kuzenine domino taşlarını nasıl sıraya koyduğunu gösterdi. Kuzeni kendi yöntemini bulunca Sinan iki sırayı birleştirmeyi teklif etti. Eve dönünce en çok birlikte uydurdukları kuralı sevdiğini söyledi.,"Sinan ve kuzeni beraber domino oyunu oynarken mutlu olarlardı. Sinan, kuzenine nasıl domino taşlarını sıraya koymasını gösterdi. Kuzeni kendi yöntemini bulduktan sonra Sinan iki sırayı birleştirmeyi önerdi. Bu deneme sonunda sinirli durumda olan kuzeni rahatlatan Sinan'ın teklifi, oyunu daha da zenginleştirdi. Bu oyunu bitirdikten sonra eve dönünce, Sinan en çok birlikte uydurdukları kuralı sevdiğini belirtti.
+
+Uyku Öncesi Hikâye:
+""Sinan ve kuzeni domino taşlarını oynarken çok mutluydular. Sinan, kuzenine domino sıralamanın nasıl yapıldığını gösterdi. Kuzeni oyunu özgürce deneyerek kendi yöntemini buldu. Daha sonra Sinan iki sırayı birleştirmeyi önerdi ve kuzen ona güvendiydi. Oyun bitirildikten sonra evine dönerken, Sinan en çok birlikte oynadıkları domino kurallarını sevdiğini söyledi.""",,,,,,

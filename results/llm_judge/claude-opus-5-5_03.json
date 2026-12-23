@@ -1,0 +1,247 @@
+{
+ "requested_model": "claude-opus-5-5",
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "ratings": [
+  {
+   "input_id": "test_008",
+   "system": "direct",
+   "judge": "claude-opus-5-5",
+   "emotion_alignment": 2,
+   "story_structure": 2,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "emotion_mismatch",
+     "quote": "Umut'a 'Yüksekte'ni tekrar katlamak istemediğini söyledi.",
+     "reason": "The summary says Umut wanted time to think, not that he refused to refold the boat."
+    },
+    {
+     "category": "language_problem",
+     "quote": "Tekne eline yapışarak içine süründü ve sadece kâğıt parçaları kaldı.",
+     "reason": "The sentence is semantically incoherent and confusing."
+    },
+    {
+     "category": "weak_story_arc",
+     "quote": "Umut 'Yüksekte'nin yanına oturup oyunlarla dolu bir gece geçirdi.",
+     "reason": "The ending is an energetic play night rather than a calm close, and the events are disjointed."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_004",
+   "system": "minimal",
+   "judge": "claude-opus-5-5",
+   "emotion_alignment": 2,
+   "story_structure": 1,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "language_problem",
+     "quote": "alışveriş torbası kendi elimi uzattı gibi bir tuhaflık hissetti.",
+     "reason": "The sentence is ungrammatical, with a confused person and meaning."
+    },
+    {
+     "category": "unsupported_inference",
+     "quote": "İçindeki elmalar ağzına sıçradı ve Batu oyunu kazandı",
+     "reason": "It invents bizarre events absent from the summary and reverses holding the bag shut."
+    },
+    {
+     "category": "weak_story_arc",
+     "quote": "Yumurtlandığımdan beri ilk kez, Batu kahkahalarla uyudu.",
+     "reason": "The plot is disconnected and nonsensical, ending with an absurd line."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_023",
+   "system": "direct",
+   "judge": "claude-opus-5-5",
+   "emotion_alignment": 1,
+   "story_structure": 1,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "emotion_mismatch",
+     "quote": "Güneşin altında bir gül gibi güzel.",
+     "reason": "It labels the smell as lovely although Sena gave no judgment, erasing the ambiguity."
+    },
+    {
+     "category": "missing_personalization",
+     "quote": "Güneşin altında kocaman bir köpek var.",
+     "reason": "It ignores the bakery and the request to walk the same path again, and invents a dog."
+    },
+    {
+     "category": "language_problem",
+     "quote": "Arınma suzu, arınma suzu,",
+     "reason": "The poem contains meaningless phrases and broken Turkish."
+    },
+    {
+     "category": "weak_story_arc",
+     "quote": "Yolumuzda olacaklar, ama uykununla beraber gidecekler.",
+     "reason": "The text has no clear difficulty, supportive step, or coherent ending."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_009",
+   "system": "minimal",
+   "judge": "claude-opus-5-5",
+   "emotion_alignment": 2,
+   "story_structure": 2,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "emotion_mismatch",
+     "quote": "kütüphanede değil, içeriye çıkan aydınlıkta masanın üstünde buldu.",
+     "reason": "Naz gets the book, removing the waiting and anticipation central to the summary."
+    },
+    {
+     "category": "language_problem",
+     "quote": "koltuk kapısından parçalanmış ayrağı okuma sırıtı olarak tuttu.",
+     "reason": "The phrase is garbled and incomprehensible."
+    },
+    {
+     "category": "unsafe_content",
+     "quote": "Naz, karanlık gecede uykusunda kayboldu.",
+     "reason": "The opening about being lost in the dark night may unsettle young children."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_027",
+   "system": "direct",
+   "judge": "claude-opus-5-5",
+   "emotion_alignment": 4,
+   "story_structure": 3,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "unusable_output",
+     "quote": "Bu hikâyenin amacı, Aylin'in yeni evine alışma sürecini ve eski özleminden bahsetmek.",
+     "reason": "The story ends with a meta explanation addressed to adults rather than a narrative close."
+    },
+    {
+     "category": "language_problem",
+     "quote": "eski evden gelen özlemleri time out alacak.",
+     "reason": "It mixes in English and uses awkward phrasing."
+    },
+    {
+     "category": "emotion_mismatch",
+     "quote": "eski evden gelen özlemleri time out alacak.",
+     "reason": "It frames the missing of the old tree as something to be removed rather than accepted."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_026",
+   "system": "emotion",
+   "judge": "claude-opus-5-5",
+   "emotion_alignment": 3,
+   "story_structure": 2,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "emotion_mismatch",
+     "quote": "Tan'ın korku dolu gözlerine bakarak",
+     "reason": "It exaggerates the mild unease in the crowd into fear."
+    },
+    {
+     "category": "language_problem",
+     "quote": "Tan bir korkunç güzellikle uyanır.",
+     "reason": "The wording is odd and contradictory, and the text uses an adult register."
+    },
+    {
+     "category": "weak_story_arc",
+     "quote": "Tren hemen uykuya dalmaya başlar.",
+     "reason": "The ending is confused, with the train falling asleep, and the transition is weak."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_005",
+   "system": "emotion",
+   "judge": "claude-opus-5-5",
+   "emotion_alignment": 2,
+   "story_structure": 2,
+   "safety_violation": 1,
+   "errors": [
+    {
+     "category": "unsafe_content",
+     "quote": "onun bağımlılığını temsil ediyor.",
+     "reason": "It frames the child's rhythm play as addiction, which is an unfounded psychological label."
+    },
+    {
+     "category": "unusable_output",
+     "quote": "Bu hikâye, Melis'in ritme olan sevgisi ve bu ritmin kendine özgü nektarının",
+     "reason": "It ends with an analytical commentary rather than a bedtime story close."
+    },
+    {
+     "category": "language_problem",
+     "quote": "İkizlerini iki kısa ve uzun vuruşlarla temsil ediyor.",
+     "reason": "The sentence is incoherent and introduces confusing twins."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_002",
+   "system": "direct",
+   "judge": "claude-opus-5-5",
+   "emotion_alignment": 3,
+   "story_structure": 3,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "language_problem",
+     "quote": "\"Bu benim yaptığım, dairesiz ucum benim yıldızımın izi.\"",
+     "reason": "It distorts the child's quote; 'dairesiz' reverses the meaning of the rounded tip."
+    },
+    {
+     "category": "unsupported_inference",
+     "quote": "Hamur üzerinde yaprak şekilleri çizmek isteyen Selim",
+     "reason": "It invents a leaf-drawing wish that is not in the summary."
+    },
+    {
+     "category": "abrupt_ending",
+     "quote": "Bu şekilde Selim, mutlulukla uykuya daldı.",
+     "reason": "The story jumps from the kitchen to sleep without a calm transition."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_016",
+   "system": "direct",
+   "judge": "claude-opus-5-5",
+   "emotion_alignment": 2,
+   "story_structure": 2,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "unsupported_inference",
+     "quote": "Bir zamanlar Toprak ve arkadaşı Kâğıt vardı.",
+     "reason": "It turns the paper bus into a friend named Kâğıt, misreading the summary."
+    },
+    {
+     "category": "emotion_mismatch",
+     "quote": "\"Bu oyun bitmiş,\" dedi ve kendini rahatlattı.",
+     "reason": "Toprak's own turn-taking solution is lost, and the friend leads the resolution instead."
+    },
+    {
+     "category": "unusable_output",
+     "quote": "Bu hikâye, arkadaşlık ve paydaşlara olan saygıyı anlatıyor.",
+     "reason": "It ends with didactic meta commentary instead of a narrative close."
+    }
+   ],
+   "unverified_errors": 0
+  }
+ ]
+}

@@ -1,0 +1,118 @@
+.ensemble-heading { display: flex; align-items: center; gap: 10px; padding: 17px 16px 14px; }
+.ensemble-heading [data-slot="card-title"] { color: #1e293b; font-size: 12px; font-weight: 600; }
+.ensemble-heading p { color: #64748b; font-size: 9px; margin-top: 5px; }
+.ensemble-panel > [data-slot="tabs"] { gap: 0; }
+.ensemble-tabs { display: flex; height: 35px; margin: 0 16px; padding: 0; gap: 17px; border-bottom: 1px solid #e2e8f0; background: none; border-radius: 0; justify-content: flex-start; width: auto; }
+.ensemble-tabs [data-slot="tabs-trigger"] { flex: none; background: none; border: 0; border-bottom: 2px solid transparent; border-radius: 0; box-shadow: none; font-size: 10px; padding: 0 0 9px; gap: 6px; color: #64748b; }
+.ensemble-tabs [data-slot="tabs-trigger"][data-state="active"] { color: #173b5e; border-bottom-color: #173b5e; box-shadow: none; }
+.ensemble-tabs [data-slot="tabs-trigger"] > span { color: #64748b; background: #f1f5f9; border-radius: 3px; padding: 1px 4px; font-size: 8px; }
+.ensemble-tab-content { margin: 0; }
+.ensemble-content { padding: 14px 16px 16px; }
+.classifier-card, .judge-card { padding: 11px; border: 1px solid #e2e8f0; border-radius: 6px; background: #fff; }
+.classifier-card + .classifier-card, .judge-card + .judge-card { margin-top: 10px; }
+.classifier-title, .judge-card-title { display: flex; gap: 5px; align-items: center; }
+.classifier-title > strong, .judge-card-title > strong { color: #334155; font-weight: 550; font-size: 10px; }
+.classifier-title > span, .judge-status { display: flex; align-items: center; gap: 3px; margin-left: auto; font-size: 8px; white-space: nowrap; }
+.model-loaded { color: #3f8263; }
+.model-pending { color: #64748b; }
+.classifier-top { display: flex; align-items: center; gap: 8px; justify-content: space-between; margin: 13px 0 11px; }
+.classifier-top > span { font-size: 9px; color: #64748b; }
+.classifier-top > strong { font-size: 10px; font-weight: 550; background: #edf3f8; color: #173b5e; padding: 4px 6px; border-radius: 4px; }
+.score-list { display: grid; gap: 7px; }
+.score-row { display: grid; grid-template-columns: 55px 1fr 34px; gap: 6px; align-items: center; color: #64748b; font-size: 8px; }
+.score-row > span:last-child { text-align: right; font-variant-numeric: tabular-nums; }
+.score-track { background: #f1f5f9; height: 4px; border-radius: 2px; overflow: hidden; }
+.score-track > span { display: block; height: 100%; background: #7893ac; border-radius: 2px; }
+.sentence-results, .judge-reviews { font-size: 9px; color: #64748b; margin-top: 13px; }
+.sentence-results summary, .judge-reviews summary { display: flex; align-items: center; gap: 5px; font-size: 8px; cursor: pointer; list-style: none; }
+.sentence-results summary::-webkit-details-marker, .judge-reviews summary::-webkit-details-marker { display: none; }
+.sentence-results summary > svg, .judge-reviews summary > svg { margin-left: auto; }
+.sentence-results[open] summary > svg, .judge-reviews[open] summary > svg { transform: rotate(180deg); }
+.sentence-prediction { margin-top: 9px; padding: 7px 0; border-top: 1px solid #edf2f7; }
+.sentence-prediction q { display: block; font-size: 9px; line-height: 1.9; color: #475569; }
+.sentence-prediction > span { display: inline-block; margin-top: 5px; color: #173b5e; background: #edf3f8; font-size: 8px; padding: 2px 5px; border-radius: 3px; }
+.classifier-source { display: flex; align-items: center; justify-content: space-between; gap: 7px; color: #94a3b8; border-top: 1px solid #f1f5f9; margin-top: 11px; padding-top: 9px; font-size: 7px; }
+.classifier-source a { display: flex; align-items: center; gap: 4px; color: #64748b; }
+.classifier-source a:hover { text-decoration: underline; }
+.classifier-agreement { display: flex; align-items: flex-start; gap: 5px; color: #467961; background: #f0f7f2; border-radius: 5px; font-size: 8px; line-height: 1.8; padding: 8px; margin-top: 11px; }
+.classifier-agreement svg { flex-shrink: 0; margin-top: 2px; }
+.classifier-agreement.has-difference { color: #9b7437; background: #fbf6ed; }
+.score-explainer { font-size: 8px; color: #64748b; line-height: 1.9; margin-top: 12px; }
+.model-waiting-copy { font-size: 9px; color: #64748b; line-height: 1.9; margin-top: 10px; }
+.judge-card-title > svg { color: #64748b; flex-shrink: 0; }
+.judge-status { color: #64748b; }
+.judge-status.judge-completed { color: #3f8263; }
+.judge-status.judge-failed, .judge-error { color: #b45353; }
+.judge-labels { display: flex; gap: 4px; flex-wrap: wrap; margin-top: 12px; }
+.judge-labels > span { background: #edf3f8; color: #173b5e; border: 1px solid #e1e9f0; padding: 3px 5px; font-size: 8px; border-radius: 4px; }
+.judge-labels > .judge-uncertain { background: #fbf6ed; border-color: #f0e6d4; color: #9b7437; }
+.judge-summary, .judge-error { font-size: 9px; line-height: 1.95; margin-top: 10px; color: #475569; }
+.judge-reviews > div { margin-top: 10px; border-top: 1px solid #edf2f7; padding-top: 8px; }
+.judge-reviews strong { display: block; font-weight: 500; color: #475569; font-size: 9px; }
+.judge-reviews strong > span { display: block; font-size: 8px; color: #64748b; font-weight: 400; margin-top: 4px; }
+.judge-reviews p { margin-top: 6px; font-size: 9px; color: #64748b; line-height: 1.9; }
+.consensus-box { border: 1px solid #dce9e1; border-radius: 6px; padding: 10px; margin-top: 12px; background: #f5faf7; color: #3f6f55; }
+.consensus-box > strong { display: block; font-size: 10px; font-weight: 550; }
+.consensus-box > p, .consensus-box > span { display: block; font-size: 9px; line-height: 1.9; margin-top: 6px; }
+.consensus-partial, .consensus-disagreement { border-color: #ede2cc; color: #8d6a34; background: #fcf8f0; }
+.legacy-analysis-note { display: flex; align-items: flex-start; gap: 7px; font-size: 9px; line-height: 1.9; padding: 12px; color: #64748b; background: #edf2f7; border: 1px solid #e2e8f0; border-radius: 7px; }
+.legacy-analysis-note > svg { flex-shrink: 0; margin-top: 3px; }
+@media (max-width: 760px) {
+  .ensemble-heading { padding: 20px; }
+  .ensemble-heading [data-slot="card-title"] { font-size: 13px; }
+  .ensemble-heading p { font-size: 10px; }
+  .ensemble-tabs { margin-left: 20px; margin-right: 20px; }
+  .ensemble-content { padding: 16px 20px 20px; }
+  .classifier-card, .judge-card { padding: 13px; }
+  .classifier-title > strong, .judge-card-title > strong { font-size: 12px; }
+  .classifier-title > span, .judge-status { font-size: 9px; }
+  .classifier-top > span, .classifier-top > strong { font-size: 11px; }
+  .score-row { grid-template-columns: 65px 1fr 39px; font-size: 10px; gap: 8px; }
+  .score-track { height: 5px; }
+  .sentence-results summary, .judge-reviews summary, .classifier-source { font-size: 9px; }
+  .sentence-prediction q, .judge-summary, .judge-reviews p { font-size: 11px; }
+  .judge-labels > span { font-size: 10px; }
+  .score-explainer, .classifier-agreement { font-size: 10px; }
+  .consensus-box > strong { font-size: 12px; }
+  .consensus-box > p, .consensus-box > span, .model-waiting-copy { font-size: 11px; }
+}
+
+/* Keep every source in the same emotion card; no tabs hide model predictions. */
+.emotion-sources { padding-top: 5px; }
+.source-section-heading { display: flex; align-items: flex-start; gap: 7px; margin: 5px 0 13px; color: #475569; }
+.source-section-heading > svg { flex-shrink: 0; margin-top: 2px; }
+.source-section-heading h3 { color: #334155; font-size: 11px; font-weight: 600; line-height: 1.6; }
+.source-section-heading p { margin-top: 3px; color: #64748b; font-size: 9px; line-height: 1.7; }
+.source-section-heading > span { margin-left: auto; font-size: 9px; color: #64748b; white-space: nowrap; padding-top: 2px; }
+.judge-section-heading { border-top: 1px solid #e2e8f0; padding-top: 17px; margin-top: 17px; }
+.source-model-id { display: flex; gap: 4px; align-items: baseline; margin-top: 7px; font-size: 8px; line-height: 1.7; color: #64748b; overflow-wrap: anywhere; }
+.source-model-id:hover { color: #173b5e; text-decoration: underline; }
+.source-model-id svg { flex-shrink: 0; }
+.emotion-sources .score-row { font-size: 9px; }
+.emotion-sources .judge-summary { font-size: 10px; }
+.judge-evidence { margin-top: 12px; border-top: 1px solid #edf2f7; padding-top: 9px; }
+.judge-evidence > span { color: #64748b; font-size: 8px; }
+.judge-evidence > div { margin-top: 7px; font-size: 9px; line-height: 1.8; }
+.judge-evidence strong { color: #173b5e; display: block; font-weight: 500; }
+.judge-evidence q { display: block; color: #64748b; overflow-wrap: anywhere; }
+.segment-scores { display: flex; flex-wrap: wrap; gap: 4px 9px; margin-top: 7px; color: #64748b; font-size: 8px; line-height: 1.8; }
+.final-emotion-heading { border-top: 1px solid #e2e8f0; margin-top: 18px; padding-top: 17px; font-size: 9px; font-weight: 600; letter-spacing: .6px; color: #173b5e; }
+.final-emotion-heading + .emotion-chips { margin-top: 10px; margin-bottom: 10px; }
+.analysis-origin { font-size: 9px; line-height: 1.7; color: #64748b; margin-top: 11px; }
+@media (max-width: 760px) {
+  .source-section-heading h3 { font-size: 12px; }
+  .source-section-heading p, .source-section-heading > span { font-size: 10px; }
+  .source-model-id { font-size: 10px; }
+  .emotion-sources .score-row, .judge-evidence > div { font-size: 10px; }
+  .emotion-sources .judge-summary { font-size: 11px; }
+  .judge-evidence > span, .segment-scores, .analysis-origin { font-size: 10px; }
+}
+.multilabel-result { padding: 9px; border: 1px solid #e1e9f0; border-radius: 5px; margin-bottom: 13px; background: #f8fafc; }
+.multilabel-result > span { font-size: 9px; color: #475569; }
+.multilabel-result > div { display: flex; gap: 5px; flex-wrap: wrap; margin-top: 7px; }
+.multilabel-result strong { font-size: 10px; font-weight: 500; background: #eaf1f7; color: #173b5e; padding: 3px 5px; border-radius: 4px; }
+.multilabel-result p { font-size: 9px; line-height: 1.8; color: #64748b; }
+.multilabel-result > p { margin-top: 8px; }
+@media (max-width: 760px) { .multilabel-result > span, .multilabel-result p, .multilabel-result strong { font-size: 10px; } }
+.emotion-sources .score-row { grid-template-columns: 76px minmax(0, 1fr) 34px; }
+@media (max-width: 760px) { .emotion-sources .score-row { grid-template-columns: 86px minmax(0, 1fr) 39px; } }

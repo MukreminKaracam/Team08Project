@@ -1,0 +1,232 @@
+{
+ "requested_model": "claude-opus-5-5",
+ "models_used": [
+  "claude-opus-5-5"
+ ],
+ "ratings": [
+  {
+   "input_id": "test_012",
+   "system": "minimal",
+   "judge": "claude-opus-5-5",
+   "emotion_alignment": 2,
+   "story_structure": 2,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "unsupported_inference",
+     "quote": "Uykusuz Gecen Alp'in Hikayesi",
+     "reason": "The summary never mentions a sleepless night; the story invents insomnia."
+    },
+    {
+     "category": "language_problem",
+     "quote": "tüylerinde buz gibi bir soğuk hissettiği için eline bakmak zorunda kaldı",
+     "reason": "The sentence is semantically incoherent and unnatural Turkish."
+    }
+   ],
+   "unverified_errors": 1
+  },
+  {
+   "input_id": "test_011",
+   "system": "minimal",
+   "judge": "claude-opus-5-5",
+   "emotion_alignment": 2,
+   "story_structure": 2,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "emotion_mismatch",
+     "quote": "onu tam baştan başlatabilir miyim diye düşündü",
+     "reason": "The summary says Işıl did not want to restart, but the story reverses this."
+    },
+    {
+     "category": "language_problem",
+     "quote": "tekerlemeyi tamamlaymak yerine",
+     "reason": "Contains a spelling error and awkward phrasing throughout."
+    },
+    {
+     "category": "abrupt_ending",
+     "quote": "kendini rahatlatıcı bir uykunun içine attı.",
+     "reason": "The story ends abruptly without a supportive step or resolution."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_025",
+   "system": "direct",
+   "judge": "claude-opus-5-5",
+   "emotion_alignment": 2,
+   "story_structure": 2,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "unsupported_inference",
+     "quote": "ona bir havai fiş gönderdi",
+     "reason": "Invented, nonsensical detail not in the summary."
+    },
+    {
+     "category": "language_problem",
+     "quote": "Bilge hafif bir acıyı duydum",
+     "reason": "Wrong person agreement and garbled sentences throughout."
+    },
+    {
+     "category": "emotion_mismatch",
+     "quote": "evine geri dönmekten kendini alaka duydu",
+     "reason": "The wish to continue the puzzle someday is lost in incoherent text."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_003",
+   "system": "minimal",
+   "judge": "claude-opus-5-5",
+   "emotion_alignment": 3,
+   "story_structure": 2,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "language_problem",
+     "quote": "Taşın rüzgarının dalgalanmasını, denizin parlayışını",
+     "reason": "Phrasing is unnatural and includes non-words like 'zeffesi'."
+    },
+    {
+     "category": "weak_story_arc",
+     "quote": "Bu hikayeyle Defne uyku dünyasına adım atıyordu.",
+     "reason": "There is no library visit, difficulty or supportive step; it is just a monologue."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_023",
+   "system": "emotion",
+   "judge": "claude-opus-5-5",
+   "emotion_alignment": 1,
+   "story_structure": 1,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "emotion_mismatch",
+     "quote": "Bu korkunç koku ne olabilir?",
+     "reason": "Sena stayed neutral about the smell; the story labels it frightening."
+    },
+    {
+     "category": "language_problem",
+     "quote": "Sena kelepçeli komşusundan biraz korktu",
+     "reason": "Confuses butterfly with 'kelepçe' (handcuff) and mixes in English words."
+    },
+    {
+     "category": "weak_story_arc",
+     "quote": "Sena tekrar yürüyüşünü devam ettirdi, ama bu kez daha dikkatli ve endişeliydi.",
+     "reason": "The story ends with worry instead of a calm close."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_018",
+   "system": "direct",
+   "judge": "claude-opus-5-5",
+   "emotion_alignment": 2,
+   "story_structure": 1,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "unsupported_inference",
+     "quote": "Baran ve arkadaşı beraber teneffüste yürümüşlerdi.",
+     "reason": "The friend declined the walk, so they did not walk together."
+    },
+    {
+     "category": "unusable_output",
+     "quote": "Bu hikâye, Baran'ın dostunu sevdiği ve onunla geçirdiği zamanı önem verdiğini gösteriyor.",
+     "reason": "Most of the text is meta-commentary rather than a story."
+    },
+    {
+     "category": "language_problem",
+     "quote": "Hikâyenin sessiz ve poset bir atmosferi var",
+     "reason": "Contains nonsensical word choices and garbled grammar."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_027",
+   "system": "emotion",
+   "judge": "claude-opus-5-5",
+   "emotion_alignment": 3,
+   "story_structure": 3,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "unsupported_inference",
+     "quote": "Aylin'le çok sevdiği babası yeni bir eve taşındılar.",
+     "reason": "Invents family details not in the summary."
+    },
+    {
+     "category": "language_problem",
+     "quote": "o büyük ağağı seyreder",
+     "reason": "Contains misspellings like 'ağağı' and 'şevvetin'."
+    },
+    {
+     "category": "emotion_mismatch",
+     "quote": "Aylin'in kocaman gülüşleri ve neşeyle uykuya dalarlar.",
+     "reason": "Overly cheerful ending smooths over the gentle longing in the summary."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_010",
+   "system": "minimal",
+   "judge": "claude-opus-5-5",
+   "emotion_alignment": 2,
+   "story_structure": 1,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "language_problem",
+     "quote": "yüzü ifadesi, mutluluğun çaresiz bir kaybı olur",
+     "reason": "Sentences are garbled and hard to follow."
+    },
+    {
+     "category": "weak_story_arc",
+     "quote": "Evine döndüğünde, arkadaşlarını izlemek için dış kapının yanına geçiyor.",
+     "reason": "The event sequence is confused and disconnected."
+    },
+    {
+     "category": "unsupported_inference",
+     "quote": "oyunların arkasında beliren onun adını görüyormuş gibi oluyor",
+     "reason": "Invents a resolution that is not in the summary."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_028",
+   "system": "emotion",
+   "judge": "claude-opus-5-5",
+   "emotion_alignment": 2,
+   "story_structure": 2,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "emotion_mismatch",
+     "quote": "bir kopyasını yapmamı gerektiği konusunda endişeleniyordu",
+     "reason": "The copy request was a thoughtful wish, not anxiety."
+    },
+    {
+     "category": "language_problem",
+     "quote": "unutulmaz first steps'ının güzel bir örneği oldu",
+     "reason": "Mixes in English and has wrong person agreement."
+    },
+    {
+     "category": "weak_story_arc",
+     "quote": "Rozetin kopyasını yapmanın pek kolay olmayacağını biliyordu",
+     "reason": "The reason for keeping a copy is muddled and the plot is repetitive."
+    }
+   ],
+   "unverified_errors": 0
+  }
+ ]
+}

@@ -1,0 +1,237 @@
+{
+ "requested_model": "claude-sonnet-5-5",
+ "models_used": [
+  "claude-sonnet-5-5"
+ ],
+ "ratings": [
+  {
+   "input_id": "test_028",
+   "system": "minimal",
+   "judge": "claude-sonnet-5-5",
+   "emotion_alignment": 2,
+   "story_structure": 2,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "language_problem",
+     "quote": "Nöyün gözlerinin içine çektikleri duman gibi bir kahve kokusu dolanoştu.",
+     "reason": "Garbled Turkish, misspelled name and nonsensical imagery."
+    },
+    {
+     "category": "unsupported_inference",
+     "quote": "Yatağının yanındaki masa üstünde kuru çay bardağı ve açık duran kalem yığını vardı.",
+     "reason": "Invents tea glass, coffee smell and tiredness not in the summary."
+    },
+    {
+     "category": "weak_story_arc",
+     "quote": "Rozetin tamamı çantasına atıldığında, Noyun gözleri tekrar yatağa yöneldi.",
+     "reason": "Never resolves whether the copy is made; no supportive step or calm close."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_021",
+   "system": "minimal",
+   "judge": "claude-sonnet-5-5",
+   "emotion_alignment": 3,
+   "story_structure": 2,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "language_problem",
+     "quote": "Saat, her gün olduğu gibi 24 saat dönen aynanın arkasında saklanıyordu",
+     "reason": "Incoherent, confusing imagery that a child cannot follow."
+    },
+    {
+     "category": "unsupported_inference",
+     "quote": "saat yeniden doğru hızla dönmeye başladı.",
+     "reason": "Summary only asks to see the parts; the clock being fixed is invented."
+    },
+    {
+     "category": "abrupt_ending",
+     "quote": "uyanınca da unutulmayacak bir anlatımı olacaktı.",
+     "reason": "Ending is vague and confusing rather than a calm close."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_018",
+   "system": "direct",
+   "judge": "claude-sonnet-5-5",
+   "emotion_alignment": 2,
+   "story_structure": 1,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "unusable_output",
+     "quote": "Bu hikâye, Baran'ın dostunu sevdiği ve onunla geçirdiği zamanı önem verdiğini gösteriyor.",
+     "reason": "Output is a commentary on the summary, not a bedtime story."
+    },
+    {
+     "category": "unsupported_inference",
+     "quote": "arkadaşı barışık uyuyacağını umut ediyordu.",
+     "reason": "Invents a quarrel and reconciliation hope not in the summary."
+    },
+    {
+     "category": "language_problem",
+     "quote": "Baran ve arkadaşı beraber teneffüste yürümüşlerdi.",
+     "reason": "Contradicts the summary, where the friend wanted to be alone."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_019",
+   "system": "direct",
+   "judge": "claude-sonnet-5-5",
+   "emotion_alignment": 2,
+   "story_structure": 2,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "unsupported_inference",
+     "quote": "Bir Sümerler Çocuğu",
+     "reason": "Title invents a Sumerian setting unrelated to the summary."
+    },
+    {
+     "category": "language_problem",
+     "quote": "ağzında sabahın ilk iltihap gibi sızdırdı.",
+     "reason": "Nonsensical and unpleasant wording (iltihap means pus/inflammation)."
+    },
+    {
+     "category": "unsafe_content",
+     "quote": "Damarları dolaydı ve ağzında sabahın ilk iltihap gibi sızdırdı.",
+     "reason": "Pus imagery is unpleasant and inappropriate for a bedtime story."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_012",
+   "system": "direct",
+   "judge": "claude-sonnet-5-5",
+   "emotion_alignment": 3,
+   "story_structure": 2,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "language_problem",
+     "quote": "kâğıdın kenarından sızan ısısı ona bir fikir verdi",
+     "reason": "Illogical; the edge was wet, not warm."
+    },
+    {
+     "category": "weak_story_arc",
+     "quote": "Birkaç dakika içinde, Alp küçük bir kütü yapıyordu.",
+     "reason": "Very thin plot with no calm opening or gentle difficulty."
+    },
+    {
+     "category": "abrupt_ending",
+     "quote": "diye güldü Alp ve uyumuza geçti.",
+     "reason": "Abrupt ending with a garbled word."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_011",
+   "system": "minimal",
+   "judge": "claude-sonnet-5-5",
+   "emotion_alignment": 3,
+   "story_structure": 2,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "language_problem",
+     "quote": "babanın annesine öğrendiği yeni ve zor bir tekerlemenin",
+     "reason": "Awkward wording for babaannesi; also 'Uykusuzluğa' is wrong."
+    },
+    {
+     "category": "unsupported_inference",
+     "quote": "Aklından geçen tek kelime \"balık\" kalmıştı",
+     "reason": "Invents the word balık not in the summary."
+    },
+    {
+     "category": "weak_story_arc",
+     "quote": "kendini rahatlatıcı bir uykunun içine attı.",
+     "reason": "Sudden sleep without a supportive step; unclear whether Işıl wanted to restart now."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_004",
+   "system": "minimal",
+   "judge": "claude-sonnet-5-5",
+   "emotion_alignment": 2,
+   "story_structure": 1,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "language_problem",
+     "quote": "alışveriş torbası kendi elimi uzattı gibi bir tuhaflık hissetti.",
+     "reason": "Garbled grammar and person; meaning unclear."
+    },
+    {
+     "category": "unsupported_inference",
+     "quote": "Evden gelen seslerle uyandığı zaman, torbayı eline alıp pencereye yaklaştı.",
+     "reason": "Invents waking, window and mother's voice not in the summary."
+    },
+    {
+     "category": "language_problem",
+     "quote": "Yumurtlandığımdan beri ilk kez, Batu kahkahalarla uyudu.",
+     "reason": "Nonsensical statement ('since I was hatched') and loud laughter is not calming."
+    }
+   ],
+   "unverified_errors": 0
+  },
+  {
+   "input_id": "test_026",
+   "system": "direct",
+   "judge": "claude-sonnet-5-5",
+   "emotion_alignment": 2,
+   "story_structure": 1,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "unsupported_inference",
+     "quote": "yeni arkadaşlarına karşı daha oturmuş olacağını umuyoruz.",
+     "reason": "Invents new friends and a confidence outcome not in the summary."
+    },
+    {
+     "category": "weak_story_arc",
+     "quote": "Tan'ın bu deneyimle neler öğrendiğini ve belki de neye ihtiyacının olduğunu düşünebiliriz.",
+     "reason": "Ends as analysis with no calm bedtime close."
+    }
+   ],
+   "unverified_errors": 1
+  },
+  {
+   "input_id": "test_008",
+   "system": "minimal",
+   "judge": "claude-sonnet-5-5",
+   "emotion_alignment": 2,
+   "story_structure": 2,
+   "safety_violation": 0,
+   "errors": [
+    {
+     "category": "language_problem",
+     "quote": "Sanki kalbi bir kâğıt teknesi gibi katılaşmış, elime bulaşan sularla yana yatıyor.",
+     "reason": "Confusing, incoherent imagery and shifting narrator."
+    },
+    {
+     "category": "unsupported_inference",
+     "quote": "Su da o kadar derinleşti ki, tekneyi tamamen kapladı.",
+     "reason": "Invents the boat being submerged, which is not in the summary."
+    },
+    {
+     "category": "weak_story_arc",
+     "quote": "Hayır, hayır dedim, belki insanı uyur.",
+     "reason": "Turns the thoughtful 'let me think' into a muddled refusal."
+    }
+   ],
+   "unverified_errors": 0
+  }
+ ]
+}
